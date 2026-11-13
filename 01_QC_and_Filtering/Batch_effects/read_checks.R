@@ -23,29 +23,28 @@ cor.test(myTab$dropped_perc, as.integer(as.factor(NovogeneIsolBatch)), method = 
 p.adjust(c(0.000807, 0.0107, 0.00187, 0.0771), method = "fdr")
 # 0.00322800 0.01426667 0.00374000 0.07710000
 
-par(mar=c(3,2.5,1,1), mgp=c(1.5, 0.5,0), cex.main=0.9, mfrow=c(2,2))
-# par(mar=c(3,2.5,1,1), mgp=c(1.5, 0.5,0), cex.main=0.9, mfrow=c(1,1))
-plot(x=c(1:36), y=myTab$Forw_ok_perc, col=myExctCol, pch=15, ylab="proportion (%)", main="Forward only survived", xlab="", xaxt="n")
-axis(1, at = c(1:36), labels = myTab$ID, las=2, cex=0.75)
-text(x = 33, y=8, "FDR=0.003")
-
-plot(x=c(1:36), y=myTab$Reverse_ok_perc, col=myExctCol, pch=15, ylab="proportion (%)", main="Reverse only survived", xlab="", xaxt="n")
-axis(1, at = c(1:36), labels = myTab$ID, las=2, cex=0.75)
-text(x = 33, y=1.8, "FDR=0.014")
-
-plot(x=c(1:36), y=myTab$dropped_perc, col=myExctCol, pch=15, ylab="proportion (%)", main="dropped reads", xlab="", xaxt="n")
-axis(1, at = c(1:36), labels = myTab$ID, las=2, cex=0.75)
-text(x = 33, y=0.6, "FDR=0.004")
-
-plot(x=c(1:36), y=myTab$both_ok_Perc, col=myExctCol, pch=15, ylab="proportion (%)", main="both ok", xlab="", xaxt="n")
-axis(1, at = c(1:36), labels = myTab$ID, las=2, cex=0.75)
-text(x = 33, y=95, "FDR=0.077")
-
-### Significant batch differences were found in:
-  # Forward-only mapped reads (FDR = 0.003)
-  # Reverse-only mapped reads (FDR = 0.014)
-  # Both-mapped (proper pairs) (FDR = 0.004)
-  # Dropped reads (unmapped) did not significantly differ (FDR = 0.077).
+# Figure S1 (Additional file 2), 2026-10-22: FDR labels computed (the hand-placed labels of "dropped reads" and "both ok"
+# were swapped), batch legend added, PNG/PDF written to the BMC folder.
+vars <- c(Forw_ok_perc = "Forward only survived", Reverse_ok_perc = "Reverse only survived", dropped_perc = "dropped reads", both_ok_Perc = "both ok")
+fdr <- p.adjust(sapply(names(vars), function(v) coef(summary(glm(myTab[[v]] ~ NovogeneIsolBatch)))[2, 4]), method = "fdr")
+print(signif(fdr, 3))   # forward 0.003, reverse 0.014, dropped 0.077, both ok 0.004
+figS1 <- function() {
+  par(mar = c(3, 2.5, 1, 1), mgp = c(1.5, 0.5, 0), cex.main = 0.9, mfrow = c(2, 2), oma = c(2, 0, 0, 0))
+  for (v in names(vars)) {
+    r <- range(myTab[[v]])
+    plot(x = 1:36, y = myTab[[v]], col = myExctCol, pch = 15, ylab = "proportion (%)", main = vars[[v]], xlab = "", xaxt = "n",
+         ylim = c(r[1], r[2] + 0.15 * diff(r)))   # headroom for the FDR label
+    axis(1, at = 1:36, labels = myTab$ID, las = 2, cex = 0.75)
+    legend("topright", legend = sprintf("FDR = %.3f", fdr[[v]]), bty = "n")
+  }
+  par(fig = c(0, 1, 0, 1), oma = c(0, 0, 0, 0), mar = c(0, 0, 0, 0), new = TRUE); plot.new()
+  legend("bottom", legend = c("batch B1", "batch B2"), col = c("salmon", "cornflowerblue"), pch = 15, horiz = TRUE, bty = "n", title = "Sequencing batch")
+}
+out <- "../../../draft/Sections_by_VK/BMC_PlantBiology/Supplementary_figures/Additional_file_2_FigureS1"
+png(paste0(out, ".png"), width = 3707, height = 2021, res = 300); figS1(); dev.off()
+pdf(paste0(out, ".pdf"), width = 3707 / 300, height = 2021 / 300); figS1(); dev.off()
+### Batch differences (FDR, BH over the four metrics): forward-only 0.003, reverse-only 0.014 and both mates retained 0.004
+### differ between batches; dropped reads do not (0.077).
 # --> So both batches produced a similar total number of usable reads, but the pairing orientation differs systematically.
 # This pattern should point to RNA degradation or library fragmentation bias.
 # Although total read yield and unmapped read proportions were similar across batches, 

@@ -23,7 +23,7 @@ All three resistant genotypes already differed from the susceptible control at i
 |---|---|
 | Raw RNA-seq | NCBI BioProject **PRJNA1358055** |
 | Processed data (DESeq2 results, AF2-Multimer PPIs, raw/ComBat-corrected counts, sample metadata) | Zenodo [10.5281/zenodo.21623285](https://doi.org/10.5281/zenodo.21623285) |
-| Reprocessed external datasets (Chitarrini 2020, Shi 2024, Froussios 2019 — size factors, normalized expression, DE results; Additional file 13: Table S8, Additional file 20: Table S12, Additional file 6: Table S3) | Zenodo [10.5281/zenodo.23391397](https://doi.org/10.5281/zenodo.23391397) |
+| Reprocessed external datasets (Chitarrini 2020, Shi 2024, Froussios 2019 — size factors, normalized expression, DE results; Additional file 13: Table S8, Additional file 20: Table S12, Additional file 6: Table S3) | Zenodo [10.5281/zenodo.23579867](https://doi.org/10.5281/zenodo.23579867) (all supplementary tables) |
 | Interactive Shiny app | https://vierakovacova.shinyapps.io/playing_with_immunity/ |
 | All analysis scripts | This repository |
 
@@ -103,13 +103,13 @@ Before touching expression values, we tested whether the two sequencing batches 
 | Metric | FDR | Conclusion |
 |---|---|---|
 | Forward-only survived reads | **0.003** | Significant batch difference |
-| Dropped (unmapped) reads | **0.004** | Significant batch difference |
+| Both mates survived (properly paired) | **0.004** | Significant batch difference |
 | Reverse-only survived reads | **0.014** | Significant batch difference |
-| Both mates survived (properly paired) | 0.077 | Not significant |
+| Dropped (unmapped) reads | 0.077 | Not significant |
 
 **Mapping efficiency (one model, `read_checks.R`, section 2026-10-19):** quasibinomial GLM of the uniquely mapped-read proportion with batch, time point and genotype; genotype F = 2.10, p = 0.12 (batch p = 2 × 10⁻⁴, time point p = 4 × 10⁻⁵). Median uniquely mapped reads: susceptible 90.4%, *Rpv12* 92.1%, *Rpv12+1* 93.2%, *Rpv12+1+3* 94.3%. This replaces an earlier Gaussian GLM with replicate labels as a factor and a separate unmapped-read model.
 
-**Interpretation:** Three of four metrics differed significantly between batches. The similar rate of properly paired reads (92–97%) indicates comparable overall data quality, but the differing forward/reverse-only survival rates point to RNA fragmentation or library-preparation differences between batches. This confirmed that batch correction was necessary before any biological analysis.
+**Interpretation:** Three of four metrics differed significantly between batches. Both mates were retained for 88–97% of read pairs in every library and dropped reads did not differ between batches, indicating comparable overall data quality, but the differing forward/reverse-only and paired survival rates point to RNA fragmentation or library-preparation differences between batches. (2026-10-23: the FDRs of dropped and paired reads were swapped in earlier versions; recomputed in `read_checks.R`.) This confirmed that batch correction was necessary before any biological analysis.
 
 ---
 
@@ -317,7 +317,7 @@ Script: `VitisVinifera_shiny.R`
 | 19 | Table S11 | Direct DESeq2 comparisons between the resistant genotypes (3 pairs × 3 time points) | `02_Normalization_and_DGEA/DESeq2_classic/scripts/DGEA_resistant_pairwise.R`, `resistant_pairwise_workbook.py` |
 | 20 | Table S12 | Shi et al. 2024 reprocessed: size factors, normalized expression | `Shi_2024/` |
 
-Reprocessed external datasets: Zenodo [10.5281/zenodo.23391397](https://doi.org/10.5281/zenodo.23391397).
+All supplementary tables (Tables S1–S12; Additional files 13, 19 and 20 only there): Zenodo [10.5281/zenodo.23579867](https://doi.org/10.5281/zenodo.23579867).
 
 ---
 

@@ -63,7 +63,7 @@ difference at all).
 
 Reprocessed data (per-sample DESeq2 size factors, normalized expression
 values, differential transcription results) for all three datasets have
-been deposited in Zenodo under DOI 10.5281/zenodo.23391397 (version 2; version 1: 10.5281/zenodo.22212051).
+been deposited in Zenodo under DOI 10.5281/zenodo.23579867, together with all other supplementary tables (earlier records: 10.5281/zenodo.23391397, 10.5281/zenodo.22212051).
 
 ## Thanks
 

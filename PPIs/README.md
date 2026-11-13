@@ -126,7 +126,7 @@ Results: Table S10 sheets `gene_models_network`, `gene_models_43`,
 Scripts: `gene_models/` (run from the folder containing this repository, or
 set `VITIS_BASE`; `TMHMM_DIR` for TMHMM 2.0). Order: `gene_model_cross_annotation.py`
 (after `scripts/gene_model_audit.py`), `st10_gene_model_sheet.py`, `af2_rerun_scores.py`,
-`build_lrr_loci_workbook.py`. Reference annotations, the AF2 re-run output and
+`build_lrr_loci_workbook.py`. Follow-up project (BAK1-like locus example, 42-gene completeness): [gene_model_audit](https://github.com/vierocka/gene_model_audit). Reference annotations, the AF2 re-run output and
 intermediate results stay outside the repository.
 
 ## Contents
