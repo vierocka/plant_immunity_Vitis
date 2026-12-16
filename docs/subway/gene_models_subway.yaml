@@ -2,12 +2,12 @@
 #   slitherflow render docs/subway/gene_models_subway.yaml -o docs/subway/gene_models_subway.svg --png
 title: "Rpv pyramiding · gene-model pipeline"
 subtitle: "one locus, four annotations: how much of the structural result depends on the model  ·  Snakemake"
-input: {label: "Input", sublabel: "43 genes of the interaction set", file: "TSV"}
+input: {label: "Input", sublabel: "43 genes", file: "TSV"}
 
 trunk:
   stations:
     - {name: "Homolog search", tool: "BLASTP vs Arabidopsis proteome"}
-    - {name: "Completeness", tool: "> 25 aa missing at either end"}
+    - {name: "Completeness", tool: "> 25 aa missing at either end", gap: 60}
   lines: [t2t_gb, refseq, phytozome, compare]
 
 lines:
@@ -17,17 +17,17 @@ lines:
     to: "terminus"
     stations:
       - {name: "Place locus", tool: "minimap2 -x asm5 on T2T and 12X"}
-      - {name: "Compare models", tool: "12-24 complete models of 42 genes per annotation"}
+      - {name: "Compare models", tool: "12-24 of 42 genes", gap: 80}
       - {name: "AF2 re-run", tool: "longest model per locus · same pass rules", gap: 30}
   t2t_gb:
     name: "T2T GenBank"
-    row: -1
+    row: 2
     to: {line: compare, station: "Compare models"}
     stations:
       - {name: "VitviT2T models", tool: "GCA_030704535.1 · WJZ proteins"}
   refseq:
     name: "RefSeq Gnomon on T2T"
-    row: -2
+    row: 3
     to: {line: compare, station: "Compare models"}
     stations:
       - {name: "XP_/NP_ models", tool: "GCF_030704535.1"}

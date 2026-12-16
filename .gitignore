@@ -166,3 +166,10 @@ help.txt
 08_GO_enrichment/results/KEGG/kegg_snapshot_vvi.tsv
 08_GO_enrichment/results/annotations/gene2GO_BP_TAIR_GAF.tsv
 08_GO_enrichment/results/batch_association/set_batch_association.tsv
+
+# Internal working notes on the manuscript and its revisions, kept local (VK, 2026-12-16).
+REVISION_UPDATE_*.md
+*_revision_notes.md
+lessons_learned*.md
+WRITING_RULES*.md
+fixes.txt

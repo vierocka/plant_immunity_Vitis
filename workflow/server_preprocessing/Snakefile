@@ -113,7 +113,7 @@ rule star_align:
         "--readFilesIn {input.p1} {input.p2}"
 
 
-# featureCounts on the host+pathogen SAF; --countReadPairs counts fragments
+# featureCounts on the host+pathogen SAF; published counts used Subread 2.0.3
 rule feature_counts:
     input:
         bam=rules.star_align.output.bam,
@@ -123,7 +123,7 @@ rule feature_counts:
         summary=W + "/counts/{s}.count.summary",
     threads: 4
     shell:
-        "featureCounts -T {threads} -p --countReadPairs -F SAF -a {input.saf} -o {output.counts} {input.bam}"
+        "featureCounts -T {threads} -p -F SAF -a {input.saf} -o {output.counts} {input.bam}"
 
 
 # Merge libraries, drop features below the total-count cutoff

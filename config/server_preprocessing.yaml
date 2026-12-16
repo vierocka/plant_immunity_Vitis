@@ -15,5 +15,5 @@ tools:                     # versions of the run reported in the manuscript
   fastqc: "0.11.9"
   trimmomatic: "0.39"
   star: "2.7.10b"          # from the BAM headers; the 2023 illustrative script names 2.7.4a
-  subread: "2.0.6"         # featureCounts; the first (read-level) run used 2.0.3
+  subread: "2.0.3"         # featureCounts of the published counts; the 2026 re-count check used 2.0.6
   rseqc: "5.0.4"

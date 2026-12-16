@@ -7,7 +7,7 @@ input: {label: "Input", sublabel: "36 libraries, paired-end", file: "FASTQ"}
 trunk:
   stations:
     - {name: "Read QC", tool: "FastQC 0.11.9"}
-    - {name: "Trimming", tool: "Trimmomatic 0.39 · window 4:20, minlen 36"}
+    - {name: "Trimming", tool: "Trimmomatic 0.39 · window 4:20, minlen 36", gap: 60}
   lines: [map, retention, integrity]
 
 lines:
@@ -18,8 +18,8 @@ lines:
     stations:
       - {name: "Combined index", tool: "STAR · PN40024 v4 + P. viticola"}
       - {name: "Align", tool: "STAR 2.7.10b · BySJout, <= 10 loci"}
-      - {name: "Count fragments", tool: "featureCounts 2.0.6 · --countReadPairs"}
-      - {name: "Filter", tool: "total >= 15 reads · 35,134 -> 26,169 genes", gap: 40}
+      - {name: "Count reads", tool: "featureCounts · Subread 2.0.3 · -p"}
+      - {name: "Filter", tool: "total >= 15 reads · 26,169 genes kept", gap: 60}
   retention:
     name: "Read retention (batch test)"
     from: "Trimming"
@@ -39,19 +39,19 @@ lines:
   integrity:
     name: "RNA integrity"
     from: "map"
-    row: 1
+    row: 2
     to: "terminus"
     stations:
       - {name: "TIN", tool: "RSeQC 5.0.4 tin.py · canonical transcripts"}
       - {name: "Coverage", tool: "DegNorm coverage per library"}
   recount:
     name: "Fragments vs reads (check)"
-    from: "map"
-    row: 2
+    from: {line: map, station: "Count reads"}
+    row: 3
     optional: true
     to: "terminus"
     stations:
-      - {name: "Re-count", tool: "-p alone counts reads in Subread >= 2.0.2"}
+      - {name: "Re-count fragments", tool: "Subread 2.0.6 · --countReadPairs · check only"}
 
 terminus: {name: "Count matrix", sublabel: "26,169 genes x 36 libraries + QC tables", row: 0, file: "CSV"}
 footnote: "Host and pathogen are indexed together so that P. viticola reads are counted separately instead of being forced onto the grapevine genome."

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2130 822" width="2130" height="822">
+<rect width="2130" height="822" fill="#ffffff"/>
+<text x="48.0" y="56.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" text-anchor="start">Rpv pyramiding · gene-model pipeline</text>
+<text x="48.0" y="84.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">one locus, four annotations: how much of the structural result depends on the model  ·  Snakemake</text>
+<path d="M112.0,265.0 L538.1,265.0 Q560.1,265.0 575.6,280.6 L919.5,624.4 Q935.1,640.0 957.1,640.0 L1082.2,640.0 Q1104.2,640.0 1119.7,624.4 L1486.2,258.0" fill="none" stroke="#CC79A7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.0,255.0 L538.1,255.0 Q560.1,255.0 575.6,270.6 L799.5,494.4 Q815.1,510.0 837.1,510.0 L1212.2,510.0 Q1234.2,510.0 1249.7,494.4 L1486.2,258.0" fill="none" stroke="#E69F00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.0,245.0 L538.1,245.0 Q560.1,245.0 575.6,260.6 L679.5,364.4 Q695.1,380.0 717.1,380.0 L1342.2,380.0 Q1364.2,380.0 1379.7,364.4 L1486.2,258.0" fill="none" stroke="#D55E00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.0,235.0 L549.5,235.0 Q560.1,235.0 567.6,242.5 L567.6,242.5 Q575.1,250.0 585.7,250.0 L1813.9,250.0" fill="none" stroke="#009E73" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.0,255.0 L538.1,255.0 Q560.1,255.0 575.6,270.6 L799.5,494.4 Q815.1,510.0 837.1,510.0 L1212.2,510.0 Q1234.2,510.0 1249.7,494.4 L1486.2,258.0" fill="none" stroke="#E69F00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.0,265.0 L538.1,265.0 Q560.1,265.0 575.6,280.6 L919.5,624.4 Q935.1,640.0 957.1,640.0 L1082.2,640.0 Q1104.2,640.0 1119.7,624.4 L1486.2,258.0" fill="none" stroke="#CC79A7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.0,245.0 L538.1,245.0 Q560.1,245.0 575.6,260.6 L679.5,364.4 Q695.1,380.0 717.1,380.0 L1342.2,380.0 Q1364.2,380.0 1379.7,364.4 L1486.2,258.0" fill="none" stroke="#D55E00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="235.0" y="222.0" width="26" height="56.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="248.0" y="301.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Homolog search</text>
+<text x="248.0" y="318.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">BLASTP vs Arabidopsis proteome</text>
+<rect x="465.0" y="222.0" width="26" height="56.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="478.0" y="301.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Completeness</text>
+<text x="478.0" y="318.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">&gt; 25 aa missing at either end</text>
+<circle cx="1017.8" cy="250.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1017.8" y="286.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Place locus</text>
+<text x="1017.8" y="303.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">minimap2 -x asm5 on T2T and 12X</text>
+<circle cx="1494.2" cy="250.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1494.2" y="216.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Compare models</text>
+<text x="1494.2" y="233.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">12-24 of 42 genes</text>
+<circle cx="1726.9" cy="250.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1726.9" y="286.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">AF2 re-run</text>
+<text x="1726.9" y="303.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">longest model per locus · same pass rules</text>
+<circle cx="1017.8" cy="510.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1017.8" y="546.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">VitviT2T models</text>
+<text x="1017.8" y="563.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">GCA_030704535.1 · WJZ proteins</text>
+<circle cx="1017.8" cy="640.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1017.8" y="676.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">XP_/NP_ models</text>
+<text x="1017.8" y="693.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">GCF_030704535.1</text>
+<circle cx="1017.8" cy="380.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1017.8" y="416.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">12X models</text>
+<text x="1017.8" y="433.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">Genoscope 12X assembly</text>
+<rect x="1809.9" y="219.0" width="34" height="62.0" rx="17.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1856.9" y="246.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start">Model verdict</text>
+<text x="1856.9" y="265.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">sheets 13-16 of Additional file 18</text>
+<path d="M47.0,221.0 H80.0 L93.0,234.0 V279.0 H47.0 Z" fill="#ffffff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M80.0,221.0 V234.0 H93.0" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="42.0" y="248.0" width="56.0" height="18" rx="3" fill="#57606a"/>
+<text x="70.0" y="262.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">TSV</text>
+<text x="70.0" y="192.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Input</text>
+<text x="70.0" y="208.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">43 genes</text>
+<path d="M1850.0,276.3 L1873.9,303.4" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/>
+<path d="M1877.9,305.0 H1910.9 L1923.9,318.0 V363.0 H1877.9 Z" fill="#ffffff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M1910.9,305.0 V318.0 H1923.9" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="1872.9" y="332.0" width="56.0" height="18" rx="3" fill="#009E73"/>
+<text x="1900.9" y="346.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">TSV</text>
+<line x1="48" y1="721.8" x2="2082.1" y2="721.8" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="48" y1="757.8" x2="94" y2="757.8" stroke="#009E73" stroke-width="7" stroke-linecap="round"/>
+<text x="106.0" y="762.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Comparison and re-prediction</text>
+<line x1="343.76" y1="757.8" x2="389.76" y2="757.8" stroke="#E69F00" stroke-width="7" stroke-linecap="round"/>
+<text x="401.8" y="762.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">T2T GenBank</text>
+<line x1="513.38" y1="757.8" x2="559.38" y2="757.8" stroke="#CC79A7" stroke-width="7" stroke-linecap="round"/>
+<text x="571.4" y="762.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">RefSeq Gnomon on T2T</text>
+<line x1="749.78" y1="757.8" x2="795.78" y2="757.8" stroke="#D55E00" stroke-width="7" stroke-linecap="round"/>
+<text x="807.8" y="762.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Phytozome v2.1 on 12X</text>
+<circle cx="1003.6" cy="757.8" r="9" fill="#ffffff" stroke="#1f2328" stroke-width="3"/>
+<text x="1020.6" y="762.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Step</text>
+<text x="48.0" y="791.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Protein identity between annotations of nearly identical genome sequence is 55-87% at these loci, so a prediction can pass with one model and fail with another.</text>
+</svg>

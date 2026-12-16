@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2252 1122" width="2252" height="1122">
+<rect width="2252" height="1122" fill="#ffffff"/>
+<text x="48.0" y="56.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" text-anchor="start">Rpv pyramiding · local pipeline</text>
+<text x="48.0" y="84.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">count matrix to the figures and Additional files  ·  Snakemake</text>
+<path d="M112.0,565.0 L594.8,565.0 Q616.8,565.0 632.3,580.6 L976.2,924.4 Q991.8,940.0 1013.8,940.0 L1898.9,940.0 Q1920.9,940.0 1920.9,918.0 L1920.9,577.0" fill="none" stroke="#56B4E9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.0,555.0 L594.8,555.0 Q616.8,555.0 632.3,570.6 L856.2,794.4 Q871.8,810.0 893.8,810.0 L1886.9,810.0 Q1908.9,810.0 1908.9,788.0 L1908.9,577.0" fill="none" stroke="#D55E00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.0,545.0 L613.2,545.0 Q616.8,545.0 619.2,547.5 L619.2,547.5 Q621.8,550.0 625.3,550.0 L1900.9,550.0" fill="none" stroke="#009E73" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.0,535.0 L594.8,535.0 Q616.8,535.0 632.3,519.4 L846.2,305.6 Q861.8,290.0 883.8,290.0 L1885.9,290.0 Q1907.9,290.0 1907.9,312.0 L1907.9,523.0" fill="none" stroke="#E69F00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M538.0,522.0 L538.0,182.0 Q538.0,160.0 560.0,160.0 L1237.0,160.0 Q1259.0,160.0 1274.6,175.6 L1381.0,282.0" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M538.0,522.0 L538.0,182.0 Q538.0,160.0 560.0,160.0 L1237.0,160.0 Q1259.0,160.0 1274.6,175.6 L1381.0,282.0" fill="none" stroke="#CC79A7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="235.0" y="522.0" width="26" height="56.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="248.0" y="601.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Batch assessment</text>
+<text x="248.0" y="618.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">7 normalizations · PCA</text>
+<rect x="525.0" y="522.0" width="26" height="56.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="538.0" y="601.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">DESeq2</text>
+<text x="538.0" y="618.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">~ batch + condition · apeglm</text>
+<circle cx="1117.5" cy="550.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1117.5" y="586.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">DE selection</text>
+<text x="1117.5" y="603.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">FDR &lt; 0.05 and |log2FC| &gt; 1 (selection rule)</text>
+<circle cx="1345.4" cy="550.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1345.4" y="586.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Volcano panels</text>
+<text x="1345.4" y="603.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">9 panels vs the control</text>
+<circle cx="1690.2" cy="550.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1690.2" y="586.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Reference time</text>
+<text x="1690.2" y="603.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">resistant pairs · later references</text>
+<circle cx="1197.5" cy="290.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1197.5" y="256.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Distance</text>
+<text x="1197.5" y="273.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">genome-wide, descriptive</text>
+<circle cx="1389.0" cy="290.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1389.0" y="326.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Noise control</text>
+<text x="1389.0" y="343.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">permuted and isogenic references</text>
+<circle cx="793.0" cy="160.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="793.0" y="126.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">DEG-count models</text>
+<text x="793.0" y="143.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">models A-F</text>
+<circle cx="980.0" cy="160.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="980.0" y="126.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Temporal classes</text>
+<text x="980.0" y="143.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">gene groups I-VI</text>
+<circle cx="1117.5" cy="810.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1117.5" y="846.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Correlation network</text>
+<text x="1117.5" y="863.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">Pearson r &gt;= 0.8077 (FDR-driven)</text>
+<circle cx="1302.4" cy="810.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1302.4" y="846.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Modules and hubs</text>
+<text x="1302.4" y="863.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">top 1% · 6,600 modules</text>
+<circle cx="1527.2" cy="810.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1527.2" y="846.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Robustness</text>
+<text x="1527.2" y="863.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">three thresholds · WGCNA power 8</text>
+<circle cx="1742.3" cy="810.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1742.3" y="846.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">18 genes</text>
+<text x="1742.3" y="863.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">z-score panel</text>
+<circle cx="1177.5" cy="940.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1177.5" y="976.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Annotation</text>
+<text x="1177.5" y="993.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">Arabidopsis homologs · STRING</text>
+<circle cx="1375.6" cy="940.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1375.6" y="976.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Enrichment</text>
+<text x="1375.6" y="993.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">topGO · fgsea · KEGG · STRING</text>
+<circle cx="1587.0" cy="940.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1587.0" y="976.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Term robustness</text>
+<text x="1587.0" y="993.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">paralog collapse · few-gene terms</text>
+<circle cx="1814.9" cy="940.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1814.9" y="976.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">GSEA figure</text>
+<text x="1814.9" y="993.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">dotplot of GO biological processes</text>
+<rect x="1896.9" y="518.0" width="36" height="64.0" rx="18.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1945.9" y="546.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start">Manuscript outputs</text>
+<text x="1945.9" y="565.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Figures 2, 4, 5 · Additional files 1-23</text>
+<path d="M47.0,521.0 H80.0 L93.0,534.0 V579.0 H47.0 Z" fill="#ffffff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M80.0,521.0 V534.0 H93.0" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="42.0" y="548.0" width="56.0" height="18" rx="3" fill="#57606a"/>
+<text x="70.0" y="562.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">CSV</text>
+<text x="70.0" y="492.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Input</text>
+<text x="70.0" y="508.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">counts + metadata</text>
+<path d="M1345.4,537.0 L1345.4,521.0" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/>
+<path d="M1322.4,459.0 H1355.4 L1368.4,472.0 V517.0 H1322.4 Z" fill="#ffffff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M1355.4,459.0 V472.0 H1368.4" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="1317.4" y="486.0" width="56.0" height="18" rx="3" fill="#009E73"/>
+<text x="1345.4" y="500.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">PDF</text>
+<text x="1379.4" y="484.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Figure 2</text>
+<path d="M1742.3,797.0 L1742.3,781.0" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/>
+<path d="M1719.3,719.0 H1752.3 L1765.3,732.0 V777.0 H1719.3 Z" fill="#ffffff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M1752.3,719.0 V732.0 H1765.3" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="1714.3" y="746.0" width="56.0" height="18" rx="3" fill="#D55E00"/>
+<text x="1742.3" y="760.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">PDF</text>
+<text x="1776.3" y="744.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Figure 5</text>
+<path d="M1814.9,927.0 L1814.9,911.0" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/>
+<path d="M1791.9,849.0 H1824.9 L1837.9,862.0 V907.0 H1791.9 Z" fill="#ffffff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M1824.9,849.0 V862.0 H1837.9" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="1786.9" y="876.0" width="56.0" height="18" rx="3" fill="#56B4E9"/>
+<text x="1814.9" y="890.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">PDF</text>
+<text x="1848.9" y="874.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Figure 4</text>
+<path d="M1938.7,577.0 L1961.9,603.4" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/>
+<path d="M1965.9,605.0 H1998.9 L2011.9,618.0 V663.0 H1965.9 Z" fill="#ffffff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M1998.9,605.0 V618.0 H2011.9" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="1960.9" y="632.0" width="56.0" height="18" rx="3" fill="#009E73"/>
+<text x="1988.9" y="646.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">CSV</text>
+<line x1="48" y1="1021.8" x2="2204.3" y2="1021.8" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="48" y1="1057.8" x2="94" y2="1057.8" stroke="#009E73" stroke-width="7" stroke-linecap="round"/>
+<text x="106.0" y="1062.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Differential expression</text>
+<line x1="306.65999999999997" y1="1057.8" x2="352.65999999999997" y2="1057.8" stroke="#E69F00" stroke-width="7" stroke-linecap="round"/>
+<text x="364.7" y="1062.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Expression distance</text>
+<line x1="535.64" y1="1057.8" x2="581.64" y2="1057.8" stroke="#CC79A7" stroke-width="7" stroke-linecap="round"/>
+<text x="593.6" y="1062.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Temporal structure</text>
+<line x1="757.2" y1="1057.8" x2="803.2" y2="1057.8" stroke="#D55E00" stroke-width="7" stroke-linecap="round"/>
+<text x="815.2" y="1062.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Co-transcriptional network</text>
+<line x1="1038.1200000000001" y1="1057.8" x2="1084.1200000000001" y2="1057.8" stroke="#56B4E9" stroke-width="7" stroke-linecap="round"/>
+<text x="1096.1" y="1062.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Gene ontologies</text>
+<circle cx="1247.42" cy="1057.8" r="9" fill="#ffffff" stroke="#1f2328" stroke-width="3"/>
+<text x="1264.4" y="1062.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Step</text>
+<text x="48.0" y="1091.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">One genotype per locus combination: locus effects and genetic background cannot be separated, so every comparison between genotypes is descriptive.</text>
+</svg>

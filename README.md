@@ -98,7 +98,7 @@ plant_immunity_Vitis/
 │   ├── Chitarrini_DE/                       # External-dataset DGEA cross-check
 │   ├── additional_tests/                    # winsorization_check/, noise_perturbation_nw/
 │   └── exploratory_material/
-├── 03_AED/                                  # Aggregated Expression Divergence
+├── 03_AED/                                  # genome-wide expression distance (AED in older file names)
 │   ├── analysis/                            # combat_protected/, comparison/
 │   ├── Chitarrini_AED/, Froussios_2019_AED/, Shi_2024_AED/
 │   └── exploratory_material/
@@ -116,9 +116,9 @@ plant_immunity_Vitis/
 ├── Athaliana_homology/                      # BLASTP homology to Arabidopsis thaliana
 ├── data_files/                              # Shared processed input/output data files
 ├── Froussios_2019/, Chitarrini2020/         # Raw-data folders: RAMSES download/map/count pipeline only
-├── Shi_2024/                                 # Raw-data folder + AED validation
+├── Shi_2024/                                 # raw-data folder + expression-distance validation
 ├── qPCR/                                    # qPCR validation of RNA-seq DEGs
-├── jupyter_nb/                              # Python walkthrough (QC/normalization/DGEA/AED)
+├── jupyter_nb/                              # Python walkthrough (QC, normalization, DGEA, distances)
 ├── publication/                             # Quarto documentation (Vitis.qmd + section files)
 └── TRACEABILITY_TABLE.md                    # Manuscript -> code traceability
 ```
@@ -128,6 +128,26 @@ plant_immunity_Vitis/
 ---
 
 ## Analysis pipeline
+
+Four Snakemake pipelines, drawn as subway maps. Each map carries the tools, the settings and the checks that run
+beside the main line; the Snakefile next to it is what actually runs. Sources and render commands are in
+[docs/subway/](docs/subway/README.md).
+
+**1. On the server — FASTQ to the count matrix** · [Snakefile](workflow/server_preprocessing/Snakefile)
+
+[![Server pipeline: FASTQ to the count matrix](docs/subway/server_preprocessing_subway.png)](docs/subway/server_preprocessing_subway.svg)
+
+**2. Locally — count matrix to the figures** · [Snakefile](workflow/local_analysis/Snakefile)
+
+[![Local pipeline: count matrix to the figures](docs/subway/local_analysis_subway.png)](docs/subway/local_analysis_subway.svg)
+
+**3. On a GPU node — protein pairs to interactions** · [Snakefile](workflow/server_structures/Snakefile)
+
+[![Structure pipeline: protein pairs to interactions](docs/subway/server_structures_subway.png)](docs/subway/server_structures_subway.svg)
+
+**4. One locus, four annotations — how much depends on the gene model** · [Snakefile](workflow/gene_models/Snakefile)
+
+[![Gene-model pipeline: one locus, four annotations](docs/subway/gene_models_subway.png)](docs/subway/gene_models_subway.svg)
 
 ---
 
@@ -141,7 +161,7 @@ plant_immunity_Vitis/
 
 - Quality checks: **FastQC** v0.11.9
 - Read trimming: **Trimmomatic** v0.39
-- Mapping: **STAR** v2.7.4a to *Vitis vinifera* subsp. vinifera (ENSEMBL PN40024 v4; 35,134 annotated protein-coding genes)
+- Mapping: **STAR** v2.7.10b to *Vitis vinifera* subsp. vinifera (ENSEMBL PN40024 v4; 35,134 annotated protein-coding genes) — version from the BAM headers and the Methods; the illustrative script header still names v2.7.4a
 - Raw read counting: **featureCounts** (Subread v2.0.3); genes with < 15 total reads removed → **26,169 protein-coding genes** retained
 - Annotation and ID conversion: BLAST blastP v2.12.0+
 
@@ -192,7 +212,7 @@ Condition-protected ComBat (genotype x timepoint supplied as covariates during b
 
 | Analysis | Normalization | Reason |
 |---|---|---|
-| AED (expression divergence) | Size-factor + log₂ + condition-protected ComBat | Preserves absolute expression amplitude; rlog shrinks large fold-changes |
+| Genome-wide expression distance | Size-factor + log₂ + condition-protected ComBat | Preserves absolute expression amplitude; rlog shrinks large fold-changes |
 | PCA, co-expression networks | rlog + condition-protected ComBat | Variance stabilized; homoscedastic; optimal for correlation structure |
 | DGEA (canonical DESeq2) | Raw integer counts, `~batch + condition` design | DESeq2's own negative-binomial GLM models batch as a design covariate directly; does not use the ComBat-corrected matrices above at all (see §7) |
 
@@ -215,9 +235,9 @@ After choosing our normalization strategies, we verified (on the condition-prote
 
 **Residual batch check:** Per-gene Wilcoxon and t-tests comparing batches after correction found 19 genes with FDR < 0.05, but none with |log₂FC| > 1. No biologically relevant batch signal remained.
 
-### 5. Aggregated Expression Divergence — AED (`03_AED/`)
+### 5. Genome-wide expression distance (`03_AED/`)
 
-AED = mean squared gene-wise difference between two groups of samples (size-factor normalized, log₂, condition-protected ComBat). AED is reported **descriptively**, without p-values: with three libraries per group, the same plants sampled at all time points and ComBat fitted with the condition labels as protected covariates, permutation p-values would be neither informative nor calibrated (an earlier version used a 220-triplet null; withdrawn). Values for this study and for three reprocessed external datasets are in Additional file 3: Table S2.
+The genome-wide expression distance is the mean squared gene-wise difference between two groups of samples (size-factor normalized, log₂, condition-protected ComBat), across all 26,169 genes. It is reported **descriptively**, without p-values: with three libraries per group, the same plants sampled at all time points and ComBat fitted with the condition labels as protected covariates, permutation p-values would be neither informative nor calibrated (an earlier version used a 220-triplet null; withdrawn). Values for this study and for three reprocessed external datasets are in Additional file 3: Table S2.
 
 ComBat with protected covariates can overstate group separation in downstream analyses of the corrected matrix (Nygaard et al. 2016, *Biostatistics* 17:29–39); DESeq2 inference therefore uses raw counts with batch in the design (§7).
 
@@ -227,7 +247,7 @@ Script: `03_AED/analysis/combat_protected/scripts/` (see `03_AED/README.md` for 
 
 Genome-wide mean expression variance (size-factor-normalized, condition-protected-ComBat-corrected) was modeled as a function of major-resistance-locus dosage (0-3) and time. Neither a linear model (mean variance ~ dosage x time; F = 0.72, p = 0.63; dosage terms F = 0.99, p = 0.46) nor a 10,000-permutation test of the dosage slope (p = 0.76) found an association between between-replicate variance and locus dosage.
 
-Script: `03_AED/analysis/combat_protected/scripts/SF3_rebuild.R` (panel C; panel B is the noise-injection check: synthetic noise produces AED about 40- to 280-fold smaller than observed between genotypes)
+Script: `03_AED/analysis/combat_protected/scripts/SF3_rebuild.R` (panel C; panel B is the noise-injection check: synthetic noise produces distances about 40- to 280-fold smaller than those observed between genotypes)
 
 ### 7. Differential Gene Expression Analysis — DGEA (`02_Normalization_and_DGEA/DESeq2_classic/`)
 
@@ -293,7 +313,7 @@ Co-transcriptional networks were built from the full **9,459-gene canonical DESe
 - Module PC1 explains 85% of within-module variance on average (genome-wide WGCNA modules: 61%); 13.7–17.5% of modules show elevated STRING scores in a size-matched permutation test (5% expected).
 - Noise perturbation, on the primary matrix (rlog, condition-protected ComBat, 9,459 DEGs, 938,485 edges at r ≥ 0.8077): edge recall 99.6% at 0.5% per-gene Gaussian noise and 95.3% at 5% (Jaccard 0.993 and 0.929; 200 replicates per level). On DESeq2 Pearson residuals: 99.4% and 93.1%.
 - Classical WGCNA (genome-wide) gives 53 modules, two of which hold 5,499 and 3,896 genes — too broad for the single-anchor neighborhoods used to select pairs for structural screening.
-- Network density: no association with locus dosage or time point (Additional file 15: Figure S8). Per-genotype density follows the same order as within-genotype temporal change (AED), as expected for nine-sample networks dominated by time-point means, so the two measures are not independent. A fixed r threshold has a different null exceedance rate at different n (r ≥ 0.8077: about 0.4% at n = 9, 0.07% at n = 12), so densities are compared only within one network type.
+- Network density: no association with locus dosage or time point (Additional file 16: Figure S9). Per-genotype density follows the same order as within-genotype temporal change (expression distance), as expected for nine-sample networks dominated by time-point means, so the two measures are not independent. A fixed r threshold has a different null exceedance rate at different n (r ≥ 0.8077: about 0.4% at n = 9, 0.07% at n = 12), so densities are compared only within one network type.
 
 Scripts: `06_PCNWA/combat_protected/`, `06_PCNWA/combat_unprotected/`, `06_PCNWA/network_robustness/`, `06_PCNWA/string-db/` (see `06_PCNWA/README.md` for the full subfolder map).
 
