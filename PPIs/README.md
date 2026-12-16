@@ -113,7 +113,7 @@ LRIP1 model (410 aa) has no signal peptide and aligns to residues ~363-770 of
 Arabidopsis LRIP1 (905 aa), i.e. it is a fragment.
 Full per-pair numbers: `results/Supplementary_Table_8.xlsx`.
 
-**Gene-model dependence (2026-10-22).** Seven of the nine genes of the
+**Gene-model dependence.** Seven of the nine genes of the
 Figure 4A network have v4 models shorter than their Arabidopsis homologs.
 The ten pairs were predicted again (ColabFold 1.6.3, same settings and
 scoring) with the longest model of each locus from the GenBank or RefSeq

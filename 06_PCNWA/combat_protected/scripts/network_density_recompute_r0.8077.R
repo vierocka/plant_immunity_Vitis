@@ -87,7 +87,7 @@ write.csv(metrics_genotype, "06_PCNWA/combat_protected/results/network_density_b
 write.csv(metrics_time, "06_PCNWA/combat_protected/results/network_density_by_timepoint_r0.8077_protected_9459panel.csv", row.names = FALSE)
 message("\nDone.")
 
-############ ALL THREE THRESHOLDS (2026-10-22; Additional file 16: Table S9, sheet NW_density_thresholds) ############
+############ ALL THREE THRESHOLDS (Additional file 17: Table S10, sheet NW_density_thresholds) ############
 # Same networks (9,459 DE genes; per genotype = 9 libraries, per time point = 12) at r >= 0.757 / 0.8077 / 0.8839
 # (top 1% / 0.5% / 0.1% of all pairwise correlations).
 thr_all <- c(0.757, 0.8077, 0.8839)

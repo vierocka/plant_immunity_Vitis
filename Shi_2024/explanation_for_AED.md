@@ -1,4 +1,6 @@
-> **2026-10 update:** AED is now reported descriptively, without permutation p-values or significance calls (Additional file 5: Table S2). Statements below about significant AED tests describe the earlier analysis.
+> **Note:** AED is reported descriptively in the manuscript, without permutation p-values or significance
+> calls (Additional file 3: Table S2). Statements below about significant AED tests describe an earlier
+> version of the analysis and are kept for the derivations, not for their significance claims.
 
 % Explanation for the Shi2024 AED Cross-Check
 % Compiled 2026-08-17

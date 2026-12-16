@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Rewrites sheet "Module_level_summary" of Additional file 16: Table S9 (2026-10-22): all candidate modules at the three
+# Rewrites sheet "Module_level_summary" of Additional file 17: Table S10: all candidate modules at the three
 # correlation thresholds (script 15; no trait-association filter) and STRING edge support (script 16).
 # Usage (from 06_PCNWA/): python3 network_robustness/tableS9_module_sheet.py
 import csv, statistics, collections, openpyxl
@@ -27,7 +27,7 @@ for ev, lab in (("all_evidence", "all evidence"), ("experimental", "experimental
     ws.append([f"Edges with STRING support, {lab} (score >= 400), % (fold vs random pairs)"] +
               [f'{float(row[k]["pct_supported"]):.2f}% ({float(row[k]["fold_enrichment"]):.1f}x)' for k in ks])
 ws.append(["Module PC1 variance explained, mean", "", round(statistics.mean(pve), 3), ""])
-# sheet NW_density_thresholds (2026-10-22): density of the per-genotype and per-time-point networks at three thresholds
+# sheet NW_density_thresholds: density of the per-genotype and per-time-point networks at three thresholds
 # (combat_protected/scripts/network_density_recompute_r0.8077.R, last section)
 if "NW_density_thresholds" in wb.sheetnames: del wb["NW_density_thresholds"]
 w3 = wb.create_sheet("NW_density_thresholds")

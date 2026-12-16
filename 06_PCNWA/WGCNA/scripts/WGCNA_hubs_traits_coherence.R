@@ -2,7 +2,7 @@
 ###############################################################################
 # WGCNA_hubs_traits_coherence.R  (2026-12-08; BMC revision, Reviewer 2: "WGCNA analysis to find the hub genes")
 #
-# Uses the manuscript's WGCNA modules (Additional file 15 / Figure S7D): protected-ComBat rlog, signed network,
+# Uses the manuscript's WGCNA modules (Additional file 15 / Figure S8D): protected-ComBat rlog, signed network,
 # power 8, blockwiseModules(minModuleSize 30, mergeCutHeight 0.25, maxBlockSize 5000) ->
 # 06_PCNWA/WGCNA/results/WGCNA_classical_comparison_protected/WGCNA_module_colors_power8.rds (53 modules + grey).
 #

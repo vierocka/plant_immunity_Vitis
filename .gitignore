@@ -173,3 +173,19 @@ REVISION_UPDATE_*.md
 lessons_learned*.md
 WRITING_RULES*.md
 fixes.txt
+
+# Working notes, dated summaries, evaluations, logs and conversations stay local
+SUMMARY_20*.md
+*_VALIDATION.md
+*_conclusions.md
+*_deepdive*.md
+*_notes.md
+NOTES*.md
+build_log.txt
+help.txt
+*_transcript.md
+*_transcript.txt
+conversation_*.md
+*_chat.md
+# Saved journal web pages are not redistributed here
+*.2011.02390.x

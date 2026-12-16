@@ -10,8 +10,7 @@ comparable without re-fitting.
 
 ## Contents
 `scripts/` — `DGE_bySFandCB_divergence.R` (both conditions, primary AED
-computation) and `AED_deepdive_conclusions.md` (follow-up notes on null
-construction and outlier robustness).
+computation).
 `tables/` — `AED_ComBat_protection_comparison.csv`; the three original
 unprotected-ComBat null files (`AgrDivergence_perturbedColumns_H0_t*`) —
 kept because `../combat_protected/scripts/AED_recompute_protected_null.R`

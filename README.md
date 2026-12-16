@@ -182,7 +182,7 @@ Before touching expression values, we tested whether the two sequencing batches 
 | Reverse-only survived reads | **0.014** | Significant batch difference |
 | Dropped (unmapped) reads | 0.077 | Not significant |
 
-**Mapping efficiency (one model, `read_checks.R`, section 2026-10-19):** quasibinomial GLM of the uniquely mapped-read proportion with batch, time point and genotype; genotype F = 2.10, p = 0.12 (batch p = 2 × 10⁻⁴, time point p = 4 × 10⁻⁵). Median uniquely mapped reads: susceptible 90.4%, *Rpv12* 92.1%, *Rpv12+1* 93.2%, *Rpv12+1+3* 94.3%. This replaces an earlier Gaussian GLM with replicate labels as a factor and a separate unmapped-read model.
+**Mapping efficiency (one model, `read_checks.R`):** quasibinomial GLM of the uniquely mapped-read proportion with batch, time point and genotype; genotype F = 2.10, p = 0.12 (batch p = 2 × 10⁻⁴, time point p = 4 × 10⁻⁵). Median uniquely mapped reads: susceptible 90.4%, *Rpv12* 92.1%, *Rpv12+1* 93.2%, *Rpv12+1+3* 94.3%. This replaces an earlier Gaussian GLM with replicate labels as a factor and a separate unmapped-read model.
 
 **Interpretation:** Three of four metrics differed significantly between batches. Both mates were retained for 88–97% of read pairs in every library and dropped reads did not differ between batches, indicating high read-pair retention in both batches, but the differing forward/reverse-only and paired survival rates point to RNA fragmentation or library-preparation differences between batches. (2026-10-23: the FDRs of dropped and paired reads were swapped in earlier versions; recomputed in `read_checks.R`.) This confirmed that batch correction was necessary before any biological analysis.
 
@@ -305,7 +305,7 @@ Scripts: `05_transcriptional_dynamics/canonical_DESeq2/scripts/DEGs_counts_globa
 
 ### 9. Pearson Correlation Network and module analysis — PCNWA (`06_PCNWA/`)
 
-Co-transcriptional networks were built from the full **9,459-gene canonical DESeq2 panel** using Pearson correlations on rlog+ComBat values (condition-protected), genes-of-interest anchored, with a partner threshold of r >= 0.8077 (the 99.5th percentile of the genome-wide pairwise-correlation distribution).
+Co-transcriptional modules were built for each of the **9,459 canonical DESeq2 DE genes** as anchor: the anchor plus every gene of the full **26,169-gene matrix** positively correlated with it at r >= 0.8077 (Pearson, rlog + condition-protected ComBat), provided at least three such partners were found. The threshold is the top 0.5th percentile (99.5th percentile) of the 342,395,196 unique pairwise correlations among all 26,169 detected genes.
 
 **Key results** (see `06_PCNWA/network_robustness/README.md` for the full validation battery this summarizes):
 

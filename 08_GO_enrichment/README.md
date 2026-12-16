@@ -1,6 +1,6 @@
 # 08_GO_enrichment
 
-GO Biological Process (BP) over-representation of the DEG sets. Added 2026-12-07 for the BMC Plant Biology
+GO Biological Process (BP) over-representation of the DEG sets. Added for the BMC Plant Biology
 revision: Reviewer 2 asked for GO/KEGG enrichment and WGCNA hub genes ("the data analysis is relatively
 shallow").
 
@@ -45,7 +45,7 @@ mostly a gene symbol in column 3. The earlier GO scripts (`Froussios_2019/frouss
 `02_Normalization_and_DGEA/Chitarrini_DE/scripts/DGEA_check_within_genotype_temporal.R`, ST8/ST9 GO sheet) read
 column 2 only and lost these rows (52.6% instead of 62.0% gene coverage). Here the AGI is read from columns 2, 3, 11,
 or recovered via the row's UniProt accession (36,828 of 37,300 rows). "NOT" qualifiers and ND evidence are excluded.
-The earlier scripts and tables were NOT changed; corrected copies were written on 2026-12-07 as `_v2`:
+The earlier scripts and tables were kept unchanged; corrected copies were written as `_v2`:
 `Froussios_2019/froussios2019_GO_BP_enrichment_v2.R` (outputs `*_v2.tsv`) and
 `02_Normalization_and_DGEA/Chitarrini_DE/scripts/GO_concordant_shared_genes_v2.R` (outputs
 `GO_BP_concordant_shared_genes_batch_model_v2.csv`, `GO_BP_concordant_v1_vs_v2.csv`, and
@@ -55,7 +55,7 @@ The earlier scripts and tables were NOT changed; corrected copies were written o
 
 * `vsSusc`: each resistant genotype vs susceptible at 0/6/24 hpi; all, up (higher in resistant), down.
 * `RvsR`: Rpv12 vs Rpv12+1, Rpv12 vs Rpv12+1+3, Rpv12+1 vs Rpv12+1+3 at 0/6/24 hpi; all, up_in_first, up_in_second.
-* `group`: Groups I-IV, Va-Vc, VI (identical-pattern rule, 2026-10-15 grouping fix); `allDE`: all 9,459 DEGs.
+* `group`: Groups I-IV, Va-Vc, VI (identical-pattern rule); `allDE`: all 9,459 DEGs.
 * Universe: genes with non-NA adjusted p in that contrast (groups/allDE: in any vs-susceptible contrast), restricted
   by topGO to annotated genes.
 

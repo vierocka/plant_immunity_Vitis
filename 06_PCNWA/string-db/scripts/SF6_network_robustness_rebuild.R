@@ -1,5 +1,5 @@
 ###############################################################################
-# Additional file 15: Figure S7 (2026-10-22 rebuild). Run from 06_PCNWA/:
+# Additional file 15: Figure S8. Run from 06_PCNWA/:
 #   Rscript string-db/scripts/SF6_network_robustness_rebuild.R
 # A) all 342,395,196 pairwise correlations (rlog, condition-protected ComBat) with r = 0.8077 marked;
 # B) module sizes at r >= 0.757 / 0.8077 / 0.8839 (top 1% / 0.5% / 0.1%): ALL candidate modules

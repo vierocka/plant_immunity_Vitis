@@ -16,8 +16,8 @@ applied to network construction.
 scripts/
 ├── GCNA_rebuild_9459panel_FDR_datadriven_rcutoff.R   primary module build
 ├── hub_genes_6600_r0.8077_FDR.R                       hub-gene extraction
-├── network_density_recompute_r0.8077.R                Additional file 17: Figure S8
-├── SF7_rebuild.R                                       Additional file 17: Figure S8, 2-panel (run from repo root; writes to BMC folder)
+├── network_density_recompute_r0.8077.R                Additional file 16: Figure S9
+├── SF7_rebuild.R                                       Additional file 16: Figure S9, 2-panel (run from repo root; writes to BMC folder)
 ├── save_full_correlation_matrix_compact.R              cached 26,169x26,169 correlation matrix
 ├── create_immunity_classes.R                           ETI/PTI/shared gene-class labels
 ├── Figure3_pheatmap_MMs.R, Figure_5_rebuild_18genes.R, Figure_4_rebuild.R
@@ -33,7 +33,7 @@ correlation_cutoffs/   see its own ROADMAP.md
 ## Verified
 `GCNA_rebuild_9459panel_FDR_datadriven_rcutoff/r_cutoff_derivation.csv`:
 342,395,196 pairwise correlations, r = 0.807742... — exact match to
-Additional file 15: Figure S7A's caption.
+Additional file 15: Figure S8A's caption.
 
 ## One pre-existing bug fixed
 `Figure3_pheatmap_MMs.R` read `"WGCNA/Fig4_data_metamodules.csv"` — a path

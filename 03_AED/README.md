@@ -2,7 +2,7 @@
 
 Aggregated Expression Divergence (AED) for the pyramided-*Vitis
 vinifera* resistance-locus study — manuscript Figure 2 A/B, Supplementary
-Figure 3, Additional file 5: Table S2.
+Figure 3, Additional file 3: Table S2.
 
 Master cross-study reference (own study + Chitarrini2020 + Shi2024 +
 Froussios2019, 55 tests/15 series): `../Shi_2024/explanation_for_AED.md`.

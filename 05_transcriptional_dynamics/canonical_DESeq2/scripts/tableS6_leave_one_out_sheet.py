@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Adds sheet "leave_one_out" to Additional file 10: Table S6 (2026-10-22): DEG counts per genotype x time point across
+# Adds sheet "leave_one_out" to Additional file 9: Table S6: DEG counts per genotype x time point across
 # the 36 leave-one-library-out DESeq2 refits (02_Normalization_and_DGEA/additional_tests/scripts/DGEA_leave_one_out_sensitivity.R;
 # same design ~ batch + condition and DE criterion FDR < 0.05, |apeglm log2FC| > 1).
 # Usage (repo root): python3 05_transcriptional_dynamics/canonical_DESeq2/scripts/tableS6_leave_one_out_sheet.py

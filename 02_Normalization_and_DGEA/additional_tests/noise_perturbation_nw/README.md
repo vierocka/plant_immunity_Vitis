@@ -27,7 +27,7 @@ sharply, for both gene sets:
 Both gene sets behave almost identically under noise — network stability
 is not sensitive to which DE method defined the gene panel.
 
-**RERUN AT THE MANUSCRIPT THRESHOLD (r >= 0.8077; 2026-09-30).**
+**Run at the manuscript threshold (r >= 0.8077).**
 `noise_perturbation_network_stability_r08077.R`, identical otherwise; outputs
 carry an `_r08077` suffix, per-chunk checkpoints in `checkpoints_r08077/`.
 The r = 0.8077 values are the ones reported in manuscript_revision.docx.

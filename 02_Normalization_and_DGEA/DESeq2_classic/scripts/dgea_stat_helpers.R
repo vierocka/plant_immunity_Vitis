@@ -3,7 +3,6 @@
 # The original was not found anywhere on this machine or in git history.
 # Rewritten from call sites in DGEA_check_mod.R / DGEA_leave_one_out_sensitivity.R
 # and validated against the already-committed DGEA_reanalysis/*.csv outputs.
-# See DGEA_reanalysis/RECONSTRUCTION_VALIDATION.md for what was checked.
 ###############################################################################
 
 DGEA_STAT_HELPERS_VERSION <- "2026-07-21.2"  # matches expected_helper_version in DGEA_check_mod.R

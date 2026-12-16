@@ -2,7 +2,7 @@
 ###############################################################################
 # GO_concordant_shared_genes_v2.R  (2026-12-07)
 # v2 of the GO block "ADDED 2026-10-14" in DGEA_check_within_genotype_temporal.R (GO of the direction-concordant
-# genes shared with Chitarrini et al. 2020; Additional file 13 / Table S8, sheet 5 "GO_concordant_genes").
+# genes shared with Chitarrini et al. 2020; Additional file 13 / Table S9, sheet 5 "GO_concordant_genes").
 # Only change: TAIR GAF parsing via the shared fixed parser 08_GO_enrichment/scripts/tair_gaf_parser.R.
 # v1 read GAF column 2 only and dropped the 47,548 rows from DB "TAIR" (locus:NNNN; mostly IBA); v2 also excludes ND.
 # Everything else (sets, universe, homolog map, topGO settings, output columns, filter) is copied from v1.
@@ -52,7 +52,7 @@ cmp <- cmp[order(cmp$set, pmin(cmp$FDR_classic_v1, cmp$FDR_classic_v2, na.rm = T
 write.csv(cmp, file.path(own_dir, "GO_BP_concordant_v1_vs_v2.csv"), row.names = FALSE)
 print(table(cmp$set, cmp$status))
 
-## Additional file 13 (Table S8) v2: sheets 1-4 copied as text (same procedure as the 2026-10-16 rebuild), sheet 5 replaced
+## Additional file 13 (Table S9) v2: sheets 1-4 copied as text (same procedure as the 2026-10-16 rebuild), sheet 5 replaced
 st_in  <- "../draft/Sections_by_VK/BMC_PlantBiology/Supplementary_tables/Additional_file_13_TableS8.xlsx"
 st_out <- sub("\\.xlsx$", "_v2.xlsx", st_in)
 sh <- readxl::excel_sheets(st_in); stopifnot(length(sh) == 5L, sh[5] == "GO_concordant_genes")

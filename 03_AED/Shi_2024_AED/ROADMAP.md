@@ -8,7 +8,7 @@ matched physiological stage).
 **MOTIVATION.** Part of the 55-test/15-series cross-study battery
 supporting the manuscript's gene-concentration finding (9.8–18.0% of
 genes explain 75% of divergence, consistently). Full methodology, caveats,
-and the honest negative/inconclusive reading of the cross-cultivar result:
+and the negative/inconclusive reading of the cross-cultivar result:
 `../../Shi_2024/explanation_for_AED.md` (kept at its
 original location, not duplicated here — this folder only holds the
 AED-specific scripts and results).

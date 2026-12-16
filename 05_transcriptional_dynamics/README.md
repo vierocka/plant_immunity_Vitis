@@ -1,8 +1,8 @@
 # 05_transcriptional_dynamics
 
 DEG-count modeling and temporal-response categorization — manuscript
-Additional file 10: Table S6 (Models A–F), Additional file 12: Table S7 and
-Additional file 11: Figure S5.
+Additional file 9: Table S6 (Models A–F), Additional file 12: Table S8 and
+Additional file 11: Figure S6.
 
 | Folder | What it is |
 |---|---|

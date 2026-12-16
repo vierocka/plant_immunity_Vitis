@@ -1,5 +1,5 @@
 ######################################## COUNTS OF DEGs #################
-# Additional file 10: Table S6 (Models A-F) and Additional file 11: Figure S5. Run from repo root:
+# Additional file 9: Table S6 (Models A-F) and Additional file 11: Figure S6. Run from repo root:
 #   Rscript 05_transcriptional_dynamics/canonical_DESeq2/scripts/DEGs_counts_global_tests_current_data.R
 # Models A-D: negative binomial GLMs on DEG counts per genotype x time point x direction
 #   (canonical DESeq2: FDR < 0.05, |apeglm log2FC| > 1; tables/DEG_counts_by_comparison_direction.csv).

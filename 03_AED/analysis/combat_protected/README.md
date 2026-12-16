@@ -3,7 +3,7 @@
 **AIM.** Aggregated Expression Divergence (AED), computed on
 condition-protected ComBat-corrected, size-factor-normalized expression —
 this project's primary, published correction for AED (manuscript Figure 2
-A/B, Additional file 4: Figure S3, Additional file 5: Table S2).
+A/B, Additional file 4: Figure S3, Additional file 3: Table S2).
 
 **MOTIVATION.** Protected ComBat is preferred here because AED depends on
 absolute magnitude, which unprotected ComBat risks distorting when a

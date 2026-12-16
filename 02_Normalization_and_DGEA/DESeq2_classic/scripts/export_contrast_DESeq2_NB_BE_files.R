@@ -52,9 +52,9 @@ wide <- Reduce(function(a, b) merge(a, b, by = "gene"), lapply(names(contrast_ma
   d <- res[res$contrast == cn & res$gene %in% pat$gene, c("gene", "log2FC_apeglm", "padj_zero_null", "DE_primary")]
   names(d)[-1] <- paste(c("log2FC", "FDR", "DE"), sub("\\|", "_", cn), "hpi", sep = "_"); d }))
 stopifnot(nrow(wide) == 9459L, all(rowSums(wide[grep("^DE_", names(wide))]) > 0))
-# FIX 2026-10-15: groups/categories recomputed from the canonical pattern codes with the rule used for ST6 and
+# Groups/categories recomputed from the canonical pattern codes with the rule used for ST6 and
 # Models E/F (the "group" column of the pattern-annotation file had impossible assignments, e.g. EEE|EEE|CP in
-# Group II). Rule (corrected 2026-10-15, see grouping_fix_2026-10-15.txt): one non-EEE genotype -> Va/Vb/Vc;
+# Group II). Rule: one non-EEE genotype -> Va/Vb/Vc;
 # >= 2 -> shared (I-IV by genotype set) only if the 3-letter pattern is IDENTICAL in all active genotypes; else VI.
 pc <- read.csv("05_transcriptional_dynamics/canonical_DESeq2/tables/canonical_primary_DEG_pattern_codes.csv")
 cat_of <- function(p) { m <- c(UEE = "IEV", UUE = "IEV", DEE = "IEV", DDE = "IEV", EUU = "ER", EDD = "ER", EUE = "TSR", EDE = "TSR",
@@ -77,13 +77,13 @@ st5 <- merge(merge(ann[, c("PN40024_genotype_ENSMBL_ID", "UniProt", "GCA_0307045
                    by.x = "PN40024_genotype_ENSMBL_ID", by.y = "gene"), wide, by.x = "PN40024_genotype_ENSMBL_ID", by.y = "gene")
 names(st5)[1:8] <- c("gene", "UniProt", "NCBI_ID", "chromosome", "start", "end", "Athal_homolog", "Athal_name")
 st5 <- st5[order(st5$group, st5$gene), ]
-readme <- data.frame(`Additional file 9: Table S5` = c(
+readme <- data.frame(`Additional file 8: Table S5` = c(
   "Differential transcription results for the 9,459 genes differentially expressed in at least one of nine resistant-genotype vs Susceptible contrasts (same time point).",
   "Model: DESeq2, raw counts (row sum >= 15; 26,169 genes tested), design ~ batch + condition (condition = genotype x time), Wald test vs zero, BH-FDR within contrast; log2FC = apeglm-shrunken.",
   "DE = FDR < 0.05 and |log2FC| > 1. Pattern codes (U/D/E at 0/6/24 hpi): U/D = up/down vs Susceptible; E = not DE at that time point (not equivalence).",
   "Categories: IEV, ER, TSR, LR, SCh, CP (see Methods; EEE = no DE call). Groups: I-IV shared by all three / Rpv12 + Rpv12+1 / Rpv12+1 + Rpv12+1+3 / Rpv12 + Rpv12+1+3 (identical 3-letter pattern in all genotypes with DE calls), Va/Vb/Vc DE in one genotype only (Rpv12 / Rpv12+1 / Rpv12+1+3), VI all other combinations. Group totals match Supplementary Table 6.",
   "Raw counts (RawCounts.csv), the condition-protected rlog matrix (Rlogs_ComBat_protected.csv) and the per-contrast DESeq2 results for the differentially expressed genes are deposited at Zenodo (DOI 10.5281/zenodo.21623285; checked 2026-10-15)."))   # 2026-10-22: old-file note removed (BMC Additional file 9)
-# ADDED 2026-10-15: helper NLRs = proteins with the RPW8 domain (PF05659) in the genome-wide hmmscan (P001 isoform);
+# Helper NLRs = proteins with the RPW8 domain (PF05659) in the genome-wide hmmscan (P001 isoform);
 # homolog class from best Arabidopsis BLASTP hit (homology, not orthology): NRG1 (AT5G66900/AT5G66910) or ADR1
 # (AT1G33560/AT4G33300/AT5G04720) when NB-ARC is present; other RPW8 proteins listed for completeness.
 tb <- readLines(path.expand("~/Dropbox/MendelUni_Vinselect/reference/Vitis_vinifera/GG/Vitis_vinifera.PN40024.v4.pep.all.hmmscan.tblout"))
@@ -104,9 +104,9 @@ w2 <- Reduce(function(x, y) merge(x, y, by = "gene", all.x = TRUE), c(list(hn["g
   names(d)[-1] <- paste(c("log2FC", "FDR", "DE"), sub("\\|", "_", cn), "hpi", sep = "_"); d })))
 hn <- merge(hn, w2, by = "gene", all.x = TRUE)
 hn <- hn[order(factor(hn$class, c("NRG1 homolog", "ADR1 homolog", "other RPW8-NB-ARC", "RPW8 only")), hn$gene), ]
-readme <- rbind(readme, data.frame(`Additional file 9: Table S5` =
+readme <- rbind(readme, data.frame(`Additional file 8: Table S5` =
   "Sheet helper_NLRs_RPW8: all proteins with the RPW8 domain (Pfam PF05659; genome-wide hmmscan, isoform P001), classed by best Arabidopsis BLASTP hit (homologs, not orthologs); empty values = gene not among the 26,169 tested."))
-names(readme) <- "Additional file 9: Table S5"   # 2026-10-22: BMC label (data.frame() would mangle it)
+names(readme) <- "Additional file 8: Table S5"   # BMC label (data.frame() would mangle it)
 write_xlsx(list(README = readme, DEGs_9459 = st5, helper_NLRs_RPW8 = hn), "02_Normalization_and_DGEA/DESeq2_classic/results/Supplementary_Table_5.xlsx")
 print(table(hn$class))
 print(table(st5$group))
