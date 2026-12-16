@@ -123,7 +123,7 @@ plant_immunity_Vitis/
 └── TRACEABILITY_TABLE.md                    # Manuscript -> code traceability
 ```
 
-> `shiny_local/`, `articles/`, and `publication/` are present locally but excluded from the repository via `.gitignore`. `Alvarez-Urdiola2025/` (unrelated dataset, never used) and a 59GB read-degradation simulation study have been moved out of this repository entirely.
+> `shiny_local/` (the working copy of the Shiny app with its data files; the app source itself is published in `shiny_app/`), `articles/`, and `publication/` are present locally but excluded from the repository via `.gitignore`. `Alvarez-Urdiola2025/` (unrelated dataset, never used) and a 59GB read-degradation simulation study have been moved out of this repository entirely.
 
 ---
 
@@ -349,11 +349,11 @@ Exploratory analysis of splice junction counts from STAR alignments. Results not
 
 Scripts: `combine_SJ_csv_files.R`, `GLM_genotype_time_vs_SJs.R`, `SJs_counts_fromSTARalign_filtering_overview.sh`
 
-### 13. Interactive Shiny application (`shiny_local/`)
+### 13. Interactive Shiny application (`shiny_app/`)
 
-R Shiny app integrating rlog+ComBat and size-factor+ComBat expression matrices, raw counts, and *Vitis vinifera* PN40024 v4 reference sequences. Allows gene-level queries, expression profile visualization, co-transcriptional module browsing, and data download. Each gene links to UniProt, NCBI, and TAIR10 identifiers.
+R Shiny app serving the per-gene results of this repository: identifier crosswalk and sequence downloads, DESeq2 differential expression, expression profiles under both ComBat tracks, genome-wide expression distance and PCA, co-transcriptional modules with their network figure, the AlphaFold2-Multimer screen, and the external Chitarrini et al. comparison. Deployed at https://vierakovacova.shinyapps.io/playing_with_immunity/.
 
-Script: `VitisVinifera_shiny.R`
+Scripts: `app.R` (UI and server), `build_module_network.R` (module network figure). The app reads a DuckDB database built from the result tables of this repository and the deposited matrices; that database and the reference FASTA files are not in the repository (see `shiny_app/README.md`).
 
 ---
 
