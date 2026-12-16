@@ -1,0 +1,137 @@
+KEGG snapshot: vvi 14502 links / 164 pathways; ath 14651 links / 163 pathways (queried 2026-12-08)
+vvi route: 20935 v4 genes -> 17638 KEGG genes; genes with >1 KEGG gene: 0
+Key: <family, set, direction>
+    family                        set    direction ath_gene ath_unit vvi_gene
+    <char>                     <char>       <char>    <int>    <int>    <int>
+ 1:   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi          all       18       14       19
+ 2:   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi  up_in_first       25       20       22
+ 3:   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi up_in_second        3        1        0
+ 4:   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi          all        6        3        7
+ 5:   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi  up_in_first        5        5        4
+ 6:   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi up_in_second        0        0        0
+ 7:   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi          all        7        6        8
+ 8:   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi  up_in_first        4        5        3
+ 9:   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi up_in_second        2        0        0
+10:   RvsR    Rpv12_vs_Rpv12+1+3_0hpi          all       28       26       25
+11:   RvsR    Rpv12_vs_Rpv12+1+3_0hpi  up_in_first       23       19       22
+12:   RvsR    Rpv12_vs_Rpv12+1+3_0hpi up_in_second        7        9        2
+13:   RvsR   Rpv12_vs_Rpv12+1+3_24hpi          all       14       13       11
+14:   RvsR   Rpv12_vs_Rpv12+1+3_24hpi  up_in_first       11        9       11
+15:   RvsR   Rpv12_vs_Rpv12+1+3_24hpi up_in_second        7        3        6
+16:   RvsR    Rpv12_vs_Rpv12+1+3_6hpi          all        3        2        3
+17:   RvsR    Rpv12_vs_Rpv12+1+3_6hpi  up_in_first        4        2        4
+18:   RvsR    Rpv12_vs_Rpv12+1+3_6hpi up_in_second        2        1        5
+19:   RvsR      Rpv12_vs_Rpv12+1_0hpi          all       10        8       10
+20:   RvsR      Rpv12_vs_Rpv12+1_0hpi  up_in_first        3        3        4
+21:   RvsR      Rpv12_vs_Rpv12+1_0hpi up_in_second        6        6        7
+22:   RvsR     Rpv12_vs_Rpv12+1_24hpi          all        2        3        1
+23:   RvsR     Rpv12_vs_Rpv12+1_24hpi  up_in_first        1        1        1
+24:   RvsR     Rpv12_vs_Rpv12+1_24hpi up_in_second        3        1        1
+25:   RvsR      Rpv12_vs_Rpv12+1_6hpi          all        3        6        2
+26:   RvsR      Rpv12_vs_Rpv12+1_6hpi  up_in_first        1        0        1
+27:   RvsR      Rpv12_vs_Rpv12+1_6hpi up_in_second        5        5        3
+28:  allDE              all_9459_DEGs          all       25       13       21
+29:  group                    Group_I          all        0        0        0
+30:  group                   Group_II          all        3        2        3
+31:  group                  Group_III          all        0        0        0
+32:  group                   Group_IV          all        0        0        0
+33:  group                   Group_VI          all       15       10       14
+34:  group                   Group_Va          all        0        2        0
+35:  group                   Group_Vb          all        1        0        0
+36:  group                   Group_Vc          all        2        2        1
+37: vsSusc     Rpv12+1+3_vs_Susc_0hpi          all        8        6       10
+38: vsSusc     Rpv12+1+3_vs_Susc_0hpi         down        6        8        6
+39: vsSusc     Rpv12+1+3_vs_Susc_0hpi           up        3        2        3
+40: vsSusc    Rpv12+1+3_vs_Susc_24hpi          all       11        8       10
+41: vsSusc    Rpv12+1+3_vs_Susc_24hpi         down       13       10        9
+42: vsSusc    Rpv12+1+3_vs_Susc_24hpi           up        0        0        0
+43: vsSusc     Rpv12+1+3_vs_Susc_6hpi          all       12       11        9
+44: vsSusc     Rpv12+1+3_vs_Susc_6hpi         down       14       15       14
+45: vsSusc     Rpv12+1+3_vs_Susc_6hpi           up        8        6        2
+46: vsSusc       Rpv12+1_vs_Susc_0hpi          all        7        8       10
+47: vsSusc       Rpv12+1_vs_Susc_0hpi         down        0        0        0
+48: vsSusc       Rpv12+1_vs_Susc_0hpi           up        9       10        9
+49: vsSusc      Rpv12+1_vs_Susc_24hpi          all        6        5        6
+50: vsSusc      Rpv12+1_vs_Susc_24hpi         down        3        4        4
+51: vsSusc      Rpv12+1_vs_Susc_24hpi           up        4        3        1
+52: vsSusc       Rpv12+1_vs_Susc_6hpi          all        2        2        4
+53: vsSusc       Rpv12+1_vs_Susc_6hpi         down        0        0        1
+54: vsSusc       Rpv12+1_vs_Susc_6hpi           up        4        2        3
+55: vsSusc         Rpv12_vs_Susc_0hpi          all        9        7        8
+56: vsSusc         Rpv12_vs_Susc_0hpi         down        2        3        0
+57: vsSusc         Rpv12_vs_Susc_0hpi           up       10        9       11
+58: vsSusc        Rpv12_vs_Susc_24hpi          all       16        6       11
+59: vsSusc        Rpv12_vs_Susc_24hpi         down       10        4        9
+60: vsSusc        Rpv12_vs_Susc_24hpi           up        5        3        3
+61: vsSusc         Rpv12_vs_Susc_6hpi          all        6        4        0
+62: vsSusc         Rpv12_vs_Susc_6hpi         down        9        4        3
+63: vsSusc         Rpv12_vs_Susc_6hpi           up        1        0        0
+    family                        set    direction ath_gene ath_unit vvi_gene
+    <char>                     <char>       <char>    <int>    <int>    <int>
+    vvi_unit
+       <int>
+ 1:       19
+ 2:       21
+ 3:        1
+ 4:        7
+ 5:        3
+ 6:        0
+ 7:        6
+ 8:        2
+ 9:        0
+10:       23
+11:       23
+12:        2
+13:        9
+14:       10
+15:        1
+16:        2
+17:        3
+18:        4
+19:        9
+20:        4
+21:        6
+22:        2
+23:        1
+24:        1
+25:        2
+26:        1
+27:        5
+28:       26
+29:        0
+30:        3
+31:        0
+32:        1
+33:       12
+34:        1
+35:        0
+36:        1
+37:        5
+38:        5
+39:        1
+40:       11
+41:       10
+42:        0
+43:       13
+44:       13
+45:        2
+46:       11
+47:        0
+48:        8
+49:        7
+50:        5
+51:        2
+52:        5
+53:        0
+54:        4
+55:        7
+56:        0
+57:       11
+58:       12
+59:       10
+60:        1
+61:        1
+62:        3
+63:        0
+    vvi_unit
+       <int>

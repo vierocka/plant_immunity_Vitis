@@ -1,0 +1,334 @@
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+TAIR GAF: 251290 rows, 1341 without AGI after recovery; BP pairs 49484 on 16453 AGIs (column-2-only: 39365 on 13163)
+GAF: 49484 BP annotations on 16453 genes
+Universe: 21471 tested genes, 14063 with BP annotation
+
+== all_DE: 2355 DE genes (1581 in universe) -> 44 BP terms with weight01 p < 0.01
+         GO.ID
+ 1: GO:0009451
+ 2: GO:0009768
+ 3: GO:0007623
+ 4: GO:0009737
+ 5: GO:0009409
+ 6: GO:0080156
+ 7: GO:0009644
+ 8: GO:0010114
+ 9: GO:0006355
+10: GO:0010431
+11: GO:0009414
+12: GO:0009645
+13: GO:0071483
+14: GO:0009733
+15: GO:0009750
+16: GO:0009631
+17: GO:0016554
+18: GO:0010207
+19: GO:0010344
+20: GO:0042752
+21: GO:0044419
+22: GO:0009269
+23: GO:0009416
+24: GO:0009891
+25: GO:0009651
+26: GO:0009266
+27: GO:0009909
+28: GO:0019915
+29: GO:0010189
+30: GO:0006833
+31: GO:0042793
+32: GO:0042547
+33: GO:0006970
+34: GO:0048544
+35: GO:0140053
+36: GO:0009658
+37: GO:0010017
+38: GO:0009749
+39: GO:0032922
+40: GO:0009617
+41: GO:0010218
+42: GO:0009753
+43: GO:0009649
+44: GO:2000028
+         GO.ID
+                                                                         Term
+ 1:                                                          RNA modification
+ 2:                         photosynthesis, light harvesting in photosystem I
+ 3:                                                          circadian rhythm
+ 4:                                                 response to abscisic acid
+ 5:                                                          response to cold
+ 6:                                           mitochondrial mRNA modification
+ 7:                                          response to high light intensity
+ 8:                                                     response to red light
+ 9:                                 regulation of DNA-templated transcription
+10:                                                           seed maturation
+11:                                             response to water deprivation
+12:                                  response to low light intensity stimulus
+13:                                           cellular response to blue light
+14:                                                         response to auxin
+15:                                                      response to fructose
+16:                                                          cold acclimation
+17:                                               cytidine to uridine editing
+18:                                                   photosystem II assembly
+19:                                                   seed oilbody biogenesis
+20:                                            regulation of circadian rhythm
+21: biological process involved in interspecies interaction between organisms
+22:                                                   response to desiccation
+23:                                                response to light stimulus
+24:                               positive regulation of biosynthetic process
+25:                                                   response to salt stress
+26:                                          response to temperature stimulus
+27:                                          regulation of flower development
+28:                                                             lipid storage
+29:                                            vitamin E biosynthetic process
+30:                                                           water transport
+31:                                                     plastid transcription
+32:           cell wall modification involved in multidimensional cell growth
+33:                                                response to osmotic stress
+34:                                                     recognition of pollen
+35:                                             mitochondrial gene expression
+36:                                                  chloroplast organization
+37:                                    red or far-red light signaling pathway
+38:                                                       response to glucose
+39:                                   circadian regulation of gene expression
+40:                                                     response to bacterium
+41:                                                 response to far red light
+42:                                                 response to jasmonic acid
+43:                                            entrainment of circadian clock
+44:                                   regulation of photoperiodism, flowering
+                                                                         Term
+    n_annotated n_DE fold weight01 classic_FDR
+ 1:         365  149 3.63  1.0e-30     5.8e-46
+ 2:          21   17 7.20  2.6e-13     1.5e-10
+ 3:         147   47 2.84  1.5e-07     3.2e-09
+ 4:         596   97 1.45  5.1e-07     6.3e-03
+ 5:         418   85 1.81  9.6e-07     4.7e-06
+ 6:          42   16 3.39  5.8e-06     5.2e-04
+ 7:          65   20 2.74  1.3e-05     1.5e-03
+ 8:          86   26 2.69  1.6e-05     1.6e-04
+ 9:        1872  252 1.20  3.1e-05     3.7e-02
+10:          78   19 2.17  3.4e-05     3.7e-02
+11:         442   77 1.55  5.2e-05     4.0e-03
+12:          18    9 4.46  5.3e-05     3.9e-03
+13:          29    7 2.15  9.7e-05     6.6e-01
+14:         362   60 1.47  1.4e-04     5.4e-02
+15:          16    8 4.44  1.4e-04     8.7e-03
+16:          64   18 2.50  1.7e-04     9.9e-03
+17:          21    9 3.81  2.3e-04     1.2e-02
+18:          27   10 3.29  4.4e-04     2.2e-02
+19:          11    6 4.84  5.6e-04     2.7e-02
+20:          56   18 2.86  5.9e-04     1.9e-03
+21:        1316  150 1.01  7.3e-04     1.0e+00
+22:          16    7 3.89  1.0e-03     4.5e-02
+23:         844  152 1.60  1.2e-03     2.8e-07
+24:         559   74 1.18  1.4e-03     1.0e+00
+25:         485   70 1.28  1.6e-03     3.9e-01
+26:         678  128 1.68  1.8e-03     2.9e-07
+27:         143   21 1.31  2.6e-03     1.0e+00
+28:          28    9 2.86  2.6e-03     9.0e-02
+29:          14    6 3.82  2.7e-03     9.0e-02
+30:          34   10 2.62  3.2e-03     1.0e-01
+31:          15    6 3.55  4.1e-03     1.3e-01
+32:          11    5 4.03  4.6e-03     1.4e-01
+33:         583   92 1.40  4.9e-03     2.2e-02
+34:          48   11 2.04  5.1e-03     3.8e-01
+35:          76   15 1.76  5.2e-03     4.7e-01
+36:         230   39 1.51  5.2e-03     1.7e-01
+37:          72   16 1.98  5.5e-03     1.6e-01
+38:          68   15 1.96  5.7e-03     2.0e-01
+39:          16    6 3.33  5.9e-03     1.7e-01
+40:         569   61 0.95  7.6e-03     1.0e+00
+41:          62   14 2.01  7.8e-03     2.1e-01
+42:         219   29 1.18  8.0e-03     1.0e+00
+43:          22    7 2.83  8.3e-03     2.2e-01
+44:         102   18 1.57  8.7e-03     6.5e-01
+    n_annotated n_DE fold weight01 classic_FDR
+
+== up_in_A: 1377 DE genes (916 in universe) -> 27 BP terms with weight01 p < 0.01
+         GO.ID
+ 1: GO:0009451
+ 2: GO:0080156
+ 3: GO:0016554
+ 4: GO:0009409
+ 5: GO:0048544
+ 6: GO:0008380
+ 7: GO:0006955
+ 8: GO:0140053
+ 9: GO:0042752
+10: GO:0006364
+11: GO:0042793
+12: GO:1900864
+13: GO:1900865
+14: GO:0050688
+15: GO:0007005
+16: GO:0009749
+17: GO:0005983
+18: GO:0000466
+19: GO:0050658
+20: GO:0002229
+21: GO:0009651
+22: GO:0009737
+23: GO:0000963
+24: GO:0016579
+25: GO:0009631
+26: GO:0016036
+27: GO:0099402
+         GO.ID
+                                                                                         Term
+ 1:                                                                          RNA modification
+ 2:                                                           mitochondrial mRNA modification
+ 3:                                                               cytidine to uridine editing
+ 4:                                                                          response to cold
+ 5:                                                                     recognition of pollen
+ 6:                                                                              RNA splicing
+ 7:                                                                           immune response
+ 8:                                                             mitochondrial gene expression
+ 9:                                                            regulation of circadian rhythm
+10:                                                                           rRNA processing
+11:                                                                     plastid transcription
+12:                                                            mitochondrial RNA modification
+13:                                                              chloroplast RNA modification
+14:                                                   regulation of defense response to virus
+15:                                                                mitochondrion organization
+16:                                                                       response to glucose
+17:                                                                  starch catabolic process
+18: maturation of 5.8S rRNA from tricistronic rRNA transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA)
+19:                                                                             RNA transport
+20:                                                             defense response to oomycetes
+21:                                                                   response to salt stress
+22:                                                                 response to abscisic acid
+23:                                                              mitochondrial RNA processing
+24:                                                                  protein deubiquitination
+25:                                                                          cold acclimation
+26:                                                 cellular response to phosphate starvation
+27:                                                                   plant organ development
+                                                                                         Term
+    n_annotated n_DE fold weight01 classic_FDR
+ 1:         365  149 6.27  1.0e-30     8.1e-79
+ 2:          42   16 5.84  3.1e-09     6.9e-07
+ 3:          21    9 6.57  2.9e-06     4.7e-04
+ 4:         418   47 1.73  3.0e-04     1.7e-02
+ 5:          48   10 3.19  3.8e-04     7.3e-02
+ 6:         307   33 1.65  4.9e-04     2.0e-01
+ 7:         360   37 1.58  5.9e-04     2.3e-01
+ 8:          76   15 3.03  1.0e-03     9.8e-03
+ 9:          56   10 2.74  1.7e-03     2.0e-01
+10:         237   33 2.14  1.8e-03     3.5e-03
+11:          15    5 5.10  2.0e-03     1.5e-01
+12:          47   19 6.21  2.4e-03     8.3e-09
+13:          16    5 4.81  2.8e-03     1.9e-01
+14:          16    5 4.81  2.8e-03     1.9e-01
+15:         117   13 1.71  2.9e-03     9.3e-01
+16:          68   10 2.26  3.4e-03     5.0e-01
+17:          24    6 3.85  3.7e-03     2.2e-01
+18:          28    6 3.30  3.7e-03     3.9e-01
+19:          52    8 2.36  4.7e-03     6.2e-01
+20:          78   13 2.56  5.6e-03     1.1e-01
+21:         485   41 1.30  5.8e-03     1.0e+00
+22:         596   48 1.24  6.1e-03     1.0e+00
+23:          47   10 3.27  6.5e-03     6.4e-02
+24:          45    8 2.73  7.9e-03     3.9e-01
+25:          64   10 2.40  8.0e-03     3.9e-01
+26:          85   12 2.17  8.8e-03     4.0e-01
+27:        1141   61 0.82  9.0e-03     1.0e+00
+    n_annotated n_DE fold weight01 classic_FDR
+
+== up_in_B: 978 DE genes (665 in universe) -> 46 BP terms with weight01 p < 0.01
+         GO.ID                                                            Term
+ 1: GO:0009768               photosynthesis, light harvesting in photosystem I
+ 2: GO:0009733                                               response to auxin
+ 3: GO:0010114                                           response to red light
+ 4: GO:0009644                                response to high light intensity
+ 5: GO:0009645                        response to low light intensity stimulus
+ 6: GO:0007623                                                circadian rhythm
+ 7: GO:0071483                                 cellular response to blue light
+ 8: GO:0006833                                                 water transport
+ 9: GO:0019915                                                   lipid storage
+10: GO:0010344                                         seed oilbody biogenesis
+11: GO:0009737                                       response to abscisic acid
+12: GO:0010189                                  vitamin E biosynthetic process
+13: GO:0010207                                         photosystem II assembly
+14: GO:0009416                                      response to light stimulus
+15: GO:0009642                                     response to light intensity
+16: GO:0032922                         circadian regulation of gene expression
+17: GO:0009269                                         response to desiccation
+18: GO:0042547 cell wall modification involved in multidimensional cell growth
+19: GO:0015995                                chlorophyll biosynthetic process
+20: GO:0010218                                       response to far red light
+21: GO:0010431                                                 seed maturation
+22: GO:0006355                       regulation of DNA-templated transcription
+23: GO:0009750                                            response to fructose
+24: GO:0034219                            carbohydrate transmembrane transport
+25: GO:0009773              photosynthetic electron transport in photosystem I
+26: GO:0009891                     positive regulation of biosynthetic process
+27: GO:0015979                                                  photosynthesis
+28: GO:0006879                              intracellular iron ion homeostasis
+29: GO:0071215                     cellular response to abscisic acid stimulus
+30: GO:0055085                                         transmembrane transport
+31: GO:0006970                                      response to osmotic stress
+32: GO:0071491                                  cellular response to red light
+33: GO:0010117                                                 photoprotection
+34: GO:0009649                                  entrainment of circadian clock
+35: GO:0120255                          olefinic compound biosynthetic process
+36: GO:0010017                          red or far-red light signaling pathway
+37: GO:0009409                                                response to cold
+38: GO:0009909                                regulation of flower development
+39: GO:0010162                                           seed dormancy process
+40: GO:0009686                                gibberellin biosynthetic process
+41: GO:0009765                                photosynthesis, light harvesting
+42: GO:0006740                                              NADPH regeneration
+43: GO:0006873                        intracellular monoatomic ion homeostasis
+44: GO:0015770                                               sucrose transport
+45: GO:0009414                                   response to water deprivation
+46: GO:0009704                                                   de-etiolation
+         GO.ID                                                            Term
+    n_annotated n_DE  fold weight01 classic_FDR
+ 1:          21   17 17.17  1.2e-19     5.2e-17
+ 2:         362   40  2.34  1.5e-08     5.4e-05
+ 3:          86   21  5.16  1.7e-08     7.0e-08
+ 4:          65   17  5.54  1.7e-08     7.5e-07
+ 5:          18    9 10.59  3.7e-08     4.4e-06
+ 6:         147   26  3.74  1.2e-06     7.5e-07
+ 7:          29    7  5.11  1.3e-06     1.3e-02
+ 8:          34   10  6.21  2.4e-06     2.4e-04
+ 9:          28    9  6.82  3.4e-06     2.9e-04
+10:          11    6 11.54  4.1e-06     3.3e-04
+11:         596   49  1.74  1.5e-05     4.9e-03
+12:          14    6  9.09  2.4e-05     1.4e-03
+13:          27    8  6.25  2.4e-05     1.4e-03
+14:         844  108  2.71  3.5e-05     9.8e-19
+15:         168   34  4.28  5.3e-05     9.2e-11
+16:          16    6  7.89  5.8e-05     3.1e-03
+17:          16    6  7.89  5.8e-05     3.1e-03
+18:          11    5  9.62  8.5e-05     4.1e-03
+19:          64   13  4.29  9.7e-05     5.5e-04
+20:          62   11  3.75  1.4e-04     5.7e-03
+21:          78   15  4.07  3.1e-04     2.8e-04
+22:        1872  117  1.32  3.1e-04     2.7e-02
+23:          16    5  6.58  6.6e-04     2.3e-02
+24:          58    8  2.92  7.5e-04     1.2e-01
+25:          17    5  6.25  9.0e-04     3.0e-02
+26:         559   32  1.21  9.0e-04     1.0e+00
+27:         248   52  4.43  1.2e-03     2.9e-17
+28:          46    8  3.67  1.3e-03     3.9e-02
+29:         252   14  1.17  1.3e-03     1.0e+00
+30:        1205   82  1.44  1.3e-03     1.7e-02
+31:         583   42  1.52  1.8e-03     1.0e-01
+32:          16    4  5.26  2.2e-03     1.2e-01
+33:          13    4  6.56  2.5e-03     6.8e-02
+34:          22    5  4.81  3.1e-03     8.0e-02
+35:          61    6  2.08  3.2e-03     6.3e-01
+36:          72   10  2.94  3.2e-03     5.6e-02
+37:         418   38  1.92  3.6e-03     4.1e-03
+38:         143   12  1.78  4.1e-03     4.3e-01
+39:          51    9  3.73  5.4e-03     2.1e-02
+40:          25    5  4.24  5.6e-03     1.2e-01
+41:          38   22 12.22  6.1e-03     3.0e-17
+42:          27    3  2.34  6.5e-03     9.4e-01
+43:         191   15  1.66  7.0e-03     4.2e-01
+44:          17    4  5.00  7.2e-03     1.4e-01
+45:         442   37  1.77  7.8e-03     2.0e-02
+46:          18    4  4.71  8.9e-03     1.7e-01
+    n_annotated n_DE  fold weight01 classic_FDR
+
+Wrote 2355 DE gene IDs to froussios2019_DE_genes_noSample_6_IDs_v2.txt

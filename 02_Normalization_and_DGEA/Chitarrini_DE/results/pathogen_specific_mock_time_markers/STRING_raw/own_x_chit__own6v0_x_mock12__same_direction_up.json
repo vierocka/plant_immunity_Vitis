@@ -1,0 +1,1 @@
+[{"category": "InterPro", "term": "IPR044678", "number_of_genes": 4, "number_of_genes_in_background": 4, "ncbiTaxonId": 29760, "inputGenes": ["29760.E0CPV3", "29760.F6HP50", "29760.F6HQA6", "29760.F6I189"], "preferredNames": ["E0CPV3_VITVI", "F6HP50_VITVI", "F6HQA6_VITVI", "F6I189_VITVI"], "p_value": 2.17e-07, "fdr": 0.0012, "description": "Cold-regulated protein 27/28"}]

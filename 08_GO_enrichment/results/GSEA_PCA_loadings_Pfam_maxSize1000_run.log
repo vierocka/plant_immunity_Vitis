@@ -1,0 +1,46 @@
+variance explained PC1-4 (%): 40.3 12.2 11.4 8.2 
+PC1 loadings vs saved: r = 1.000000
+PC2 loadings vs saved: r = 1.000000
+PC3 loadings vs saved: r = 1.000000
+PC4 loadings vs saved: r = 1.000000
+       genotype  time   PC1   PC2   PC3   PC4
+         <char> <int> <num> <num> <num> <num>
+ 1:       Rpv12     0 -79.4 -47.0  34.0   9.4
+ 2:       Rpv12     6  22.7 -11.9  17.8 -16.1
+ 3:       Rpv12    24 -39.9   2.9  13.5 -44.6
+ 4:     Rpv12+1     0 -62.0 -17.8 -46.7  20.1
+ 5:     Rpv12+1     6  28.8   0.4 -45.1  -5.6
+ 6:     Rpv12+1    24  -0.6  -3.7 -43.4  -6.1
+ 7:   Rpv12+1+3     0  60.2 -20.3  15.6  -0.2
+ 8:   Rpv12+1+3     6  77.6 -12.1   9.5  -2.1
+ 9:   Rpv12+1+3    24  49.1 -18.5   9.9  19.8
+10: Susceptible     0 -11.9  43.3  10.2  -2.6
+11: Susceptible     6 -28.8  38.2   5.4 -10.9
+12: Susceptible    24 -15.8  46.5  19.2  39.0
+collection sizes (sets of size 15-500 in the vsSusc Rpv12 0 hpi universe):
+          GO_TAIR   GO_STRING_Athal   GO_STRING_Vitis          KEGG_vvi 
+             1809              1918              1655               129 
+         KEGG_ath Pfam_STRING_Vitis 
+              134               227 
+Pfam sets with 15-500 genes: 227 | 501-1000: 2 | >1000: 0 
+PF01535 PF00931 
+    614     569 
+[ 1/4] PCA|PC1  Pfam_STRING_Vitis  sets  229  padj<0.05: 53 (NES>0 10)
+[ 2/4] PCA|PC2  Pfam_STRING_Vitis  sets  229  padj<0.05: 15 (NES>0 9)
+[ 3/4] PCA|PC3  Pfam_STRING_Vitis  sets  229  padj<0.05: 21 (NES>0 11)
+[ 4/4] PCA|PC4  Pfam_STRING_Vitis  sets  229  padj<0.05: 44 (NES>0 31)
+Key: <PC>
+       PC Pfam_STRING_Vitis
+   <char>             <int>
+1:    PC1                53
+2:    PC2                15
+3:    PC3                21
+4:    PC4                44
+
+NB-ARC (PF00931):
+       PC  size       NES         pval        padj leadingEdge_n
+   <char> <int>     <num>        <num>       <num>         <int>
+1:    PC1   569 -1.070975 2.287712e-01 0.427817746           216
+2:    PC2   569  1.384487 1.647265e-03 0.037027592           110
+3:    PC3   569  1.426298 7.247741e-05 0.004894297           144
+4:    PC4   569 -1.223179 8.837501e-03 0.045995178           114

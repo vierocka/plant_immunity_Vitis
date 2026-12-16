@@ -1,0 +1,1954 @@
+GO.ID	Term	n_annotated	n_DE	n_expected	Rank in classic	weight01	classic	classic_FDR	fold	DE_genes
+GO:0009451	RNA modification	290	142	19.59	1	1e-30	1e-30	1.6965922352517e-86	7.25	AT1G03510,AT1G03540,AT1G04840,AT1G06140,AT1G08070,AT1G09190,AT1G09220,AT1G09410,AT1G14470,AT1G15510,AT1G16480,AT1G17630,AT1G20230,AT1G25360,AT1G31430,AT1G31790,AT1G32415,AT1G34160,AT1G43980,AT1G53600,AT1G56345,AT1G56570,AT1G56690,AT1G62260,AT1G64310,AT1G68720,AT1G68930,AT1G69350,AT1G71420,AT1G71460,AT1G74230,AT1G74400,AT1G74630,AT1G77010,AT1G77170,AT2G01510,AT2G02750,AT2G03380,AT2G03880,AT2G04860,AT2G13600,AT2G17210,AT2G22070,AT2G22410,AT2G27610,AT2G29760,AT2G33680,AT2G33760,AT2G34400,AT2G35030,AT2G36730,AT2G37310,AT2G39620,AT2G44880,AT2G45350,AT3G01580,AT3G02330,AT3G03580,AT3G03920,AT3G08820,AT3G11460,AT3G12770,AT3G13770,AT3G13880,AT3G14730,AT3G15130,AT3G16610,AT3G18840,AT3G20730,AT3G21470,AT3G22690,AT3G23330,AT3G23830,AT3G24000,AT3G25060,AT3G25970,AT3G26540,AT3G26782,AT3G28640,AT3G28660,AT3G47530,AT3G47840,AT3G49142,AT3G49170,AT3G49710,AT3G50420,AT3G53360,AT3G56550,AT3G57150,AT3G58590,AT3G62890,AT4G02750,AT4G08210,AT4G11690,AT4G13650,AT4G14050,AT4G14170,AT4G14820,AT4G15720,AT4G16835,AT4G18520,AT4G18750,AT4G18840,AT4G19191,AT4G19220,AT4G20770,AT4G25730,AT4G30700,AT4G31070,AT4G33170,AT4G33990,AT4G35130,AT4G37170,AT4G38010,AT4G39530,AT4G39952,AT5G06540,AT5G08305,AT5G08490,AT5G09950,AT5G13680,AT5G15300,AT5G15340,AT5G16860,AT5G19020,AT5G27110,AT5G37570,AT5G39350,AT5G39680,AT5G40405,AT5G40410,AT5G42450,AT5G44780,AT5G46460,AT5G47460,AT5G52850,AT5G56310,AT5G59200,AT5G61030,AT5G61800,AT5G65570,AT5G66500
+GO:0080156	mitochondrial mRNA modification	25	11	1.69	10	2.3e-07	2.3e-07	4.5373044472387e-05	6.51	AT1G06140,AT1G74230,AT2G13600,AT3G02330,AT3G12770,AT4G11690,AT4G30700,AT5G08490,AT5G19020,AT5G44780,AT5G61030
+GO:0016554	cytidine to uridine editing	20	8	1.35	12	2.5e-05	2.5e-05	0.00414105446987904	5.93	AT1G62260,AT1G74230,AT3G02330,AT3G11460,AT4G14050,AT4G30700,AT5G44780,AT5G61030
+GO:0002229	defense response to oomycetes	57	13	3.85	13	0.00024	8.4e-05	0.0126561155368535	3.38	AT1G58602,AT1G59870,AT1G73805,AT2G32680,AT3G22231,AT3G23550,AT4G00270,AT4G04960,AT4G14400,AT4G24970,AT5G24660,AT5G42120,AT5G65600
+GO:0009409	response to cold	401	44	27.09	20	3e-04	0.00096	0.0939987066144536	1.62	AT1G10760,AT1G20840,AT1G22770,AT1G33410,AT1G35210,AT1G43160,AT1G63250,AT1G77030,AT1G79440,AT2G17840,AT2G17870,AT2G19450,AT2G21060,AT2G21660,AT2G25930,AT2G28900,AT2G42530,AT3G22310,AT3G22330,AT3G22690,AT3G23250,AT3G23830,AT3G50260,AT3G53460,AT3G57260,AT3G59370,AT4G04330,AT4G11890,AT4G13850,AT4G14400,AT4G17090,AT4G33980,AT4G36020,AT4G39260,AT5G40010,AT5G42900,AT5G52310,AT5G54770,AT5G57380,AT5G61030,AT5G62390,AT5G65300,AT5G65940,AT5G67320
+GO:0048544	recognition of pollen	48	10	3.24	21	5e-04	0.00117	0.108502479096438	3.09	AT1G61360,AT1G61390,AT1G61400,AT1G61420,AT1G61440,AT1G61460,AT1G61610,AT1G65790,AT1G65800,AT4G05410
+GO:0005983	starch catabolic process	20	6	1.35	22	0.00159	0.00159	0.137652773554976	4.44	AT1G10760,AT1G69830,AT3G52180,AT4G09020,AT4G17090,AT5G26570
+GO:0042793	plastid transcription	15	5	1.01	26	0.00236	0.00236	0.177194533805829	4.95	AT1G69200,AT1G74850,AT3G17170,AT4G14510,AT5G67570
+GO:0006997	nucleus organization	37	6	2.5	63	0.00236	0.03599	1	2.4	AT1G67230,AT1G68790,AT1G71360,AT2G34260,AT4G26455,AT5G62440
+GO:1900864	mitochondrial RNA modification	30	14	2.03	8	0.00268	1.9e-09	4.75571981617353e-07	6.9	AT1G06140,AT1G64310,AT1G74230,AT2G13600,AT3G02330,AT3G12770,AT3G13880,AT3G23830,AT4G11690,AT4G30700,AT5G08490,AT5G19020,AT5G44780,AT5G61030
+GO:0000302	response to reactive oxygen species	142	15	9.59	89	0.00271	0.05625	1	1.56	AT1G04580,AT1G22770,AT1G61120,AT1G66950,AT2G40750,AT3G23020,AT3G25250,AT3G28580,AT3G56090,AT4G11170,AT4G23140,AT5G19790,AT5G42380,AT5G52310,AT5G67480
+GO:0009749	response to glucose	65	10	4.39	37	0.00275	0.01134	0.598787538920216	2.28	AT1G19200,AT1G20840,AT1G28330,AT1G56570,AT1G61800,AT2G19450,AT2G28900,AT2G36390,AT3G59370,AT5G64750
+GO:0050658	RNA transport	28	5	1.89	65	0.00277	0.03732	1	2.65	AT1G33410,AT2G21660,AT3G23830,AT4G13850,AT4G39260
+GO:0050688	regulation of defense response to virus	16	5	1.08	28	0.00324	0.00324	0.22615937819069	4.63	AT2G21660,AT2G25620,AT3G23830,AT4G13850,AT4G39260
+GO:0045036	protein targeting to chloroplast	18	5	1.22	32	0.00568	0.00568	0.346741163111007	4.1	AT2G16640,AT3G16620,AT4G02510,AT4G09080,AT4G26670
+GO:0009651	response to salt stress	454	40	30.67	81	0.00641	0.05032	1	1.3	AT1G18630,AT1G31690,AT1G35210,AT1G43160,AT1G52050,AT1G52060,AT1G52070,AT1G56060,AT1G56570,AT1G59870,AT2G03380,AT2G17840,AT2G18190,AT2G19450,AT2G20880,AT2G21660,AT2G36270,AT2G47460,AT3G22310,AT3G23250,AT3G23830,AT3G27550,AT3G48850,AT3G49580,AT3G57180,AT4G04330,AT4G11890,AT4G13850,AT4G23600,AT4G26630,AT4G36020,AT5G11150,AT5G24270,AT5G24660,AT5G40010,AT5G52310,AT5G57630,AT5G65300,AT5G66020,AT5G67480
+GO:0006364	rRNA processing	94	14	6.35	30	0.00761	0.0041	0.266708906778261	2.2	AT1G15440,AT1G48920,AT1G66260,AT2G40360,AT3G11964,AT3G17170,AT3G57180,AT4G14510,AT4G25630,AT4G25730,AT5G18570,AT5G40310,AT5G46580,AT5G66540
+GO:0042752	regulation of circadian rhythm	52	9	3.51	34	0.00967	0.00746	0.428543525319831	2.56	AT1G17070,AT1G22770,AT2G25930,AT2G40080,AT3G20810,AT3G46640,AT4G33980,AT5G42900,AT5G60100
+GO:0016579	protein deubiquitination	45	8	3.04	36	0.00969	0.00969	0.525710108605561	2.63	AT1G65110,AT1G65120,AT1G65130,AT2G27630,AT2G27650,AT2G32780,AT4G22410,AT5G61940
+GO:0009737	response to abscisic acid	566	47	38.23	101	0.01128	0.08126	1	1.23	
+GO:0019941	modification-dependent protein catabolic process	213	8	14.39	1253	0.01331	0.97882	1	0.56	
+GO:1900865	chloroplast RNA modification	15	4	1.01	39	0.01548	0.01548	0.755968642882197	3.96	
+GO:0010588	cotyledon vascular tissue pattern formation	15	4	1.01	40	0.01548	0.01548	0.755968642882197	3.96	
+GO:0007623	circadian rhythm	143	21	9.66	18	0.01824	6e-04	0.0618957937982942	2.17	
+GO:0003006	developmental process involved in reproduction	1325	79	89.51	1061	0.01983	0.90011	1	0.88	
+GO:0009617	response to bacterium	497	37	33.57	249	0.02106	0.29084	1	1.1	
+GO:0097305	response to alcohol	576	50	38.91	68	0.02503	0.03954	1	1.29	
+GO:0090615	mitochondrial mRNA processing	10	3	0.68	47	0.02575	0.02575	0.984031283433077	4.41	
+GO:0045912	negative regulation of carbohydrate metabolic process	10	3	0.68	48	0.02575	0.02575	0.984031283433077	4.41	
+GO:0009963	positive regulation of flavonoid biosynthetic process	10	3	0.68	49	0.02575	0.02575	0.984031283433077	4.41	
+GO:0009873	ethylene-activated signaling pathway	82	10	5.54	76	0.02748	0.04891	1	1.81	
+GO:0009787	regulation of abscisic acid-activated signaling pathway	116	8	7.84	462	0.02985	0.52861	1	1.02	
+GO:0032502	developmental process	2843	153	192.05	1369	0.03017	0.9997	1	0.8	
+GO:0099402	plant organ development	1121	59	75.73	1277	0.03069	0.98636	1	0.78	
+GO:0009414	response to water deprivation	430	38	29.05	86	0.03136	0.05332	1	1.31	
+GO:0031425	chloroplast RNA processing	27	5	1.82	59	0.0324	0.0324	1	2.75	
+GO:0009608	response to symbiont	11	3	0.74	60	0.03367	0.03367	1	4.05	
+GO:0009266	response to temperature stimulus	638	68	43.1	14	0.03612	0.00011	0.0148553344316192	1.58	
+GO:0016556	mRNA modification	37	14	2.5	9	0.04152	5.2e-08	1.13590520159575e-05	5.6	
+GO:0048731	system development	1891	112	127.74	1167	0.04152	0.94853	1	0.88	
+GO:2000028	regulation of photoperiodism, flowering	96	11	6.48	91	0.04169	0.05855	1	1.7	
+GO:1902290	positive regulation of defense response to oomycetes	12	3	0.81	70	0.04269	0.04269	1	3.7	
+GO:0000304	response to singlet oxygen	12	3	0.81	71	0.04269	0.04269	1	3.7	
+GO:0080027	response to herbivore	21	4	1.42	78	0.04928	0.04928	1	2.82	
+GO:1902074	response to salt	50	7	3.38	80	0.0495	0.0495	1	2.07	
+GO:0016070	RNA metabolic process	2490	307	168.2	3	0.05111	1e-30	5.60078437853236e-28	1.83	
+GO:0019375	galactolipid biosynthetic process	13	3	0.88	83	0.05279	0.05279	1	3.41	
+GO:0006075	(1->3)-beta-D-glucan biosynthetic process	13	3	0.88	84	0.05279	0.05279	1	3.41	
+GO:0033198	response to ATP	13	3	0.88	85	0.05279	0.05279	1	3.41	
+GO:0002237	response to molecule of bacterial origin	52	7	3.51	92	0.05549	0.05913	1	1.99	
+GO:0080188	gene silencing by siRNA-directed DNA methylation	41	6	2.77	87	0.05556	0.05556	1	2.17	
+GO:0000122	negative regulation of transcription by RNA polymerase II	22	4	1.49	90	0.05713	0.05713	1	2.68	
+GO:0046903	secretion	43	3	2.9	524	0.05716	0.56279	1	1.03	
+GO:0000963	mitochondrial RNA processing	24	6	1.62	31	0.06349	0.00438	0.276153117459736	3.7	
+GO:0032784	regulation of DNA-templated transcription elongation	14	3	0.95	95	0.06392	0.06392	1	3.16	
+GO:0006457	protein folding	133	15	8.98	62	0.06408	0.03469	1	1.67	
+GO:0051644	plastid localization	22	3	1.49	160	0.06751	0.18285	1	2.01	
+GO:0061982	meiosis I cell cycle process	60	5	4.05	317	0.06755	0.38182	1	1.23	
+GO:0002097	tRNA wobble base modification	16	2	1.08	251	0.06755	0.29486	1	1.85	
+GO:1902532	negative regulation of intracellular signal transduction	21	2	1.42	345	0.06758	0.41967	1	1.41	
+GO:0009559	embryo sac central cell differentiation	23	2	1.55	389	0.06759	0.46648	1	1.29	
+GO:0016036	cellular response to phosphate starvation	76	9	5.13	97	0.06953	0.06953	1	1.75	
+GO:0031347	regulation of defense response	264	27	17.83	42	0.07411	0.02031	0.904579077329808	1.51	
+GO:0009750	response to fructose	16	3	1.08	103	0.08906	0.08906	1	2.78	
+GO:0019762	glucosinolate catabolic process	16	3	1.08	104	0.08906	0.08906	1	2.78	
+GO:0051555	flavonol biosynthetic process	16	3	1.08	105	0.08906	0.08906	1	2.78	
+GO:0046488	phosphatidylinositol metabolic process	65	5	4.39	382	0.08938	0.44982	1	1.14	
+GO:0010305	leaf vascular tissue pattern formation	26	4	1.76	108	0.09466	0.09466	1	2.27	
+GO:0006355	regulation of DNA-templated transcription	1571	118	106.12	117	0.09661	0.11185	1	1.11	
+GO:0072527	pyrimidine-containing compound metabolic process	46	4	3.11	313	0.09738	0.37759	1	1.29	
+GO:0047484	regulation of response to osmotic stress	52	3	3.51	683	0.09765	0.69178	1	0.85	
+GO:0009083	branched-chain amino acid catabolic process	17	3	1.15	111	0.10294	0.10294	1	2.61	
+GO:0009627	systemic acquired resistance	75	7	5.07	205	0.11075	0.24215	1	1.38	
+GO:0000373	Group II intron splicing	28	4	1.89	120	0.11685	0.11685	1	2.12	
+GO:1900426	positive regulation of defense response to bacterium	28	4	1.89	121	0.11685	0.11685	1	2.12	
+GO:0001522	pseudouridine synthesis	18	3	1.22	122	0.11762	0.11762	1	2.46	
+GO:0009407	toxin catabolic process	39	5	2.63	124	0.12017	0.12017	1	1.9	
+GO:0015980	energy derivation by oxidation of organic compounds	161	4	10.88	1318	0.12161	0.9958	1	0.37	
+GO:0006950	response to stress	2923	221	197.45	52	0.12205	0.02743	0.984031283433077	1.12	
+GO:0009267	cellular response to starvation	141	16	9.52	56	0.12562	0.0284	0.984031283433077	1.68	
+GO:0016553	base conversion or substitution editing	22	9	1.49	11	0.12956	6.3e-06	0.00111277002520878	6.04	
+GO:0036294	cellular response to decreased oxygen levels	177	14	11.96	264	0.13037	0.30909	1	1.17	
+GO:0071826	protein-RNA complex organization	38	4	2.57	214	0.13046	0.25322	1	1.56	
+GO:0009312	oligosaccharide biosynthetic process	32	3	2.16	306	0.13055	0.36846	1	1.39	
+GO:0007127	meiosis I	59	4	3.99	544	0.13067	0.57091	1	1	
+GO:0034308	primary alcohol metabolic process	19	3	1.28	130	0.13302	0.13302	1	2.34	
+GO:0009631	cold acclimation	52	6	3.51	133	0.13659	0.13659	1	1.71	
+GO:0009615	response to virus	109	12	7.36	94	0.13932	0.06373	1	1.63	
+GO:0071806	protein transmembrane transport	74	8	5	125	0.14062	0.12521	1	1.6	
+GO:2000068	regulation of defense response to insect	10	2	0.68	134	0.14311	0.14311	1	2.94	
+GO:0110102	ribulose bisphosphate carboxylase complex assembly	10	2	0.68	135	0.14311	0.14311	1	2.94	
+GO:1902347	response to strigolactone	10	2	0.68	136	0.14311	0.14311	1	2.94	
+GO:0042274	ribosomal small subunit biogenesis	10	2	0.68	137	0.14311	0.14311	1	2.94	
+GO:0070192	chromosome organization involved in meiotic cell cycle	40	4	2.7	241	0.14311	0.28379	1	1.48	
+GO:0006631	fatty acid metabolic process	222	11	15	1041	0.1437	0.89182	1	0.73	
+GO:0046434	organophosphate catabolic process	61	3	4.12	866	0.14378	0.78988	1	0.73	
+GO:1900140	regulation of seedling development	105	5	7.09	958	0.14405	0.8458	1	0.71	
+GO:0009846	pollen germination	53	6	3.58	138	0.14582	0.14582	1	1.68	
+GO:0009751	response to salicylic acid	182	17	12.29	115	0.14597	0.10871	1	1.38	
+GO:0002221	pattern recognition receptor signaling pathway	31	4	2.09	140	0.15385	0.15385	1	1.91	
+GO:0009664	plant-type cell wall organization	134	10	9.05	344	0.15723	0.41961	1	1.1	
+GO:0051707	response to other organism	1145	87	77.35	128	0.16282	0.12994	1	1.12	
+GO:0009863	salicylic acid mediated signaling pathway	62	6	4.19	203	0.16561	0.23979	1	1.43	
+GO:1900057	positive regulation of leaf senescence	21	3	1.42	145	0.16571	0.16571	1	2.11	
+GO:0009753	response to jasmonic acid	204	16	13.78	261	0.16725	0.3038	1	1.16	
+GO:0006563	L-serine metabolic process	11	2	0.74	146	0.16743	0.16743	1	2.7	
+GO:1901259	chloroplast rRNA processing	11	2	0.74	147	0.16743	0.16743	1	2.7	
+GO:0042753	positive regulation of circadian rhythm	11	2	0.74	148	0.16743	0.16743	1	2.7	
+GO:0031930	mitochondria-nucleus signaling pathway	11	2	0.74	149	0.16743	0.16743	1	2.7	
+GO:0030261	chromosome condensation	11	2	0.74	150	0.16743	0.16743	1	2.7	
+GO:0009744	response to sucrose	79	8	5.34	142	0.17376	0.16318	1	1.5	
+GO:0042273	ribosomal large subunit biogenesis	22	3	1.49	161	0.18285	0.18285	1	2.01	
+GO:0046683	response to organophosphorus	16	4	1.08	41	0.18885	0.01956	0.904579077329808	3.7	
+GO:0070482	response to oxygen levels	214	17	14.46	238	0.18892	0.27839	1	1.18	
+GO:0007276	gamete generation	58	6	3.92	173	0.18902	0.19583	1	1.53	
+GO:0009668	plastid membrane organization	45	4	3.04	304	0.18925	0.3619	1	1.32	
+GO:0005982	starch metabolic process	71	10	4.8	43	0.19096	0.02038	0.904579077329808	2.08	
+GO:0042026	protein refolding	12	2	0.81	168	0.19237	0.19237	1	2.47	
+GO:0000380	alternative mRNA splicing, via spliceosome	12	2	0.81	169	0.19237	0.19237	1	2.47	
+GO:1900150	regulation of defense response to fungus	34	4	2.3	172	0.1946	0.1946	1	1.74	
+GO:0050789	regulation of biological process	3852	237	260.21	1214	0.19638	0.9668	1	0.91	
+GO:0019432	triglyceride biosynthetic process	23	3	1.55	177	0.20044	0.20044	1	1.94	
+GO:0010555	response to mannitol	23	3	1.55	178	0.20044	0.20044	1	1.94	
+GO:1900457	regulation of brassinosteroid mediated signaling pathway	23	3	1.55	179	0.20044	0.20044	1	1.94	
+GO:0007140	male meiotic nuclear division	23	3	1.55	180	0.20044	0.20044	1	1.94	
+GO:0042908	xenobiotic transport	69	6	4.66	277	0.20049	0.32243	1	1.29	
+GO:0055080	monoatomic cation homeostasis	151	9	10.2	712	0.2017	0.69904	1	0.88	
+GO:0042744	hydrogen peroxide catabolic process	71	7	4.8	181	0.20212	0.20212	1	1.46	
+GO:0009624	response to nematode	84	8	5.67	187	0.20579	0.20579	1	1.41	
+GO:0006413	translational initiation	47	5	3.17	189	0.20936	0.20936	1	1.58	
+GO:0080135	regulation of cellular response to stress	78	7	5.27	231	0.20942	0.27368	1	1.33	
+GO:0006817	phosphate ion transport	24	3	1.62	196	0.21765	0.2184	1	1.85	
+GO:0042255	ribosome assembly	13	2	0.88	194	0.21775	0.21775	1	2.27	
+GO:0010449	root meristem growth	49	4	3.31	363	0.21792	0.42433	1	1.21	
+GO:0000160	phosphorelay signal transduction system	118	14	7.97	53	0.22066	0.02776	0.984031283433077	1.76	
+GO:0006979	response to oxidative stress	388	35	26.21	73	0.22867	0.04864	1	1.34	
+GO:0009553	embryo sac development	137	10	9.25	381	0.22943	0.44737	1	1.08	
+GO:0009909	regulation of flower development	135	8	9.12	713	0.23091	0.69967	1	0.88	
+GO:0080092	regulation of pollen tube growth	25	3	1.69	200	0.23667	0.23667	1	1.78	
+GO:0010315	auxin export across the plasma membrane	25	3	1.69	201	0.23667	0.23667	1	1.78	
+GO:0098771	inorganic ion homeostasis	149	10	10.07	520	0.23742	0.55561	1	0.99	
+GO:0048468	cell development	274	18	18.51	556	0.23766	0.58452	1	0.97	
+GO:0009408	response to heat	251	21	16.96	159	0.23936	0.18188	1	1.24	
+GO:0007292	female gamete generation	14	2	0.95	207	0.24339	0.24339	1	2.11	
+GO:1905156	negative regulation of photosynthesis	14	2	0.95	208	0.24339	0.24339	1	2.11	
+GO:0010200	response to chitin	14	2	0.95	209	0.24339	0.24339	1	2.11	
+GO:0043085	positive regulation of catalytic activity	14	2	0.95	210	0.24339	0.24339	1	2.11	
+GO:0010044	response to aluminum ion	14	2	0.95	211	0.24339	0.24339	1	2.11	
+GO:0070585	protein localization to mitochondrion	30	3	2.03	280	0.24342	0.33064	1	1.48	
+GO:0045143	homologous chromosome segregation	34	3	2.3	338	0.24407	0.40589	1	1.3	
+GO:0019827	stem cell population maintenance	84	5	5.67	674	0.24412	0.67851	1	0.88	
+GO:1990778	protein localization to cell periphery	24	2	1.62	401	0.24416	0.48904	1	1.23	
+GO:0001678	intracellular glucose homeostasis	24	2	1.62	402	0.24416	0.48904	1	1.23	
+GO:0019395	fatty acid oxidation	40	3	2.7	451	0.24418	0.51315	1	1.11	
+GO:0009943	adaxial/abaxial axis specification	26	2	1.76	470	0.24419	0.5323	1	1.14	
+GO:0007166	cell surface receptor signaling pathway	120	11	8.11	167	0.25224	0.18696	1	1.36	
+GO:0032501	multicellular organismal process	2618	145	176.85	1343	0.25454	0.99805	1	0.82	
+GO:1901699	cellular response to nitrogen compound	26	3	1.76	215	0.2552	0.2552	1	1.7	
+GO:0031349	positive regulation of defense response	117	14	7.9	50	0.26681	0.02602	0.984031283433077	1.77	
+GO:0006749	glutathione metabolic process	39	4	2.63	223	0.26843	0.26843	1	1.52	
+GO:0080022	primary root development	39	4	2.63	224	0.26843	0.26843	1	1.52	
+GO:0071230	cellular response to amino acid stimulus	15	2	1.01	227	0.26914	0.26914	1	1.98	
+GO:0006573	valine metabolic process	15	2	1.01	228	0.26914	0.26914	1	1.98	
+GO:0009649	entrainment of circadian clock	15	2	1.01	229	0.26914	0.26914	1	1.98	
+GO:0000966	RNA 5'-end processing	15	2	1.01	230	0.26914	0.26914	1	1.98	
+GO:0071470	cellular response to osmotic stress	54	4	3.65	411	0.26943	0.49994	1	1.1	
+GO:0048825	cotyledon development	48	7	3.24	69	0.27238	0.04093	1	2.16	
+GO:0045814	negative regulation of gene expression, epigenetic	108	10	7.3	171	0.29176	0.19319	1	1.37	
+GO:0044419	biological process involved in interspecies interaction between organisms	1159	88	78.29	127	0.29217	0.12983	1	1.12	
+GO:0032103	positive regulation of response to external stimulus	107	13	7.23	54	0.29361	0.02796	0.984031283433077	1.8	
+GO:0002833	positive regulation of response to biotic stimulus	107	13	7.23	55	0.29361	0.02796	0.984031283433077	1.8	
+GO:0010558	negative regulation of macromolecule biosynthetic process	462	34	31.21	279	0.29449	0.32525	1	1.09	
+GO:0045995	regulation of embryonic development	16	2	1.08	252	0.29486	0.29486	1	1.85	
+GO:2000038	regulation of stomatal complex development	16	2	1.08	253	0.29486	0.29486	1	1.85	
+GO:0015740	C4-dicarboxylate transport	16	2	1.08	254	0.29486	0.29486	1	1.85	
+GO:0090056	regulation of chlorophyll metabolic process	26	3	1.76	216	0.29497	0.2552	1	1.7	
+GO:0051170	import into nucleus	28	3	1.89	250	0.29501	0.29276	1	1.59	
+GO:0098869	cellular oxidant detoxification	134	11	9.05	258	0.29545	0.29545	1	1.22	
+GO:1901570	fatty acid derivative biosynthetic process	35	2	2.36	687	0.29545	0.69469	1	0.85	
+GO:0009058	biosynthetic process	4605	264	311.07	1373	0.29834	0.9998	1	0.85	
+GO:0006970	response to osmotic stress	545	49	36.82	45	0.29963	0.02408	0.984031283433077	1.33	
+GO:0045037	protein import into chloroplast stroma	29	3	1.96	268	0.31168	0.31168	1	1.53	
+GO:0034605	cellular response to heat	53	5	3.58	246	0.31467	0.28665	1	1.4	
+GO:0009890	negative regulation of biosynthetic process	479	36	32.36	234	0.31898	0.2744	1	1.11	
+GO:0009718	anthocyanin-containing compound biosynthetic process	29	3	1.96	269	0.32036	0.31168	1	1.53	
+GO:0051262	protein tetramerization	17	2	1.15	273	0.32045	0.32045	1	1.74	
+GO:0060627	regulation of vesicle-mediated transport	17	2	1.15	274	0.32045	0.32045	1	1.74	
+GO:0033044	regulation of chromosome organization	17	2	1.15	275	0.32045	0.32045	1	1.74	
+GO:0043255	regulation of carbohydrate biosynthetic process	52	4	3.51	397	0.32064	0.47015	1	1.14	
+GO:0008033	tRNA processing	69	5	4.66	413	0.32071	0.50278	1	1.07	
+GO:0050832	defense response to fungus	269	22	18.17	184	0.32113	0.20348	1	1.21	
+GO:0045893	positive regulation of DNA-templated transcription	309	21	20.87	459	0.32141	0.52159	1	1.01	
+GO:0071368	cellular response to cytokinin stimulus	67	6	4.53	260	0.34248	0.29829	1	1.32	
+GO:0009902	chloroplast relocation	16	2	1.08	255	0.34267	0.29486	1	1.85	
+GO:0033500	carbohydrate homeostasis	31	3	2.09	295	0.34267	0.34958	1	1.44	
+GO:0015994	chlorophyll metabolic process	85	5	5.74	680	0.34323	0.68862	1	0.87	
+GO:0034655	nucleobase-containing compound catabolic process	152	6	10.27	1169	0.34442	0.94926	1	0.58	
+GO:0040007	growth	589	32	39.79	1110	0.34571	0.92181	1	0.8	
+GO:1903426	regulation of reactive oxygen species biosynthetic process	18	2	1.22	289	0.34581	0.34581	1	1.64	
+GO:0048766	root hair initiation	18	2	1.22	290	0.34581	0.34581	1	1.64	
+GO:0006406	mRNA export from nucleus	18	2	1.22	291	0.34581	0.34581	1	1.64	
+GO:0009116	nucleoside metabolic process	18	2	1.22	292	0.34581	0.34581	1	1.64	
+GO:0006644	phospholipid metabolic process	189	13	12.77	455	0.34611	0.51471	1	1.02	
+GO:0006397	mRNA processing	192	17	12.97	139	0.35609	0.15301	1	1.31	
+GO:0010928	regulation of auxin mediated signaling pathway	57	6	3.85	165	0.36754	0.18535	1	1.56	
+GO:0006874	intracellular calcium ion homeostasis	32	3	2.16	307	0.36846	0.36846	1	1.39	
+GO:2001006	regulation of cellulose biosynthetic process	19	2	1.28	308	0.37084	0.37084	1	1.56	
+GO:0009416	response to light stimulus	783	43	52.89	1152	0.37122	0.94013	1	0.81	
+GO:0048440	carpel development	74	4	5	771	0.3718	0.74541	1	0.8	
+GO:0008380	RNA splicing	183	16	12.36	156	0.37525	0.17402	1	1.29	
+GO:0032774	RNA biosynthetic process	2158	172	145.78	35	0.37587	0.0086	0.479722571033818	1.18	
+GO:0009793	embryo development ending in seed dormancy	368	29	24.86	195	0.38472	0.21783	1	1.17	
+GO:0051321	meiotic cell cycle	136	10	9.19	369	0.38709	0.43813	1	1.09	
+GO:0019217	regulation of fatty acid metabolic process	21	2	1.42	346	0.38718	0.41967	1	1.41	
+GO:1905393	plant organ formation	113	5	7.63	1036	0.38835	0.88699	1	0.66	
+GO:0045087	innate immune response	222	19	15	152	0.39047	0.17084	1	1.27	
+GO:0045892	negative regulation of DNA-templated transcription	196	17	13.24	153	0.3905	0.17314	1	1.28	
+GO:0120009	intermembrane lipid transfer	20	2	1.35	322	0.39548	0.39548	1	1.48	
+GO:0002238	response to molecule of fungal origin	20	2	1.35	323	0.39548	0.39548	1	1.48	
+GO:0050829	defense response to Gram-negative bacterium	20	2	1.35	324	0.39548	0.39548	1	1.48	
+GO:0070507	regulation of microtubule cytoskeleton organization	20	2	1.35	325	0.39548	0.39548	1	1.48	
+GO:0015996	chlorophyll catabolic process	20	2	1.35	326	0.39548	0.39548	1	1.48	
+GO:0030048	actin filament-based movement	20	2	1.35	327	0.39548	0.39548	1	1.48	
+GO:0006897	endocytosis	51	4	3.45	385	0.39554	0.45502	1	1.16	
+GO:0009626	plant-type hypersensitive response	75	6	5.07	333	0.39603	0.39603	1	1.18	
+GO:0048638	regulation of developmental growth	157	10	10.61	593	0.39621	0.6229	1	0.94	
+GO:0071456	cellular response to hypoxia	175	13	11.82	336	0.40265	0.40265	1	1.1	
+GO:0009637	response to blue light	98	7	6.62	410	0.40886	0.49601	1	1.06	
+GO:0070588	calcium ion transmembrane transport	62	5	4.19	342	0.40916	0.40916	1	1.19	
+GO:0006995	cellular response to nitrogen starvation	21	2	1.42	347	0.41967	0.41967	1	1.41	
+GO:0010233	phloem transport	21	2	1.42	348	0.41967	0.41967	1	1.41	
+GO:0010380	regulation of chlorophyll biosynthetic process	21	2	1.42	349	0.41967	0.41967	1	1.41	
+GO:1901654	response to ketone	21	2	1.42	350	0.41967	0.41967	1	1.41	
+GO:0019253	reductive pentose-phosphate cycle	21	2	1.42	351	0.41967	0.41967	1	1.41	
+GO:0010052	guard cell differentiation	21	2	1.42	352	0.41967	0.41967	1	1.41	
+GO:0048235	pollen sperm cell differentiation	21	2	1.42	353	0.41967	0.41967	1	1.41	
+GO:1901698	response to nitrogen compound	104	10	7.03	143	0.42053	0.16405	1	1.42	
+GO:0010224	response to UV-B	63	5	4.26	361	0.42278	0.42278	1	1.17	
+GO:2000280	regulation of root development	73	6	4.93	310	0.424	0.37141	1	1.22	
+GO:0019722	calcium-mediated signaling	49	4	3.31	364	0.42433	0.42433	1	1.21	
+GO:1901658	glycosyl compound catabolic process	24	4	1.62	98	0.42787	0.0747	1	2.47	
+GO:0046283	anthocyanin-containing compound metabolic process	49	5	3.31	199	0.42814	0.23439	1	1.51	
+GO:0010104	regulation of ethylene-activated signaling pathway	28	2	1.89	545	0.42875	0.57298	1	1.06	
+GO:0006351	DNA-templated transcription	1699	127	114.77	119	0.43613	0.11242	1	1.11	
+GO:0042254	ribosome biogenesis	130	20	8.78	16	0.43675	0.00044	0.0534337242065991	2.28	
+GO:0009736	cytokinin-activated signaling pathway	61	5	4.12	331	0.4395	0.3955	1	1.21	
+GO:0022618	protein-RNA complex assembly	36	3	2.43	374	0.44263	0.44263	1	1.23	
+GO:0009739	response to gibberellin	114	5	7.7	1040	0.44274	0.89141	1	0.65	
+GO:1905039	carboxylic acid transmembrane transport	56	4	3.78	465	0.4429	0.52898	1	1.06	
+GO:2000023	regulation of lateral root development	22	2	1.49	375	0.44335	0.44335	1	1.34	
+GO:0009070	serine family amino acid biosynthetic process	22	2	1.49	376	0.44335	0.44335	1	1.34	
+GO:0008361	regulation of cell size	22	2	1.49	377	0.44335	0.44335	1	1.34	
+GO:0007005	mitochondrion organization	54	4	3.65	412	0.44345	0.49994	1	1.1	
+GO:0048444	floral organ morphogenesis	41	3	2.77	467	0.44352	0.53004	1	1.08	
+GO:0009658	chloroplast organization	182	14	12.29	294	0.44569	0.34651	1	1.14	
+GO:0032787	monocarboxylic acid metabolic process	389	16	26.28	1290	0.4501	0.99056	1	0.61	
+GO:0009611	response to wounding	236	16	15.94	469	0.45141	0.53165	1	1	
+GO:0030163	protein catabolic process	267	13	18.04	1101	0.46506	0.9194	1	0.72	
+GO:0031408	oxylipin biosynthetic process	23	2	1.55	390	0.46648	0.46648	1	1.29	
+GO:0001510	RNA methylation	23	2	1.55	391	0.46648	0.46648	1	1.29	
+GO:0006606	protein import into nucleus	23	2	1.55	392	0.46648	0.46648	1	1.29	
+GO:0046470	phosphatidylcholine metabolic process	23	2	1.55	393	0.46648	0.46648	1	1.29	
+GO:0043562	cellular response to nitrogen levels	30	3	2.03	281	0.467	0.33064	1	1.48	
+GO:0009958	positive gravitropism	38	3	2.57	400	0.47845	0.47845	1	1.17	
+GO:0006952	defense response	1014	70	68.5	372	0.4849	0.44183	1	1.02	
+GO:0015706	nitrate transmembrane transport	24	2	1.62	403	0.48904	0.48904	1	1.23	
+GO:0009415	response to water	440	39	29.72	77	0.49934	0.04895	1	1.31	
+GO:0009892	negative regulation of metabolic process	535	38	36.14	335	0.50258	0.39697	1	1.05	
+GO:0034440	lipid oxidation	50	4	3.38	370	0.50313	0.43974	1	1.18	
+GO:0035265	organ growth	24	2	1.62	404	0.50323	0.48904	1	1.23	
+GO:0120029	proton export across plasma membrane	10	1	0.68	417	0.50325	0.50325	1	1.47	
+GO:0006308	DNA catabolic process	10	1	0.68	418	0.50325	0.50325	1	1.47	
+GO:0009864	induced systemic resistance, jasmonic acid mediated signaling pathway	10	1	0.68	419	0.50325	0.50325	1	1.47	
+GO:0006598	polyamine catabolic process	10	1	0.68	420	0.50325	0.50325	1	1.47	
+GO:2000037	regulation of stomatal complex patterning	10	1	0.68	421	0.50325	0.50325	1	1.47	
+GO:0062014	negative regulation of small molecule metabolic process	10	1	0.68	422	0.50325	0.50325	1	1.47	
+GO:0009954	proximal/distal pattern formation	10	1	0.68	423	0.50325	0.50325	1	1.47	
+GO:0009804	coumarin metabolic process	10	1	0.68	424	0.50325	0.50325	1	1.47	
+GO:0009903	chloroplast avoidance movement	10	1	0.68	425	0.50325	0.50325	1	1.47	
+GO:0009445	putrescine metabolic process	10	1	0.68	426	0.50325	0.50325	1	1.47	
+GO:0006189	'de novo' IMP biosynthetic process	10	1	0.68	427	0.50325	0.50325	1	1.47	
+GO:0045292	mRNA cis splicing, via spliceosome	10	1	0.68	428	0.50325	0.50325	1	1.47	
+GO:0009643	photosynthetic acclimation	10	1	0.68	429	0.50325	0.50325	1	1.47	
+GO:0015691	cadmium ion transport	10	1	0.68	430	0.50325	0.50325	1	1.47	
+GO:0048255	mRNA stabilization	10	1	0.68	431	0.50325	0.50325	1	1.47	
+GO:0010161	red light signaling pathway	10	1	0.68	432	0.50325	0.50325	1	1.47	
+GO:0009231	riboflavin biosynthetic process	10	1	0.68	433	0.50325	0.50325	1	1.47	
+GO:0010374	stomatal complex development	74	5	5	527	0.50339	0.56595	1	1	
+GO:0032879	regulation of localization	130	7	8.78	844	0.50415	0.78348	1	0.8	
+GO:0006402	mRNA catabolic process	72	3	4.86	1008	0.50418	0.8731	1	0.62	
+GO:0048528	post-embryonic root development	141	7	9.52	961	0.50446	0.84764	1	0.74	
+GO:0007389	pattern specification process	200	10	13.51	1010	0.50489	0.87601	1	0.74	
+GO:0006338	chromatin remodeling	275	19	18.58	409	0.50491	0.49397	1	1.02	
+GO:0044085	cellular component biogenesis	884	49	59.72	1158	0.50823	0.94364	1	0.82	
+GO:0009891	positive regulation of biosynthetic process	429	31	28.98	312	0.50985	0.37395	1	1.07	
+GO:0010207	photosystem II assembly	25	2	1.69	439	0.51098	0.51098	1	1.18	
+GO:2000022	regulation of jasmonic acid mediated signaling pathway	25	2	1.69	440	0.51098	0.51098	1	1.18	
+GO:0009960	endosperm development	25	2	1.69	441	0.51098	0.51098	1	1.18	
+GO:0010187	negative regulation of seed germination	25	2	1.69	442	0.51098	0.51098	1	1.18	
+GO:2000012	regulation of auxin polar transport	40	3	2.7	452	0.51315	0.51315	1	1.11	
+GO:0031099	regeneration	26	2	1.76	471	0.5323	0.5323	1	1.14	
+GO:0010638	positive regulation of organelle organization	26	2	1.76	472	0.5323	0.5323	1	1.14	
+GO:0043068	positive regulation of programmed cell death	26	2	1.76	473	0.5323	0.5323	1	1.14	
+GO:1902531	regulation of intracellular signal transduction	40	4	2.7	242	0.53638	0.28379	1	1.48	
+GO:0045132	meiotic chromosome segregation	45	4	3.04	305	0.53653	0.3619	1	1.32	
+GO:0019216	regulation of lipid metabolic process	84	6	5.67	437	0.53681	0.50502	1	1.06	
+GO:0046189	phenol-containing compound biosynthetic process	25	2	1.69	443	0.53681	0.51098	1	1.18	
+GO:0045727	positive regulation of translation	11	1	0.74	474	0.53683	0.53683	1	1.35	
+GO:0051051	negative regulation of transport	11	1	0.74	475	0.53683	0.53683	1	1.35	
+GO:0043242	negative regulation of protein-containing complex disassembly	11	1	0.74	476	0.53683	0.53683	1	1.35	
+GO:0016558	protein import into peroxisome matrix	11	1	0.74	477	0.53683	0.53683	1	1.35	
+GO:1900034	regulation of cellular response to heat	11	1	0.74	478	0.53683	0.53683	1	1.35	
+GO:0071219	cellular response to molecule of bacterial origin	11	1	0.74	479	0.53683	0.53683	1	1.35	
+GO:0045833	negative regulation of lipid metabolic process	11	1	0.74	480	0.53683	0.53683	1	1.35	
+GO:2000032	regulation of secondary shoot formation	11	1	0.74	481	0.53683	0.53683	1	1.35	
+GO:0051211	anisotropic cell growth	11	1	0.74	482	0.53683	0.53683	1	1.35	
+GO:0080036	regulation of cytokinin-activated signaling pathway	11	1	0.74	483	0.53683	0.53683	1	1.35	
+GO:0000289	nuclear-transcribed mRNA poly(A) tail shortening	11	1	0.74	484	0.53683	0.53683	1	1.35	
+GO:0042659	regulation of cell fate specification	11	1	0.74	485	0.53683	0.53683	1	1.35	
+GO:0042147	retrograde transport, endosome to Golgi	11	1	0.74	486	0.53683	0.53683	1	1.35	
+GO:0071329	cellular response to sucrose stimulus	11	1	0.74	487	0.53683	0.53683	1	1.35	
+GO:0035435	phosphate ion transmembrane transport	11	1	0.74	488	0.53683	0.53683	1	1.35	
+GO:0048579	negative regulation of long-day photoperiodism, flowering	11	1	0.74	489	0.53683	0.53683	1	1.35	
+GO:1901652	response to peptide	11	1	0.74	490	0.53683	0.53683	1	1.35	
+GO:0055070	copper ion homeostasis	11	1	0.74	491	0.53683	0.53683	1	1.35	
+GO:0045039	protein insertion into mitochondrial inner membrane	11	1	0.74	492	0.53683	0.53683	1	1.35	
+GO:0051703	biological process involved in intraspecies interaction between organisms	11	1	0.74	493	0.53683	0.53683	1	1.35	
+GO:0009616	RNAi-mediated antiviral immune response	11	1	0.74	494	0.53683	0.53683	1	1.35	
+GO:0010582	floral meristem determinacy	11	1	0.74	495	0.53683	0.53683	1	1.35	
+GO:0010444	guard mother cell differentiation	11	1	0.74	496	0.53683	0.53683	1	1.35	
+GO:0042780	tRNA 3'-end processing	11	1	0.74	497	0.53683	0.53683	1	1.35	
+GO:0005986	sucrose biosynthetic process	11	1	0.74	498	0.53683	0.53683	1	1.35	
+GO:0007178	cell surface receptor protein serine/threonine kinase signaling pathway	11	1	0.74	499	0.53683	0.53683	1	1.35	
+GO:2000379	positive regulation of reactive oxygen species metabolic process	11	1	0.74	500	0.53683	0.53683	1	1.35	
+GO:0048765	root hair cell differentiation	127	7	8.58	807	0.53764	0.76287	1	0.82	
+GO:0009698	phenylpropanoid metabolic process	151	5	10.2	1249	0.53921	0.97833	1	0.49	
+GO:1905392	plant organ morphogenesis	457	24	30.87	1113	0.54002	0.92336	1	0.78	
+GO:0010027	thylakoid membrane organization	42	3	2.84	512	0.54659	0.54659	1	1.06	
+GO:0016042	lipid catabolic process	81	5	5.47	625	0.54711	0.64689	1	0.91	
+GO:0009620	response to fungus	353	27	23.85	236	0.55028	0.2774	1	1.13	
+GO:2000024	regulation of leaf development	27	2	1.82	514	0.55297	0.55297	1	1.1	
+GO:0010214	seed coat development	45	3	3.04	563	0.55311	0.59412	1	0.99	
+GO:0009646	response to absence of light	58	4	3.92	521	0.55716	0.55716	1	1.02	
+GO:0009987	cellular process	10521	701	710.71	933	0.56232	0.83302	1	0.99	
+GO:0010087	phloem or xylem histogenesis	120	7	8.11	719	0.56379	0.70938	1	0.86	
+GO:0031537	regulation of anthocyanin metabolic process	24	2	1.62	405	0.56807	0.48904	1	1.23	
+GO:0036503	ERAD pathway	12	1	0.81	529	0.56815	0.56815	1	1.23	
+GO:0031540	regulation of anthocyanin biosynthetic process	12	1	0.81	530	0.56815	0.56815	1	1.23	
+GO:0000578	embryonic axis specification	12	1	0.81	531	0.56815	0.56815	1	1.23	
+GO:0044027	negative regulation of gene expression via chromosomal CpG island methylation	12	1	0.81	532	0.56815	0.56815	1	1.23	
+GO:0060321	acceptance of pollen	12	1	0.81	533	0.56815	0.56815	1	1.23	
+GO:0000154	rRNA modification	12	1	0.81	534	0.56815	0.56815	1	1.23	
+GO:0009554	megasporogenesis	12	1	0.81	535	0.56815	0.56815	1	1.23	
+GO:0019288	isopentenyl diphosphate biosynthetic process, methylerythritol 4-phosphate pathway	12	1	0.81	536	0.56815	0.56815	1	1.23	
+GO:0010050	vegetative phase change	12	1	0.81	537	0.56815	0.56815	1	1.23	
+GO:0022411	cellular component disassembly	52	3	3.51	684	0.56846	0.69178	1	0.85	
+GO:0009593	detection of chemical stimulus	28	2	1.89	546	0.57298	0.57298	1	1.06	
+GO:0046889	positive regulation of lipid biosynthetic process	28	2	1.89	547	0.57298	0.57298	1	1.06	
+GO:0080147	root hair cell development	106	5	7.16	968	0.57448	0.85155	1	0.7	
+GO:0016102	diterpenoid biosynthetic process	44	3	2.97	551	0.57864	0.57864	1	1.01	
+GO:0170035	L-amino acid catabolic process	44	3	2.97	552	0.57864	0.57864	1	1.01	
+GO:0006259	DNA metabolic process	390	10	26.35	1387	0.58399	0.99995	1	0.38	
+GO:2000031	regulation of salicylic acid mediated signaling pathway	29	2	1.96	558	0.59234	0.59234	1	1.02	
+GO:0051592	response to calcium ion	29	2	1.96	559	0.59234	0.59234	1	1.02	
+GO:0010193	response to ozone	29	2	1.96	560	0.59234	0.59234	1	1.02	
+GO:0034599	cellular response to oxidative stress	67	3	4.53	948	0.59337	0.83971	1	0.66	
+GO:0009630	gravitropism	83	6	5.61	408	0.59377	0.4932	1	1.07	
+GO:0071215	cellular response to abscisic acid stimulus	232	13	15.67	869	0.59415	0.79589	1	0.83	
+GO:0045089	positive regulation of innate immune response	70	7	4.73	170	0.59639	0.19254	1	1.48	
+GO:0051640	organelle localization	44	4	2.97	293	0.59695	0.3462	1	1.35	
+GO:0009875	pollen-pistil interaction	25	2	1.69	444	0.59727	0.51098	1	1.18	
+GO:0010117	photoprotection	13	1	0.88	566	0.59735	0.59735	1	1.14	
+GO:0010225	response to UV-C	13	1	0.88	567	0.59735	0.59735	1	1.14	
+GO:0051223	regulation of protein transport	13	1	0.88	568	0.59735	0.59735	1	1.14	
+GO:1902358	sulfate transmembrane transport	13	1	0.88	569	0.59735	0.59735	1	1.14	
+GO:0010337	regulation of salicylic acid metabolic process	13	1	0.88	570	0.59735	0.59735	1	1.14	
+GO:0048639	positive regulation of developmental growth	13	1	0.88	571	0.59735	0.59735	1	1.14	
+GO:0007163	establishment or maintenance of cell polarity	13	1	0.88	572	0.59735	0.59735	1	1.14	
+GO:0007155	cell adhesion	13	1	0.88	573	0.59735	0.59735	1	1.14	
+GO:0010014	meristem initiation	36	2	2.43	721	0.5976	0.70951	1	0.82	
+GO:0042542	response to hydrogen peroxide	61	4	4.12	575	0.59768	0.59768	1	0.97	
+GO:0006857	oligopeptide transport	44	2	2.97	885	0.59784	0.80755	1	0.67	
+GO:0010498	proteasomal protein catabolic process	77	3	5.2	1062	0.59838	0.90018	1	0.58	
+GO:0009856	pollination	232	12	15.67	992	0.59906	0.86707	1	0.77	
+GO:1990961	xenobiotic detoxification by transmembrane export across the plasma membrane	46	3	3.11	581	0.60923	0.60923	1	0.96	
+GO:0034976	response to endoplasmic reticulum stress	42	3	2.84	513	0.61091	0.54659	1	1.06	
+GO:0072583	clathrin-dependent endocytosis	30	2	2.03	585	0.61103	0.61103	1	0.99	
+GO:0009845	seed germination	189	9	12.77	1058	0.6206	0.89902	1	0.7	
+GO:0002758	innate immune response-activating signaling pathway	45	5	3.04	164	0.62372	0.18527	1	1.64	
+GO:0033108	mitochondrial respiratory chain complex assembly	14	1	0.95	594	0.62458	0.62458	1	1.05	
+GO:0046620	regulation of organ growth	14	1	0.95	595	0.62458	0.62458	1	1.05	
+GO:0051026	chiasma assembly	14	1	0.95	596	0.62458	0.62458	1	1.05	
+GO:0042304	regulation of fatty acid biosynthetic process	14	1	0.95	597	0.62458	0.62458	1	1.05	
+GO:0080186	developmental vegetative growth	14	1	0.95	598	0.62458	0.62458	1	1.05	
+GO:0048564	photosystem I assembly	14	1	0.95	599	0.62458	0.62458	1	1.05	
+GO:1901001	negative regulation of response to salt stress	14	1	0.95	600	0.62458	0.62458	1	1.05	
+GO:0009697	salicylic acid biosynthetic process	14	1	0.95	601	0.62458	0.62458	1	1.05	
+GO:1900376	regulation of secondary metabolite biosynthetic process	14	1	0.95	602	0.62458	0.62458	1	1.05	
+GO:0007020	microtubule nucleation	14	1	0.95	603	0.62458	0.62458	1	1.05	
+GO:0000919	cell plate assembly	14	1	0.95	604	0.62458	0.62458	1	1.05	
+GO:0048467	gynoecium development	88	5	5.94	741	0.62503	0.71764	1	0.84	
+GO:0051241	negative regulation of multicellular organismal process	117	6	7.9	891	0.62546	0.81061	1	0.76	
+GO:0090698	post-embryonic plant morphogenesis	193	14	13.04	368	0.62837	0.43115	1	1.07	
+GO:0010017	red or far-red light signaling pathway	58	4	3.92	522	0.62895	0.55716	1	1.02	
+GO:0048768	root hair cell tip growth	31	2	2.09	611	0.62906	0.62906	1	0.96	
+GO:0045926	negative regulation of growth	31	2	2.09	612	0.62906	0.62906	1	0.96	
+GO:0000165	MAPK cascade	48	3	3.24	618	0.6383	0.6383	1	0.93	
+GO:0010043	response to zinc ion	48	3	3.24	619	0.6383	0.6383	1	0.93	
+GO:0042545	cell wall modification	127	6	8.58	990	0.64019	0.86653	1	0.7	
+GO:0045088	regulation of innate immune response	102	9	6.89	213	0.64495	0.25098	1	1.31	
+GO:0001666	response to hypoxia	207	15	13.98	367	0.64566	0.42759	1	1.07	
+GO:0010109	regulation of photosynthesis	46	4	3.11	314	0.64575	0.37759	1	1.29	
+GO:0070417	cellular response to cold	32	2	2.16	622	0.64644	0.64644	1	0.93	
+GO:0010600	regulation of auxin biosynthetic process	15	1	1.01	632	0.64997	0.64997	1	0.99	
+GO:0051177	meiotic sister chromatid cohesion	15	1	1.01	633	0.64997	0.64997	1	0.99	
+GO:0000103	sulfate assimilation	15	1	1.01	634	0.64997	0.64997	1	0.99	
+GO:0034620	cellular response to unfolded protein	15	1	1.01	635	0.64997	0.64997	1	0.99	
+GO:0045597	positive regulation of cell differentiation	15	1	1.01	636	0.64997	0.64997	1	0.99	
+GO:0034644	cellular response to UV	15	1	1.01	637	0.64997	0.64997	1	0.99	
+GO:0008216	spermidine metabolic process	15	1	1.01	638	0.64997	0.64997	1	0.99	
+GO:0006612	protein targeting to membrane	15	1	1.01	639	0.64997	0.64997	1	0.99	
+GO:0032107	regulation of response to nutrient levels	15	1	1.01	640	0.64997	0.64997	1	0.99	
+GO:0048268	clathrin coat assembly	15	1	1.01	641	0.64997	0.64997	1	0.99	
+GO:0002098	tRNA wobble uridine modification	15	1	1.01	642	0.64997	0.64997	1	0.99	
+GO:0010102	lateral root morphogenesis	68	3	4.59	960	0.65067	0.84695	1	0.65	
+GO:0015718	monocarboxylic acid transport	33	2	2.23	658	0.66316	0.66316	1	0.9	
+GO:0046165	alcohol biosynthetic process	54	3	3.65	727	0.66343	0.71619	1	0.82	
+GO:0009628	response to abiotic stimulus	2087	159	140.98	74	0.66397	0.04879	1	1.13	
+GO:0009657	plastid organization	242	19	16.35	239	0.67241	0.28051	1	1.16	
+GO:0048586	regulation of long-day photoperiodism, flowering	27	2	1.82	515	0.67352	0.55297	1	1.1	
+GO:0007129	homologous chromosome pairing at meiosis	30	2	2.03	586	0.67361	0.61103	1	0.99	
+GO:0010120	camalexin biosynthetic process	16	1	1.08	665	0.67364	0.67364	1	0.93	
+GO:0052544	defense response by callose deposition in cell wall	16	1	1.08	666	0.67364	0.67364	1	0.93	
+GO:0032544	plastid translation	16	1	1.08	667	0.67364	0.67364	1	0.93	
+GO:0009269	response to desiccation	16	1	1.08	668	0.67364	0.67364	1	0.93	
+GO:0051240	positive regulation of multicellular organismal process	96	4	6.48	1054	0.67471	0.89628	1	0.62	
+GO:0007017	microtubule-based process	188	7	12.7	1243	0.67615	0.97396	1	0.55	
+GO:0009742	brassinosteroid mediated signaling pathway	74	6	5	318	0.67785	0.38372	1	1.2	
+GO:0044087	regulation of cellular component biogenesis	74	3	5	1025	0.68033	0.88463	1	0.6	
+GO:0010629	negative regulation of gene expression	283	17	19.12	750	0.68043	0.7279	1	0.89	
+GO:0010114	response to red light	80	5	5.4	617	0.68287	0.63592	1	0.93	
+GO:0009826	unidimensional cell growth	302	18	20.4	769	0.6874	0.74391	1	0.88	
+GO:0170040	proteinogenic amino acid catabolic process	52	3	3.51	685	0.69178	0.69178	1	0.85	
+GO:0070887	cellular response to chemical stimulus	1220	86	82.41	296	0.69392	0.35106	1	1.04	
+GO:2000241	regulation of reproductive process	219	13	14.79	748	0.69561	0.72551	1	0.88	
+GO:0110096	cellular response to aldehyde	17	1	1.15	691	0.69571	0.69571	1	0.87	
+GO:0000162	L-tryptophan biosynthetic process	17	1	1.15	692	0.69571	0.69571	1	0.87	
+GO:0015770	sucrose transport	17	1	1.15	693	0.69571	0.69571	1	0.87	
+GO:0000281	mitotic cytokinesis	17	1	1.15	694	0.69571	0.69571	1	0.87	
+GO:0006536	glutamate metabolic process	17	1	1.15	695	0.69571	0.69571	1	0.87	
+GO:0006012	galactose metabolic process	17	1	1.15	696	0.69571	0.69571	1	0.87	
+GO:0031365	N-terminal protein amino acid modification	17	1	1.15	697	0.69571	0.69571	1	0.87	
+GO:0032271	regulation of protein polymerization	17	1	1.15	698	0.69571	0.69571	1	0.87	
+GO:0071577	zinc ion transmembrane transport	17	1	1.15	699	0.69571	0.69571	1	0.87	
+GO:0170041	non-proteinogenic amino acid metabolic process	17	1	1.15	700	0.69571	0.69571	1	0.87	
+GO:0042761	very long-chain fatty acid biosynthetic process	17	1	1.15	701	0.69571	0.69571	1	0.87	
+GO:0043067	regulation of programmed cell death	68	4	4.59	677	0.69591	0.68304	1	0.87	
+GO:0042537	benzene-containing compound metabolic process	46	2	3.11	926	0.69613	0.82695	1	0.64	
+GO:0060918	auxin transport	135	8	9.12	714	0.69614	0.69967	1	0.88	
+GO:0090332	stomatal closure	59	2	3.99	1093	0.69652	0.91538	1	0.5	
+GO:0006635	fatty acid beta-oxidation	36	2	2.43	722	0.70951	0.70951	1	0.82	
+GO:0010082	regulation of root meristem growth	36	2	2.43	723	0.70951	0.70951	1	0.82	
+GO:0019747	regulation of isoprenoid metabolic process	36	2	2.43	724	0.70951	0.70951	1	0.82	
+GO:0009636	response to toxic substance	275	21	18.58	267	0.71513	0.31092	1	1.13	
+GO:0009625	response to insect	54	3	3.65	728	0.71619	0.71619	1	0.82	
+GO:0042343	indole glucosinolate metabolic process	18	1	1.22	729	0.7163	0.7163	1	0.82	
+GO:0006368	transcription elongation by RNA polymerase II	18	1	1.22	730	0.7163	0.7163	1	0.82	
+GO:0048354	mucilage biosynthetic process involved in seed coat development	18	1	1.22	731	0.7163	0.7163	1	0.82	
+GO:0009862	systemic acquired resistance, salicylic acid mediated signaling pathway	18	1	1.22	732	0.7163	0.7163	1	0.82	
+GO:0015860	purine nucleoside transmembrane transport	18	1	1.22	733	0.7163	0.7163	1	0.82	
+GO:0010345	suberin biosynthetic process	18	1	1.22	734	0.7163	0.7163	1	0.82	
+GO:0055075	potassium ion homeostasis	18	1	1.22	735	0.7163	0.7163	1	0.82	
+GO:0071668	plant-type cell wall assembly	18	1	1.22	736	0.7163	0.7163	1	0.82	
+GO:0000398	mRNA splicing, via spliceosome	110	8	7.43	396	0.72535	0.46762	1	1.08	
+GO:0045490	pectin catabolic process	55	3	3.72	749	0.72782	0.72782	1	0.81	
+GO:0007010	cytoskeleton organization	247	8	16.69	1308	0.72882	0.99499	1	0.48	
+GO:1901701	cellular response to oxygen-containing compound	629	35	42.49	1071	0.73312	0.90643	1	0.82	
+GO:0046351	disaccharide biosynthetic process	30	2	2.03	587	0.73538	0.61103	1	0.99	
+GO:1900056	negative regulation of leaf senescence	19	1	1.28	754	0.73549	0.73549	1	0.78	
+GO:0051174	regulation of phosphorus metabolic process	19	1	1.28	755	0.73549	0.73549	1	0.78	
+GO:0006334	nucleosome assembly	19	1	1.28	756	0.73549	0.73549	1	0.78	
+GO:0008284	positive regulation of cell population proliferation	19	1	1.28	757	0.73549	0.73549	1	0.78	
+GO:0009585	red, far-red light phototransduction	19	1	1.28	758	0.73549	0.73549	1	0.78	
+GO:0048449	floral organ formation	19	1	1.28	759	0.73549	0.73549	1	0.78	
+GO:0180055	response to metal ion starvation	19	1	1.28	760	0.73549	0.73549	1	0.78	
+GO:1903830	magnesium ion transmembrane transport	19	1	1.28	761	0.73549	0.73549	1	0.78	
+GO:0012501	programmed cell death	157	12	10.61	311	0.73616	0.37169	1	1.13	
+GO:0072594	establishment of protein localization to organelle	152	13	10.27	198	0.73646	0.22722	1	1.27	
+GO:0051510	regulation of unidimensional cell growth	63	5	4.26	362	0.73656	0.42278	1	1.17	
+GO:0072528	pyrimidine-containing compound biosynthetic process	38	2	2.57	765	0.73736	0.73736	1	0.78	
+GO:0030003	intracellular monoatomic cation homeostasis	101	6	6.82	679	0.73752	0.68562	1	0.88	
+GO:0009965	leaf morphogenesis	95	8	6.42	271	0.74324	0.31176	1	1.25	
+GO:0009791	post-embryonic development	1491	84	100.72	1235	0.74334	0.97295	1	0.83	
+GO:0006508	proteolysis	277	16	18.71	841	0.74362	0.77768	1	0.86	
+GO:0009908	flower development	406	19	27.43	1228	0.74483	0.96904	1	0.69	
+GO:0048367	shoot system development	823	42	55.59	1262	0.74568	0.98163	1	0.76	
+GO:0002239	response to oomycetes	77	14	5.2	17	0.74951	0.00057	0.0618957937982942	2.69	
+GO:0051302	regulation of cell division	57	3	3.85	774	0.74996	0.74996	1	0.78	
+GO:0071472	cellular response to salt stress	39	2	2.63	776	0.75041	0.75041	1	0.76	
+GO:0055046	microgametogenesis	41	3	2.77	468	0.75314	0.53004	1	1.08	
+GO:0009682	induced systemic resistance	30	2	2.03	588	0.75325	0.61103	1	0.99	
+GO:0051129	negative regulation of cellular component organization	31	2	2.09	613	0.75328	0.62906	1	0.96	
+GO:0044403	biological process involved in symbiotic interaction	20	1	1.35	781	0.75338	0.75338	1	0.74	
+GO:0010105	negative regulation of ethylene-activated signaling pathway	20	1	1.35	782	0.75338	0.75338	1	0.74	
+GO:0071248	cellular response to metal ion	20	1	1.35	783	0.75338	0.75338	1	0.74	
+GO:0060966	regulation of gene silencing by regulatory ncRNA	20	1	1.35	784	0.75338	0.75338	1	0.74	
+GO:0072659	protein localization to plasma membrane	20	1	1.35	785	0.75338	0.75338	1	0.74	
+GO:0006040	amino sugar metabolic process	20	1	1.35	786	0.75338	0.75338	1	0.74	
+GO:0071333	cellular response to glucose stimulus	20	1	1.35	787	0.75338	0.75338	1	0.74	
+GO:0055062	phosphate ion homeostasis	20	1	1.35	788	0.75338	0.75338	1	0.74	
+GO:1902475	L-alpha-amino acid transmembrane transport	20	1	1.35	789	0.75338	0.75338	1	0.74	
+GO:2000762	regulation of phenylpropanoid metabolic process	20	1	1.35	790	0.75338	0.75338	1	0.74	
+GO:0006282	regulation of DNA repair	20	1	1.35	791	0.75338	0.75338	1	0.74	
+GO:0043647	inositol phosphate metabolic process	20	1	1.35	792	0.75338	0.75338	1	0.74	
+GO:0010048	vernalization response	20	1	1.35	793	0.75338	0.75338	1	0.74	
+GO:0048364	root development	594	32	40.13	1130	0.75927	0.92947	1	0.8	
+GO:0010286	heat acclimation	58	3	3.92	804	0.76048	0.76048	1	0.77	
+GO:0010218	response to far red light	58	3	3.92	805	0.76048	0.76048	1	0.77	
+GO:0006468	protein phosphorylation	154	7	10.4	1067	0.76226	0.90274	1	0.67	
+GO:0071482	cellular response to light stimulus	113	7	7.63	631	0.76286	0.64842	1	0.92	
+GO:2000070	regulation of response to water deprivation	40	2	2.7	810	0.7629	0.7629	1	0.74	
+GO:0010182	sugar mediated signaling pathway	40	2	2.7	811	0.7629	0.7629	1	0.74	
+GO:0009967	positive regulation of signal transduction	87	4	5.88	962	0.76358	0.84782	1	0.68	
+GO:0010431	seed maturation	76	4	5.13	815	0.76399	0.76399	1	0.78	
+GO:0007031	peroxisome organization	32	2	2.16	623	0.76996	0.64644	1	0.93	
+GO:0046856	phosphatidylinositol dephosphorylation	21	1	1.42	824	0.77007	0.77007	1	0.7	
+GO:0015914	phospholipid transport	21	1	1.42	825	0.77007	0.77007	1	0.7	
+GO:1902930	regulation of alcohol biosynthetic process	21	1	1.42	826	0.77007	0.77007	1	0.7	
+GO:0010030	positive regulation of seed germination	21	1	1.42	827	0.77007	0.77007	1	0.7	
+GO:0006796	phosphate-containing compound metabolic process	710	26	47.96	1379	0.77572	0.99991	1	0.54	
+GO:0009723	response to ethylene	167	14	11.28	202	0.77834	0.23824	1	1.24	
+GO:0032535	regulation of cellular component size	44	3	2.97	553	0.78542	0.57864	1	1.01	
+GO:0010112	regulation of systemic acquired resistance	22	1	1.49	846	0.78563	0.78563	1	0.67	
+GO:0051156	glucose 6-phosphate metabolic process	22	1	1.49	847	0.78563	0.78563	1	0.67	
+GO:0044089	positive regulation of cellular component biogenesis	22	1	1.49	848	0.78563	0.78563	1	0.67	
+GO:0016032	viral process	22	1	1.49	849	0.78563	0.78563	1	0.67	
+GO:1904823	purine nucleobase transmembrane transport	22	1	1.49	850	0.78563	0.78563	1	0.67	
+GO:0006470	protein dephosphorylation	22	1	1.49	851	0.78563	0.78563	1	0.67	
+GO:0009944	polarity specification of adaxial/abaxial axis	22	1	1.49	852	0.78563	0.78563	1	0.67	
+GO:0010492	maintenance of shoot apical meristem identity	22	1	1.49	853	0.78563	0.78563	1	0.67	
+GO:2001057	reactive nitrogen species metabolic process	22	1	1.49	854	0.78563	0.78563	1	0.67	
+GO:0009638	phototropism	22	1	1.49	855	0.78563	0.78563	1	0.67	
+GO:0010197	polar nucleus fusion	22	1	1.49	856	0.78563	0.78563	1	0.67	
+GO:0019252	starch biosynthetic process	42	2	2.84	860	0.78625	0.78625	1	0.7	
+GO:0055085	transmembrane transport	1085	55	73.29	1298	0.78768	0.99301	1	0.75	
+GO:0009734	auxin-activated signaling pathway	118	9	7.97	337	0.78843	0.40315	1	1.13	
+GO:0030244	cellulose biosynthetic process	62	4	4.19	584	0.79676	0.61068	1	0.95	
+GO:0010628	positive regulation of gene expression	65	4	4.39	629	0.79687	0.64809	1	0.91	
+GO:0009247	glycolipid biosynthetic process	36	4	2.43	197	0.7993	0.22341	1	1.65	
+GO:0016485	protein processing	23	1	1.55	871	0.80013	0.80013	1	0.65	
+GO:0007264	small GTPase-mediated signal transduction	23	1	1.55	872	0.80013	0.80013	1	0.65	
+GO:0007051	spindle organization	23	1	1.55	873	0.80013	0.80013	1	0.65	
+GO:0090421	embryonic meristem initiation	23	1	1.55	874	0.80013	0.80013	1	0.65	
+GO:0010468	regulation of gene expression	1908	135	128.89	248	0.80316	0.28695	1	1.05	
+GO:0009733	response to auxin	341	20	23.04	840	0.8066	0.77677	1	0.87	
+GO:0051301	cell division	223	9	15.06	1229	0.80925	0.96932	1	0.6	
+GO:0007165	signal transduction	1175	81	79.37	371	0.8098	0.43976	1	1.02	
+GO:0005975	carbohydrate metabolic process	757	38	51.14	1265	0.81196	0.98239	1	0.74	
+GO:0031667	response to nutrient levels	232	18	15.67	263	0.81252	0.30481	1	1.15	
+GO:1990748	cellular detoxification	158	12	10.67	315	0.81291	0.38004	1	1.12	
+GO:0005985	sucrose metabolic process	35	2	2.36	688	0.81356	0.69469	1	0.85	
+GO:2000067	regulation of root morphogenesis	24	1	1.62	892	0.81366	0.81366	1	0.62	
+GO:0016117	carotenoid biosynthetic process	24	1	1.62	893	0.81366	0.81366	1	0.62	
+GO:0060586	multicellular organismal-level iron ion homeostasis	24	1	1.62	894	0.81366	0.81366	1	0.62	
+GO:0006636	unsaturated fatty acid biosynthetic process	24	1	1.62	895	0.81366	0.81366	1	0.62	
+GO:0009294	DNA-mediated transformation	24	1	1.62	896	0.81366	0.81366	1	0.62	
+GO:0007186	G protein-coupled receptor signaling pathway	24	1	1.62	897	0.81366	0.81366	1	0.62	
+GO:0009896	positive regulation of catabolic process	59	2	3.99	1094	0.81418	0.91538	1	0.5	
+GO:0009809	lignin biosynthetic process	45	2	3.04	907	0.81748	0.81748	1	0.66	
+GO:0045595	regulation of cell differentiation	60	3	4.05	842	0.81749	0.78043	1	0.74	
+GO:0009644	response to high light intensity	65	3	4.39	911	0.82436	0.82436	1	0.68	
+GO:1900424	regulation of defense response to bacterium	53	5	3.58	247	0.82549	0.28665	1	1.4	
+GO:0035194	regulatory ncRNA-mediated post-transcriptional gene silencing	36	2	2.43	725	0.82618	0.70951	1	0.82	
+GO:1990110	callus formation	25	1	1.69	912	0.82627	0.82627	1	0.59	
+GO:0006887	exocytosis	25	1	1.69	913	0.82627	0.82627	1	0.59	
+GO:0050826	response to freezing	25	1	1.69	914	0.82627	0.82627	1	0.59	
+GO:0030091	protein repair	25	1	1.69	915	0.82627	0.82627	1	0.59	
+GO:1902903	regulation of supramolecular fiber organization	25	1	1.69	916	0.82627	0.82627	1	0.59	
+GO:0043069	negative regulation of programmed cell death	25	1	1.69	917	0.82627	0.82627	1	0.59	
+GO:0008356	asymmetric cell division	25	1	1.69	918	0.82627	0.82627	1	0.59	
+GO:0015695	organic cation transport	25	1	1.69	919	0.82627	0.82627	1	0.59	
+GO:0010039	response to iron ion	25	1	1.69	920	0.82627	0.82627	1	0.59	
+GO:0046474	glycerophospholipid biosynthetic process	80	3	5.4	1085	0.82761	0.91382	1	0.56	
+GO:0042364	water-soluble vitamin biosynthetic process	57	3	3.85	775	0.83581	0.74996	1	0.78	
+GO:0009789	positive regulation of abscisic acid-activated signaling pathway	47	2	3.17	939	0.83597	0.83597	1	0.63	
+GO:0032984	protein-containing complex disassembly	40	2	2.7	812	0.83801	0.7629	1	0.74	
+GO:0016226	iron-sulfur cluster assembly	26	1	1.76	941	0.83803	0.83803	1	0.57	
+GO:0009556	microsporogenesis	26	1	1.76	942	0.83803	0.83803	1	0.57	
+GO:0046907	intracellular transport	328	11	22.16	1339	0.83809	0.99772	1	0.5	
+GO:0003333	amino acid transmembrane transport	46	2	3.11	927	0.83816	0.82695	1	0.64	
+GO:0048582	positive regulation of post-embryonic development	80	3	5.4	1086	0.83862	0.91382	1	0.56	
+GO:0008654	phospholipid biosynthetic process	126	5	8.51	1141	0.83902	0.93383	1	0.59	
+GO:0000724	double-strand break repair via homologous recombination	48	2	3.24	953	0.84456	0.84456	1	0.62	
+GO:0010074	maintenance of meristem identity	70	3	4.73	987	0.8448	0.86056	1	0.63	
+GO:0019760	glucosinolate metabolic process	97	6	6.55	627	0.84635	0.64722	1	0.92	
+GO:0010229	inflorescence development	27	1	1.82	963	0.84899	0.84899	1	0.55	
+GO:0055088	lipid homeostasis	27	1	1.82	964	0.84899	0.84899	1	0.55	
+GO:0072593	reactive oxygen species metabolic process	177	10	11.96	817	0.84939	0.76476	1	0.84	
+GO:0009860	pollen tube growth	131	8	8.85	661	0.85061	0.66717	1	0.9	
+GO:0048584	positive regulation of response to stimulus	269	20	18.17	303	0.85191	0.36078	1	1.1	
+GO:0009867	jasmonic acid mediated signaling pathway	83	5	5.61	662	0.85242	0.66818	1	0.89	
+GO:0050794	regulation of cellular process	3475	216	234.74	1148	0.85739	0.93751	1	0.92	
+GO:0010228	vegetative to reproductive phase transition of meristem	240	16	16.21	523	0.85888	0.55946	1	0.99	
+GO:0046890	regulation of lipid biosynthetic process	66	4	4.46	655	0.85907	0.66002	1	0.9	
+GO:0009695	jasmonic acid biosynthetic process	28	1	1.89	978	0.85922	0.85922	1	0.53	
+GO:0017004	cytochrome complex assembly	28	1	1.89	979	0.85922	0.85922	1	0.53	
+GO:0140014	mitotic nuclear division	28	1	1.89	980	0.85922	0.85922	1	0.53	
+GO:0009968	negative regulation of signal transduction	99	5	6.69	883	0.85948	0.80733	1	0.75	
+GO:0006396	RNA processing	493	49	33.3	29	0.86306	0.00408	0.266708906778261	1.47	
+GO:0009788	negative regulation of abscisic acid-activated signaling pathway	51	2	3.45	994	0.86795	0.86795	1	0.58	
+GO:0009827	plant-type cell wall modification	51	2	3.45	995	0.86795	0.86795	1	0.58	
+GO:0006325	chromatin organization	307	20	20.74	578	0.86868	0.60085	1	0.96	
+GO:0030422	siRNA processing	29	1	1.96	999	0.86875	0.86875	1	0.51	
+GO:0009693	ethylene biosynthetic process	29	1	1.96	1000	0.86875	0.86875	1	0.51	
+GO:0051093	negative regulation of developmental process	149	7	10.07	1024	0.86943	0.88395	1	0.7	
+GO:0016114	terpenoid biosynthetic process	124	5	8.38	1125	0.86953	0.92799	1	0.6	
+GO:0030154	cell differentiation	569	28	38.44	1238	0.87205	0.97351	1	0.73	
+GO:0010119	regulation of stomatal movement	114	4	7.7	1180	0.87405	0.95435	1	0.52	
+GO:0002213	defense response to insect	40	3	2.7	453	0.87722	0.51315	1	1.11	
+GO:0007131	reciprocal meiotic recombination	44	2	2.97	886	0.87762	0.80755	1	0.67	
+GO:0010025	wax biosynthetic process	30	1	2.03	1014	0.87763	0.87763	1	0.49	
+GO:0010154	fruit development	597	39	40.33	590	0.87775	0.61234	1	0.97	
+GO:0048581	negative regulation of post-embryonic development	103	5	6.96	934	0.87793	0.83374	1	0.72	
+GO:0010118	stomatal movement	161	6	10.88	1209	0.87884	0.96515	1	0.55	
+GO:0006810	transport	1816	87	122.67	1383	0.88124	0.99993	1	0.71	
+GO:0006869	lipid transport	92	5	6.21	780	0.88154	0.75326	1	0.81	
+GO:0042538	hyperosmotic salinity response	53	2	3.58	1020	0.88169	0.88169	1	0.56	
+GO:0010311	lateral root formation	53	2	3.58	1021	0.88169	0.88169	1	0.56	
+GO:0065003	protein-containing complex assembly	322	16	21.75	1123	0.88346	0.92547	1	0.74	
+GO:0001708	cell fate specification	42	2	2.84	861	0.88584	0.78625	1	0.7	
+GO:0006879	intracellular iron ion homeostasis	31	1	2.09	1026	0.88592	0.88592	1	0.48	
+GO:0016106	sesquiterpenoid biosynthetic process	31	1	2.09	1027	0.88592	0.88592	1	0.48	
+GO:0007346	regulation of mitotic cell cycle	31	1	2.09	1028	0.88592	0.88592	1	0.48	
+GO:0035672	oligopeptide transmembrane transport	31	1	2.09	1029	0.88592	0.88592	1	0.48	
+GO:0010088	phloem development	31	1	2.09	1030	0.88592	0.88592	1	0.48	
+GO:0006974	DNA damage response	241	6	16.28	1354	0.88869	0.99922	1	0.37	
+GO:0051260	protein homooligomerization	32	1	2.16	1043	0.89364	0.89364	1	0.46	
+GO:0010183	pollen tube guidance	32	1	2.16	1044	0.89364	0.89364	1	0.46	
+GO:0048481	plant ovule development	55	2	3.72	1051	0.8941	0.8941	1	0.54	
+GO:0046777	protein autophosphorylation	96	4	6.48	1055	0.89628	0.89628	1	0.62	
+GO:0098542	defense response to other organism	316	24	21.35	262	0.89975	0.30419	1	1.12	
+GO:0009411	response to UV	111	7	7.5	616	0.90064	0.62969	1	0.93	
+GO:0009911	positive regulation of flower development	33	1	2.23	1063	0.90085	0.90085	1	0.45	
+GO:0048508	embryonic meristem development	33	1	2.23	1064	0.90085	0.90085	1	0.45	
+GO:0042742	defense response to bacterium	379	23	25.6	753	0.90421	0.73497	1	0.9	
+GO:0032875	regulation of DNA endoreduplication	34	1	2.3	1072	0.90756	0.90756	1	0.43	
+GO:0006661	phosphatidylinositol biosynthetic process	34	1	2.3	1073	0.90756	0.90756	1	0.43	
+GO:1901264	carbohydrate derivative transport	81	3	5.47	1097	0.91066	0.91797	1	0.55	
+GO:0035556	intracellular signal transduction	351	28	23.71	185	0.91358	0.20396	1	1.18	
+GO:0010208	pollen wall assembly	35	1	2.36	1088	0.91382	0.91382	1	0.42	
+GO:0009933	meristem structural organization	71	3	4.8	991	0.91394	0.86696	1	0.62	
+GO:0015748	organophosphate ester transport	80	3	5.4	1087	0.91552	0.91382	1	0.56	
+GO:0090407	organophosphate biosynthetic process	339	8	22.9	1384	0.91731	0.99994	1	0.35	
+GO:0007018	microtubule-based movement	60	2	4.05	1107	0.92003	0.92003	1	0.49	
+GO:0010150	leaf senescence	158	8	10.67	957	0.92043	0.84529	1	0.75	
+GO:0016567	protein ubiquitination	489	26	33.03	1108	0.92081	0.92081	1	0.79	
+GO:0045944	positive regulation of transcription by RNA polymerase II	61	2	4.12	1114	0.92444	0.92444	1	0.49	
+GO:0006820	monoatomic anion transport	37	1	2.5	1119	0.9251	0.9251	1	0.4	
+GO:0022607	cellular component assembly	573	28	38.71	1244	0.92734	0.97608	1	0.72	
+GO:0008610	lipid biosynthetic process	489	19	33.03	1341	0.92824	0.99789	1	0.58	
+GO:0009853	photorespiration	38	1	2.57	1132	0.93018	0.93018	1	0.39	
+GO:0034614	cellular response to reactive oxygen species	38	1	2.57	1133	0.93018	0.93018	1	0.39	
+GO:0006310	DNA recombination	129	5	8.71	1153	0.93067	0.94179	1	0.57	
+GO:0044282	small molecule catabolic process	156	6	10.54	1182	0.93085	0.95699	1	0.57	
+GO:0006826	iron ion transport	39	1	2.63	1143	0.93491	0.93491	1	0.38	
+GO:0015979	photosynthesis	238	9	16.08	1267	0.93768	0.98278	1	0.56	
+GO:0009738	abscisic acid-activated signaling pathway	203	11	13.71	905	0.93923	0.81592	1	0.8	
+GO:0048510	regulation of timing of transition from vegetative to reproductive phase	40	1	2.7	1150	0.93932	0.93932	1	0.37	
+GO:0009926	auxin polar transport	105	5	7.09	959	0.93981	0.8458	1	0.71	
+GO:0051607	defense response to virus	68	7	4.59	155	0.9426	0.17394	1	1.53	
+GO:0009561	megagametogenesis	64	3	4.32	906	0.94334	0.81623	1	0.69	
+GO:0009910	negative regulation of flower development	41	1	2.77	1156	0.94343	0.94343	1	0.36	
+GO:0048527	lateral root development	128	6	8.65	1007	0.94361	0.87128	1	0.69	
+GO:0045165	cell fate commitment	84	3	5.67	1129	0.94361	0.92936	1	0.53	
+GO:0040029	epigenetic regulation of gene expression	175	12	11.82	461	0.94576	0.52182	1	1.02	
+GO:0006357	regulation of transcription by RNA polymerase II	214	11	14.46	989	0.94648	0.86369	1	0.76	
+GO:0048573	photoperiodism, flowering	151	12	10.2	276	0.94657	0.32225	1	1.18	
+GO:0090333	regulation of stomatal closure	42	1	2.84	1163	0.94727	0.94727	1	0.35	
+GO:0051276	chromosome organization	127	5	8.58	1147	0.9476	0.93659	1	0.58	
+GO:0009735	response to cytokinin	110	7	7.43	592	0.95057	0.62012	1	0.94	
+GO:1901700	response to oxygen-containing compound	1564	118	105.65	110	0.95134	0.10231	1	1.12	
+GO:0010411	xyloglucan metabolic process	44	1	2.97	1177	0.95417	0.95417	1	0.34	
+GO:0009699	phenylpropanoid biosynthetic process	106	3	7.16	1248	0.95455	0.97755	1	0.42	
+GO:0006605	protein targeting	78	7	5.27	232	0.95666	0.27368	1	1.33	
+GO:0006520	amino acid metabolic process	301	9	20.33	1348	0.95691	0.99884	1	0.44	
+GO:0055082	intracellular chemical homeostasis	175	9	11.82	951	0.95741	0.84395	1	0.76	
+GO:0015711	organic anion transport	133	6	8.98	1042	0.95743	0.89297	1	0.67	
+GO:0006096	glycolytic process	46	1	3.11	1189	0.96017	0.96017	1	0.32	
+GO:0046686	response to cadmium ion	73	2	4.93	1201	0.96226	0.96226	1	0.41	
+GO:0031348	negative regulation of defense response	73	2	4.93	1202	0.96226	0.96226	1	0.41	
+GO:0048767	root hair elongation	78	3	5.27	1070	0.96289	0.90493	1	0.57	
+GO:0006629	lipid metabolic process	764	34	51.61	1338	0.96323	0.99771	1	0.66	
+GO:0034220	monoatomic ion transmembrane transport	384	11	25.94	1374	0.96477	0.99981	1	0.42	
+GO:0042546	cell wall biogenesis	215	4	14.52	1372	0.96581	0.99979	1	0.28	
+GO:0032102	negative regulation of response to external stimulus	49	1	3.31	1217	0.96774	0.96774	1	0.3	
+GO:0002832	negative regulation of response to biotic stimulus	49	1	3.31	1218	0.96774	0.96774	1	0.3	
+GO:0048522	positive regulation of cellular process	720	42	48.64	988	0.96836	0.86344	1	0.86	
+GO:0048316	seed development	567	38	38.3	511	0.96971	0.5458	1	0.99	
+GO:0009152	purine ribonucleotide biosynthetic process	61	2	4.12	1115	0.96989	0.92444	1	0.49	
+GO:0019318	hexose metabolic process	67	2	4.53	1160	0.96995	0.94644	1	0.44	
+GO:0006352	DNA-templated transcription initiation	52	1	3.51	1240	0.97387	0.97387	1	0.28	
+GO:0043161	proteasome-mediated ubiquitin-dependent protein catabolic process	52	1	3.51	1241	0.97387	0.97387	1	0.28	
+GO:0006260	DNA replication	135	2	9.12	1352	0.9744	0.99918	1	0.22	
+GO:0033365	protein localization to organelle	163	10	11.01	663	0.97547	0.66973	1	0.91	
+GO:0071705	nitrogen compound transport	243	11	16.42	1159	0.97596	0.94373	1	0.67	
+GO:0007015	actin filament organization	81	2	5.47	1246	0.97651	0.97651	1	0.37	
+GO:0009767	photosynthetic electron transport chain	54	1	3.65	1247	0.97729	0.97729	1	0.27	
+GO:0010564	regulation of cell cycle process	88	2	5.94	1274	0.97743	0.98458	1	0.34	
+GO:0072330	monocarboxylic acid biosynthetic process	203	6	13.71	1307	0.97782	0.99481	1	0.44	
+GO:0045489	pectin biosynthetic process	57	1	3.85	1259	0.98161	0.98161	1	0.26	
+GO:0034219	carbohydrate transmembrane transport	57	1	3.85	1260	0.98161	0.98161	1	0.26	
+GO:0009555	pollen development	298	11	20.13	1297	0.98338	0.99227	1	0.55	
+GO:0006511	ubiquitin-dependent protein catabolic process	210	6	14.19	1323	0.98477	0.9963	1	0.42	
+GO:0006633	fatty acid biosynthetic process	136	4	9.19	1273	0.98626	0.9845	1	0.44	
+GO:0048366	leaf development	391	21	26.41	1038	0.98727	0.8899	1	0.8	
+GO:0170034	L-amino acid biosynthetic process	120	3	8.11	1284	0.98798	0.98957	1	0.37	
+GO:0170038	proteinogenic amino acid biosynthetic process	121	3	8.17	1286	0.98869	0.99014	1	0.37	
+GO:0071370	cellular response to gibberellin stimulus	64	1	4.32	1280	0.98875	0.98875	1	0.23	
+GO:0061024	membrane organization	161	8	10.88	986	0.99399	0.8593	1	0.74	
+GO:0000226	microtubule cytoskeleton organization	125	4	8.44	1236	0.99518	0.97315	1	0.47	
+GO:0048523	negative regulation of cellular process	746	46	50.39	818	0.99518	0.76642	1	0.91	
+GO:0048443	stamen development	84	1	5.67	1330	0.99725	0.99725	1	0.18	
+GO:0010026	trichome differentiation	84	1	5.67	1331	0.99725	0.99725	1	0.18	
+GO:0009101	glycoprotein biosynthetic process	86	1	5.81	1337	0.99761	0.99761	1	0.17	
+GO:0009060	aerobic respiration	140	2	9.46	1358	0.99866	0.9994	1	0.21	
+GO:0006281	DNA repair	210	5	14.19	1349	0.99875	0.99887	1	0.35	
+GO:0044272	sulfur compound biosynthetic process	145	3	9.79	1336	0.9988	0.99749	1	0.31	
+GO:0098655	monoatomic cation transmembrane transport	337	10	22.76	1357	0.99889	0.99939	1	0.44	
+GO:1901137	carbohydrate derivative biosynthetic process	297	8	20.06	1362	0.99909	0.99951	1	0.4	
+GO:0009640	photomorphogenesis	107	1	7.23	1361	0.99946	0.99946	1	0.14	
+GO:0009832	plant-type cell wall biogenesis	141	2	9.52	1360	0.99982	0.99944	1	0.21	
+GO:1902600	proton transmembrane transport	145	2	9.79	1366	0.99992	0.99957	1	0.2	
+GO:0006412	translation	459	13	31.01	1388	0.99998	0.99995	1	0.42	
+GO:0016192	vesicle-mediated transport	309	9	20.87	1353	0.99999	0.9992	1	0.43	
+GO:0006886	intracellular protein transport	202	4	13.65	1365	0.99999	0.99957	1	0.29	
+GO:0006720	isoprenoid metabolic process	176	5	11.89	1300	1	0.99352	1	0.42	
+GO:0006721	terpenoid metabolic process	155	5	10.47	1264	1	0.98204	1	0.48	
+GO:0019364	pyridine nucleotide catabolic process	47	1	3.17	1206	1	0.96287	1	0.32	
+GO:0044550	secondary metabolite biosynthetic process	125	4	8.44	1237	1	0.97315	1	0.47	
+GO:0061013	regulation of mRNA catabolic process	47	2	3.17	940	1	0.83597	1	0.63	
+GO:0061014	positive regulation of mRNA catabolic process	35	1	2.36	1089	1	0.91382	1	0.42	
+GO:0043254	regulation of protein-containing complex assembly	23	1	1.55	875	1	0.80013	1	0.65	
+GO:0006714	sesquiterpenoid metabolic process	45	1	3.04	1184	1	0.95728	1	0.33	
+GO:0051094	positive regulation of developmental process	134	8	9.05	682	1	0.69174	1	0.88	
+GO:0140115	export across plasma membrane	95	7	6.42	388	1	0.46294	1	1.09	
+GO:0061157	mRNA destabilization	34	1	2.3	1074	1	0.90756	1	0.43	
+GO:0000902	cell morphogenesis	392	19	26.48	1176	1	0.95417	1	0.72	
+GO:0030243	cellulose metabolic process	65	4	4.39	630	1	0.64809	1	0.91	
+GO:0009205	purine ribonucleoside triphosphate metabolic process	83	1	5.61	1327	1	0.99705	1	0.18	
+GO:0046148	pigment biosynthetic process	129	8	8.71	646	1	0.65015	1	0.92	
+GO:0046149	pigment catabolic process	22	2	1.49	378	1	0.44335	1	1.34	
+GO:0019374	galactolipid metabolic process	15	3	1.01	99	1	0.07603	1	2.97	
+GO:0001763	morphogenesis of a branching structure	35	1	2.36	1090	1	0.91382	1	0.42	
+GO:0090066	regulation of anatomical structure size	44	3	2.97	554	1	0.57864	1	1.01	
+GO:0009790	embryo development	396	29	26.75	297	1	0.35205	1	1.08	
+GO:0050790	regulation of catalytic activity	24	2	1.62	406	1	0.48904	1	1.23	
+GO:0051052	regulation of DNA metabolic process	79	2	5.34	1239	1	0.97353	1	0.37	
+GO:0044093	positive regulation of molecular function	16	2	1.08	256	1	0.29486	1	1.85	
+GO:0050793	regulation of developmental process	741	41	50.06	1128	1	0.92854	1	0.82	
+GO:1900055	regulation of leaf senescence	56	4	3.78	466	1	0.52898	1	1.06	
+GO:0072596	establishment of protein localization to chloroplast	47	7	3.17	64	1	0.03703	1	2.21	
+GO:0072598	protein localization to chloroplast	35	3	2.36	365	1	0.42436	1	1.27	
+GO:0046618	xenobiotic export from cell	46	3	3.11	582	1	0.60923	1	0.96	
+GO:0009798	axis specification	49	3	3.31	650	1	0.65225	1	0.91	
+GO:0006399	tRNA metabolic process	122	5	8.24	1109	1	0.92169	1	0.61	
+GO:0010101	post-embryonic root morphogenesis	69	3	4.66	971	1	0.85389	1	0.64	
+GO:0016482	cytosolic transport	15	1	1.01	643	1	0.64997	1	0.99	
+GO:0002682	regulation of immune system process	112	9	7.57	287	1	0.34458	1	1.19	
+GO:0007602	phototransduction	19	1	1.28	762	1	0.73549	1	0.78	
+GO:0010103	stomatal complex morphogenesis	32	2	2.16	624	1	0.64644	1	0.93	
+GO:0043244	regulation of protein-containing complex disassembly	14	1	0.95	605	1	0.62458	1	1.05	
+GO:0002684	positive regulation of immune system process	71	7	4.8	182	1	0.20212	1	1.46	
+GO:0052386	cell wall thickening	28	1	1.89	981	1	0.85922	1	0.53	
+GO:0010646	regulation of cell communication	306	21	20.67	415	1	0.50301	1	1.02	
+GO:0010647	positive regulation of cell communication	88	4	5.94	973	1	0.85402	1	0.67	
+GO:0031407	oxylipin metabolic process	25	2	1.69	445	1	0.51098	1	1.18	
+GO:0010648	negative regulation of cell communication	102	5	6.89	928	1	0.82743	1	0.73	
+GO:0042330	taxis	32	1	2.16	1045	1	0.89364	1	0.46	
+GO:0097237	cellular response to toxic substance	159	12	10.74	321	1	0.38841	1	1.12	
+GO:0048764	trichoblast maturation	127	7	8.58	808	1	0.76287	1	0.82	
+GO:0006366	transcription by RNA polymerase II	266	12	17.97	1174	1	0.9519	1	0.67	
+GO:0051168	nuclear export	28	2	1.89	548	1	0.57298	1	1.06	
+GO:0051028	mRNA transport	19	2	1.28	309	1	0.37084	1	1.56	
+GO:0051169	nuclear transport	65	5	4.39	383	1	0.44982	1	1.14	
+GO:0032350	regulation of hormone metabolic process	25	1	1.69	921	1	0.82627	1	0.59	
+GO:0090150	establishment of protein localization to membrane	48	2	3.24	954	1	0.84456	1	0.62	
+GO:0019953	sexual reproduction	194	13	13.11	519	1	0.55353	1	0.99	
+GO:0090693	plant organ senescence	165	8	11.15	1011	1	0.87636	1	0.72	
+GO:0052314	phytoalexin metabolic process	17	1	1.15	702	1	0.69571	1	0.87	
+GO:0006354	DNA-templated transcription elongation	26	3	1.76	217	1	0.2552	1	1.7	
+GO:0052315	phytoalexin biosynthetic process	17	1	1.15	703	1	0.69571	1	0.87	
+GO:0009755	hormone-mediated signaling pathway	596	39	40.26	580	1	0.60803	1	0.97	
+GO:0090696	post-embryonic plant organ development	181	10	12.23	863	1	0.78805	1	0.82	
+GO:0009756	carbohydrate mediated signaling	40	2	2.7	813	1	0.7629	1	0.74	
+GO:0090697	post-embryonic plant organ morphogenesis	111	6	7.5	820	1	0.7691	1	0.8	
+GO:0006898	receptor-mediated endocytosis	31	2	2.09	614	1	0.62906	1	0.96	
+GO:0043200	response to amino acid	27	2	1.82	516	1	0.55297	1	1.1	
+GO:0061640	cytoskeleton-dependent cytokinesis	34	1	2.3	1075	1	0.90756	1	0.43	
+GO:0016441	post-transcriptional gene silencing	56	2	3.78	1060	1	0.89985	1	0.53	
+GO:0010604	positive regulation of macromolecule metabolic process	439	26	29.66	862	1	0.78676	1	0.88	
+GO:0104004	cellular response to environmental stimulus	207	11	13.98	936	1	0.83457	1	0.79	
+GO:0010605	negative regulation of macromolecule metabolic process	490	34	33.1	387	1	0.46108	1	1.03	
+GO:0043207	response to external biotic stimulus	1145	87	77.35	129	1	0.12994	1	1.12	
+GO:0031507	heterochromatin formation	69	6	4.66	278	1	0.32243	1	1.29	
+GO:0010608	post-transcriptional regulation of gene expression	132	5	8.92	1168	1	0.94889	1	0.56	
+GO:1902288	regulation of defense response to oomycetes	17	3	1.15	112	1	0.10294	1	2.61	
+GO:0051049	regulation of transport	111	6	7.5	821	1	0.7691	1	0.8	
+GO:0007275	multicellular organism development	2411	135	162.87	1314	1	0.99544	1	0.83	
+GO:0050776	regulation of immune response	112	9	7.57	288	1	0.34458	1	1.19	
+GO:0050778	positive regulation of immune response	71	7	4.8	183	1	0.20212	1	1.46	
+GO:0051179	localization	1963	96	132.6	1380	1	0.99992	1	0.72	
+GO:0050779	RNA destabilization	34	1	2.3	1076	1	0.90756	1	0.43	
+GO:0072521	purine-containing compound metabolic process	217	3	14.66	1390	1	0.99997	1	0.2	
+GO:0072522	purine-containing compound biosynthetic process	107	2	7.23	1312	1	0.9952	1	0.28	
+GO:0072523	purine-containing compound catabolic process	59	1	3.99	1271	1	0.98402	1	0.25	
+GO:0006863	purine nucleobase transport	23	1	1.55	876	1	0.80013	1	0.65	
+GO:0031163	metallo-sulfur cluster assembly	26	1	1.76	943	1	0.83803	1	0.57	
+GO:1902223	erythrose 4-phosphate/phosphoenolpyruvate family amino acid biosynthetic process	28	1	1.89	982	1	0.85922	1	0.53	
+GO:0072524	pyridine-containing compound metabolic process	94	1	6.35	1346	1	0.99864	1	0.16	
+GO:0006865	amino acid transport	53	2	3.58	1022	1	0.88169	1	0.56	
+GO:0009725	response to hormone	1347	91	90.99	457	1	0.51734	1	1	
+GO:0072526	pyridine-containing compound catabolic process	48	1	3.24	1210	1	0.96539	1	0.31	
+GO:0051667	establishment of plastid localization	16	2	1.08	257	1	0.29486	1	1.85	
+GO:0070828	heterochromatin organization	72	6	4.86	302	1	0.35911	1	1.23	
+GO:0051668	localization within membrane	75	3	5.07	1039	1	0.89004	1	0.59	
+GO:0051128	regulation of cellular component organization	195	11	13.17	836	1	0.774	1	0.84	
+GO:0071229	cellular response to acid chemical	53	2	3.58	1023	1	0.88169	1	0.56	
+GO:0071214	cellular response to abiotic stimulus	207	11	13.98	937	1	0.83457	1	0.79	
+GO:0071216	cellular response to biotic stimulus	17	1	1.15	704	1	0.69571	1	0.87	
+GO:0006996	organelle organization	902	47	60.93	1254	1	0.97951	1	0.77	
+GO:0051656	establishment of organelle localization	25	2	1.69	446	1	0.51098	1	1.18	
+GO:0009719	response to endogenous stimulus	1348	91	91.06	458	1	0.52043	1	1	
+GO:0032880	regulation of protein localization	24	1	1.62	898	1	0.81366	1	0.62	
+GO:0032881	regulation of polysaccharide metabolic process	41	2	2.77	837	1	0.77484	1	0.72	
+GO:0009741	response to brassinosteroid	108	6	7.3	772	1	0.74595	1	0.82	
+GO:0044042	glucan metabolic process	194	18	13.11	114	1	0.10595	1	1.37	
+GO:0009743	response to carbohydrate	194	17	13.11	141	1	0.16291	1	1.3	
+GO:0032885	regulation of polysaccharide biosynthetic process	35	2	2.36	689	1	0.69469	1	0.85	
+GO:0006346	DNA methylation-dependent constitutive heterochromatin formation	51	6	3.45	126	1	0.12766	1	1.74	
+GO:0032886	regulation of microtubule-based process	20	2	1.35	328	1	0.39548	1	1.48	
+GO:0009746	response to hexose	71	10	4.8	44	1	0.02038	0.904579077329808	2.08	
+GO:0031047	regulatory ncRNA-mediated gene silencing	123	8	8.31	565	1	0.59624	1	0.96	
+GO:0031048	regulatory ncRNA-mediated heterochromatin formation	46	6	3.11	102	1	0.08754	1	1.93	
+GO:1903409	reactive oxygen species biosynthetic process	40	2	2.7	814	1	0.7629	1	0.74	
+GO:0072530	purine-containing compound transmembrane transport	33	1	2.23	1065	1	0.90085	1	0.45	
+GO:0051130	positive regulation of cellular component organization	29	2	1.96	561	1	0.59234	1	1.02	
+GO:0032870	cellular response to hormone stimulus	666	43	44.99	626	1	0.64705	1	0.96	
+GO:0006873	intracellular monoatomic ion homeostasis	108	6	7.3	773	1	0.74595	1	0.82	
+GO:1900673	olefin metabolic process	29	1	1.96	1001	1	0.86875	1	0.51	
+GO:1900674	olefin biosynthetic process	29	1	1.96	1002	1	0.86875	1	0.51	
+GO:0010223	secondary shoot formation	31	1	2.09	1031	1	0.88592	1	0.48	
+GO:0031123	RNA 3'-end processing	35	1	2.36	1091	1	0.91382	1	0.42	
+GO:0070925	organelle assembly	64	2	4.32	1145	1	0.93634	1	0.46	
+GO:0090626	plant epidermis morphogenesis	97	2	6.55	1292	1	0.99109	1	0.31	
+GO:0090627	plant epidermal cell differentiation	195	9	13.17	1095	1	0.91709	1	0.68	
+GO:0031669	cellular response to nutrient levels	156	17	10.54	61	1	0.03435	1	1.61	
+GO:0006829	zinc ion transport	23	1	1.55	877	1	0.80013	1	0.65	
+GO:0032950	regulation of beta-glucan metabolic process	20	2	1.35	329	1	0.39548	1	1.48	
+GO:0034050	symbiont-induced defense-related programmed cell death	76	6	5.13	340	1	0.40832	1	1.17	
+GO:0016051	carbohydrate biosynthetic process	314	15	21.21	1155	1	0.94285	1	0.71	
+GO:0006811	monoatomic ion transport	441	13	29.79	1378	1	0.9999	1	0.44	
+GO:0032951	regulation of beta-glucan biosynthetic process	20	2	1.35	330	1	0.39548	1	1.48	
+GO:0042592	homeostatic process	306	15	20.67	1127	1	0.92822	1	0.73	
+GO:0002252	immune effector process	17	1	1.15	705	1	0.69571	1	0.87	
+GO:0016052	carbohydrate catabolic process	159	10	10.74	620	1	0.63889	1	0.93	
+GO:0006812	monoatomic cation transport	387	11	26.14	1376	1	0.99983	1	0.42	
+GO:0016053	organic acid biosynthetic process	416	10	28.1	1394	1	0.99999	1	0.36	
+GO:0036293	response to decreased oxygen levels	211	16	14.25	298	1	0.35249	1	1.12	
+GO:0002253	activation of immune response	58	6	3.92	174	1	0.19583	1	1.53	
+GO:0042593	glucose homeostasis	25	2	1.69	447	1	0.51098	1	1.18	
+GO:0042594	response to starvation	185	16	12.5	163	1	0.18499	1	1.28	
+GO:0016054	organic acid catabolic process	118	5	7.97	1081	1	0.90763	1	0.63	
+GO:0006955	immune response	239	19	16.14	222	1	0.26259	1	1.18	
+GO:0006816	calcium ion transport	69	5	4.66	414	1	0.50278	1	1.07	
+GO:0016197	endosomal transport	37	1	2.5	1120	1	0.9251	1	0.4	
+GO:0098657	import into cell	79	4	5.34	864	1	0.78986	1	0.75	
+GO:0070918	regulatory ncRNA processing	49	1	3.31	1219	1	0.96774	1	0.3	
+GO:0046219	indolalkylamine biosynthetic process	17	1	1.15	706	1	0.69571	1	0.87	
+GO:0009700	indole phytoalexin biosynthetic process	17	1	1.15	707	1	0.69571	1	0.87	
+GO:0051641	cellular localization	408	16	27.56	1310	1	0.99515	1	0.58	
+GO:0000041	transition metal ion transport	81	3	5.47	1098	1	0.91797	1	0.55	
+GO:0006302	double-strand break repair	67	2	4.53	1161	1	0.94644	1	0.44	
+GO:0034504	protein localization to nucleus	35	2	2.36	690	1	0.69469	1	0.85	
+GO:0006986	response to unfolded protein	15	1	1.01	644	1	0.64997	1	0.99	
+GO:0051649	establishment of localization in cell	364	14	24.59	1303	1	0.9941	1	0.57	
+GO:0032989	cellular anatomical entity morphogenesis	38	1	2.57	1134	1	0.93018	1	0.39	
+GO:1903509	liposaccharide metabolic process	39	4	2.63	225	1	0.26843	1	1.52	
+GO:0016071	mRNA metabolic process	296	33	20	27	1	0.00309	0.223235541939115	1.65	
+GO:0006972	hyperosmotic response	64	2	4.32	1146	1	0.93634	1	0.46	
+GO:0010232	vascular transport	21	2	1.42	354	1	0.41967	1	1.41	
+GO:0016072	rRNA metabolic process	98	14	6.62	33	1	0.00598	0.353851379967512	2.11	
+GO:0045333	cellular respiration	152	2	10.27	1370	1	0.99973	1	0.19	
+GO:0006835	dicarboxylic acid transport	23	2	1.55	394	1	0.46648	1	1.29	
+GO:0000038	very long-chain fatty acid metabolic process	31	1	2.09	1032	1	0.88592	1	0.48	
+GO:2000069	regulation of post-embryonic root development	24	2	1.62	407	1	0.48904	1	1.23	
+GO:0008150	biological_process	12657	855	855	1401	1	1	1	1	
+GO:0080090	regulation of primary metabolic process	1912	131	129.16	380	1	0.44337	1	1.01	
+GO:0008152	metabolic process	7493	528	506.16	93	1	0.06173	1	1.04	
+GO:0006913	nucleocytoplasmic transport	65	5	4.39	384	1	0.44982	1	1.14	
+GO:0009893	positive regulation of metabolic process	515	33	34.79	649	1	0.65184	1	0.95	
+GO:0009894	regulation of catabolic process	107	3	7.23	1252	1	0.97873	1	0.41	
+GO:0009895	negative regulation of catabolic process	24	1	1.62	899	1	0.81366	1	0.62	
+GO:0050896	response to stimulus	4812	322	325.06	579	1	0.60149	1	0.99	
+GO:0002218	activation of innate immune response	57	6	3.85	166	1	0.18535	1	1.56	
+GO:0042440	pigment metabolic process	167	12	11.28	386	1	0.45557	1	1.06	
+GO:0032940	secretion by cell	37	1	2.5	1121	1	0.9251	1	0.4	
+GO:0052482	defense response by cell wall thickening	16	1	1.08	669	1	0.67364	1	0.93	
+GO:0016043	cellular component organization	1849	101	124.9	1301	1	0.99385	1	0.81	
+GO:0051604	protein maturation	211	16	14.25	299	1	0.35249	1	1.12	
+GO:0042445	hormone metabolic process	113	1	7.63	1367	1	0.99964	1	0.13	
+GO:0051606	detection of stimulus	61	3	4.12	867	1	0.78988	1	0.73	
+GO:0042446	hormone biosynthetic process	61	1	4.12	1276	1	0.98611	1	0.24	
+GO:1903046	meiotic cell cycle process	129	9	8.71	438	1	0.50999	1	1.03	
+GO:1903047	mitotic cell cycle process	89	1	6.01	1344	1	0.99806	1	0.17	
+GO:0016049	cell growth	412	20	27.83	1183	1	0.95725	1	0.72	
+GO:0031109	microtubule polymerization or depolymerization	25	1	1.69	922	1	0.82627	1	0.59	
+GO:0042430	indole-containing compound metabolic process	69	3	4.66	972	1	0.85389	1	0.64	
+GO:0045834	positive regulation of lipid metabolic process	30	2	2.03	589	1	0.61103	1	0.99	
+GO:0006935	chemotaxis	32	1	2.16	1046	1	0.89364	1	0.46	
+GO:0042435	indole-containing compound biosynthetic process	51	2	3.45	996	1	0.86795	1	0.58	
+GO:0008037	cell recognition	50	10	3.38	23	1	0.00162	0.137652773554976	2.96	
+GO:0072662	protein localization to peroxisome	11	1	0.74	501	1	0.53683	1	1.35	
+GO:1901463	regulation of tetrapyrrole biosynthetic process	23	2	1.55	395	1	0.46648	1	1.29	
+GO:0072663	establishment of protein localization to peroxisome	14	1	0.95	606	1	0.62458	1	1.05	
+GO:2000026	regulation of multicellular organismal development	360	19	24.32	1053	1	0.89593	1	0.78	
+GO:0015766	disaccharide transport	18	1	1.22	737	1	0.7163	1	0.82	
+GO:0045927	positive regulation of growth	34	1	2.3	1077	1	0.90756	1	0.43	
+GO:0048868	pollen tube development	177	8	11.96	1096	1	0.91761	1	0.67	
+GO:0048869	cellular developmental process	614	29	41.48	1279	1	0.98714	1	0.7	
+GO:0009850	auxin metabolic process	58	1	3.92	1268	1	0.98286	1	0.26	
+GO:0009310	amine catabolic process	10	1	0.68	434	1	0.50325	1	1.47	
+GO:0036211	protein modification process	833	43	56.27	1250	1	0.9786	1	0.76	
+GO:0009851	auxin biosynthetic process	34	1	2.3	1078	1	0.90756	1	0.43	
+GO:0009311	oligosaccharide metabolic process	66	4	4.46	656	1	0.66002	1	0.9	
+GO:0051252	regulation of RNA metabolic process	1634	120	110.38	151	1	0.16744	1	1.09	
+GO:0008652	amino acid biosynthetic process	134	3	9.05	1313	1	0.99527	1	0.33	
+GO:0051253	negative regulation of RNA metabolic process	210	18	14.19	157	1	0.17711	1	1.27	
+GO:0009314	response to radiation	807	43	54.51	1205	1	0.96276	1	0.79	
+GO:0034654	nucleobase-containing compound biosynthetic process	2360	174	159.42	109	1	0.10111	1	1.09	
+GO:0051254	positive regulation of RNA metabolic process	348	22	23.51	654	1	0.65927	1	0.94	
+GO:0141194	siRNA-mediated heterochromatin formation	41	6	2.77	88	1	0.05556	1	2.17	
+GO:0006595	polyamine metabolic process	27	2	1.82	517	1	0.55297	1	1.1	
+GO:0048856	anatomical structure development	2772	147	187.25	1375	1	0.99983	1	0.79	
+GO:0016116	carotenoid metabolic process	32	1	2.16	1047	1	0.89364	1	0.46	
+GO:0072657	protein localization to membrane	26	1	1.76	944	1	0.83803	1	0.57	
+GO:0062197	cellular response to chemical stress	118	7	7.97	686	1	0.69271	1	0.88	
+GO:0051258	protein polymerization	48	1	3.24	1211	1	0.96539	1	0.31	
+GO:0051259	protein complex oligomerization	51	3	3.45	676	1	0.67899	1	0.87	
+GO:0009880	embryonic pattern specification	21	1	1.42	828	1	0.77007	1	0.7	
+GO:0042401	biogenic amine biosynthetic process	36	1	2.43	1102	1	0.91966	1	0.41	
+GO:0042402	biogenic amine catabolic process	10	1	0.68	435	1	0.50325	1	1.47	
+GO:0016145	S-glycoside catabolic process	16	3	1.08	106	1	0.08906	1	2.78	
+GO:0009888	tissue development	678	32	45.8	1289	1	0.99053	1	0.7	
+GO:0009889	regulation of biosynthetic process	2054	143	138.75	301	1	0.35636	1	1.03	
+GO:0048871	multicellular organismal-level homeostasis	36	1	2.43	1103	1	0.91966	1	0.41	
+GO:0015772	oligosaccharide transport	18	1	1.22	738	1	0.7163	1	0.82	
+GO:0051273	beta-glucan metabolic process	79	7	5.34	243	1	0.28442	1	1.31	
+GO:0051274	beta-glucan biosynthetic process	75	7	5.07	206	1	0.24215	1	1.38	
+GO:0045934	negative regulation of nucleobase-containing compound metabolic process	225	18	15.2	221	1	0.26114	1	1.18	
+GO:0048878	chemical homeostasis	274	15	18.51	938	1	0.83534	1	0.81	
+GO:0019538	protein metabolic process	1949	94	131.66	1386	1	0.99995	1	0.71	
+GO:0042060	wound healing	26	1	1.76	945	1	0.83803	1	0.57	
+GO:1901420	negative regulation of response to alcohol	51	2	3.45	997	1	0.86795	1	0.58	
+GO:0009962	regulation of flavonoid biosynthetic process	22	3	1.49	162	1	0.18285	1	2.01	
+GO:0035825	homologous recombination	49	2	3.31	969	1	0.85275	1	0.6	
+GO:0035966	response to topologically incorrect protein	20	1	1.35	794	1	0.75338	1	0.74	
+GO:0048826	cotyledon morphogenesis	21	4	1.42	79	1	0.04928	1	2.82	
+GO:0009966	regulation of signal transduction	301	21	20.33	399	1	0.47177	1	1.03	
+GO:0048827	phyllome development	525	25	35.46	1251	1	0.9786	1	0.71	
+GO:0035967	cellular response to topologically incorrect protein	17	1	1.15	708	1	0.69571	1	0.87	
+GO:1901568	fatty acid derivative metabolic process	37	2	2.5	746	1	0.72373	1	0.8	
+GO:0006568	L-tryptophan metabolic process	20	1	1.35	795	1	0.75338	1	0.74	
+GO:0120251	hydrocarbon biosynthetic process	42	1	2.84	1164	1	0.94727	1	0.35	
+GO:0009812	flavonoid metabolic process	85	8	5.74	191	1	0.21481	1	1.39	
+GO:0120252	hydrocarbon metabolic process	46	1	3.11	1190	1	0.96017	1	0.32	
+GO:0062012	regulation of small molecule metabolic process	86	4	5.81	949	1	0.8414	1	0.69	
+GO:0003013	circulatory system process	21	2	1.42	355	1	0.41967	1	1.41	
+GO:0009813	flavonoid biosynthetic process	66	6	4.46	244	1	0.28635	1	1.35	
+GO:0120254	olefinic compound metabolic process	74	1	5	1304	1	0.99443	1	0.2	
+GO:0009955	adaxial/abaxial pattern specification	37	2	2.5	747	1	0.72373	1	0.8	
+GO:0120255	olefinic compound biosynthetic process	60	1	4.05	1275	1	0.9851	1	0.25	
+GO:0006417	regulation of translation	42	1	2.84	1165	1	0.94727	1	0.35	
+GO:0003018	vascular process in circulatory system	21	2	1.42	356	1	0.41967	1	1.41	
+GO:1901419	regulation of response to alcohol	116	8	7.84	463	1	0.52861	1	1.02	
+GO:0044281	small molecule metabolic process	1198	37	80.93	1400	1	1	1	0.46	
+GO:0016101	diterpenoid metabolic process	49	3	3.31	651	1	0.65225	1	0.91	
+GO:0052542	defense response by callose deposition	28	1	1.89	983	1	0.85922	1	0.53	
+GO:0070542	response to fatty acid	208	16	14.05	284	1	0.3314	1	1.14	
+GO:0044283	small molecule biosynthetic process	528	14	35.67	1396	1	0.99999	1	0.39	
+GO:0052543	callose deposition in cell wall	26	1	1.76	946	1	0.83803	1	0.57	
+GO:0008643	carbohydrate transport	71	1	4.8	1299	1	0.99313	1	0.21	
+GO:0008104	intracellular protein localization	381	12	25.74	1359	1	0.99942	1	0.47	
+GO:0046785	microtubule polymerization	20	1	1.35	796	1	0.75338	1	0.74	
+GO:0052545	callose localization	42	1	2.84	1166	1	0.94727	1	0.35	
+GO:0051246	regulation of protein metabolic process	88	1	5.94	1342	1	0.99792	1	0.17	
+GO:0032446	protein modification by small protein conjugation	519	26	35.06	1199	1	0.96083	1	0.74	
+GO:0051247	positive regulation of protein metabolic process	27	1	1.82	965	1	0.84899	1	0.55	
+GO:0141187	nucleic acid biosynthetic process	2182	172	147.4	38	1	0.013	0.667886514281148	1.17	
+GO:0009308	amine metabolic process	82	3	5.54	1111	1	0.92194	1	0.54	
+GO:0045488	pectin metabolic process	120	4	8.11	1213	1	0.96574	1	0.49	
+GO:0141188	nucleic acid catabolic process	96	4	6.48	1056	1	0.89628	1	0.62	
+GO:0009309	amine biosynthetic process	36	1	2.43	1104	1	0.91966	1	0.41	
+GO:0016109	tetraterpenoid biosynthetic process	24	1	1.62	900	1	0.81366	1	0.62	
+GO:0048831	regulation of shoot system development	142	8	9.59	779	1	0.75144	1	0.83	
+GO:0044273	sulfur compound catabolic process	27	3	1.82	233	1	0.27391	1	1.65	
+GO:0051234	establishment of localization	1864	93	125.92	1371	1	0.99973	1	0.74	
+GO:0006575	modified amino acid metabolic process	86	4	5.81	950	1	0.8414	1	0.69	
+GO:0006576	biogenic amine metabolic process	49	3	3.31	652	1	0.65225	1	0.91	
+GO:0051236	establishment of RNA localization	28	5	1.89	66	1	0.03732	1	2.65	
+GO:0051239	regulation of multicellular organismal process	431	25	29.11	904	1	0.81508	1	0.86	
+GO:0060560	developmental growth involved in morphogenesis	346	19	23.37	977	1	0.85626	1	0.81	
+GO:0042023	DNA endoreduplication	52	1	3.51	1242	1	0.97387	1	0.28	
+GO:0002764	immune response-regulating signaling pathway	46	5	3.11	175	1	0.19719	1	1.61	
+GO:0141124	intracellular signaling cassette	120	8	8.11	528	1	0.56782	1	0.99	
+GO:0006090	pyruvate metabolic process	56	1	3.78	1256	1	0.98027	1	0.26	
+GO:0006091	generation of precursor metabolites and energy	331	7	22.36	1391	1	0.99998	1	0.31	
+GO:0019693	ribose phosphate metabolic process	137	3	9.25	1321	1	0.99601	1	0.32	
+GO:0034293	sexual sporulation	38	2	2.57	766	1	0.73736	1	0.78	
+GO:0009914	hormone transport	138	8	9.32	745	1	0.72266	1	0.86	
+GO:0071395	cellular response to jasmonic acid stimulus	87	5	5.88	717	1	0.70818	1	0.85	
+GO:0071396	cellular response to lipid	441	23	29.79	1117	1	0.92479	1	0.77	
+GO:0002757	immune response-activating signaling pathway	46	5	3.11	176	1	0.19719	1	1.61	
+GO:0050918	positive chemotaxis	32	1	2.16	1048	1	0.89364	1	0.46	
+GO:0071398	cellular response to fatty acid	91	5	6.15	770	1	0.74468	1	0.81	
+GO:0140719	constitutive heterochromatin formation	55	6	3.72	144	1	0.16508	1	1.61	
+GO:0008299	isoprenoid biosynthetic process	145	5	9.79	1233	1	0.97141	1	0.51	
+GO:0042180	ketone metabolic process	91	3	6.15	1170	1	0.95051	1	0.49	
+GO:0022900	electron transport chain	115	1	7.77	1368	1	0.99969	1	0.13	
+GO:0006400	tRNA modification	41	2	2.77	838	1	0.77484	1	0.72	
+GO:0000280	nuclear division	120	7	8.11	720	1	0.70938	1	0.86	
+GO:0050801	monoatomic ion homeostasis	161	9	10.88	819	1	0.76771	1	0.83	
+GO:1901401	regulation of tetrapyrrole metabolic process	29	3	1.96	270	1	0.31168	1	1.53	
+GO:0006401	RNA catabolic process	88	3	5.94	1154	1	0.94229	1	0.51	
+GO:0003002	regionalization	165	8	11.15	1012	1	0.87636	1	0.72	
+GO:0006403	RNA localization	30	5	2.03	72	1	0.04848	1	2.46	
+GO:0051204	protein insertion into mitochondrial membrane	16	1	1.08	670	1	0.67364	1	0.93	
+GO:0051205	protein insertion into membrane	21	1	1.42	829	1	0.77007	1	0.7	
+GO:0006405	RNA export from nucleus	22	2	1.49	379	1	0.44335	1	1.34	
+GO:0003008	system process	21	2	1.42	357	1	0.41967	1	1.41	
+GO:0000288	nuclear-transcribed mRNA catabolic process, deadenylation-dependent decay	26	1	1.76	947	1	0.83803	1	0.57	
+GO:0009808	lignin metabolic process	69	2	4.66	1175	1	0.95231	1	0.43	
+GO:0000271	polysaccharide biosynthetic process	218	10	14.73	1131	1	0.92953	1	0.68	
+GO:0009932	cell tip growth	163	10	11.01	664	1	0.66973	1	0.91	
+GO:0000272	polysaccharide catabolic process	101	9	6.82	204	1	0.2421	1	1.32	
+GO:0014074	response to purine-containing compound	16	3	1.08	107	1	0.08906	1	2.78	
+GO:0080134	regulation of response to stress	392	33	26.48	116	1	0.11142	1	1.25	
+GO:0000278	mitotic cell cycle	116	2	7.84	1335	1	0.99727	1	0.26	
+GO:0044238	primary metabolic process	6378	481	430.84	15	1	0.00021	0.0279121344797636	1.12	
+GO:0071365	cellular response to auxin stimulus	140	9	9.46	583	1	0.61024	1	0.95	
+GO:0048466	androecium development	84	1	5.67	1332	1	0.99725	1	0.18	
+GO:0006066	alcohol metabolic process	105	4	7.09	1137	1	0.93063	1	0.56	
+GO:0071367	cellular response to brassinosteroid stimulus	75	6	5.07	334	1	0.39603	1	1.18	
+GO:0042127	regulation of cell population proliferation	74	1	5	1305	1	0.99443	1	0.2	
+GO:0048469	cell maturation	127	7	8.58	809	1	0.76287	1	0.82	
+GO:1902369	negative regulation of RNA catabolic process	14	1	0.95	607	1	0.62458	1	1.05	
+GO:0071369	cellular response to ethylene stimulus	89	10	6.01	100	1	0.07681	1	1.66	
+GO:0046390	ribose phosphate biosynthetic process	76	2	5.13	1226	1	0.96838	1	0.39	
+GO:0022414	reproductive process	1467	88	99.1	1066	1	0.9018	1	0.89	
+GO:0046394	carboxylic acid biosynthetic process	416	10	28.1	1395	1	0.99999	1	0.36	
+GO:0006195	purine nucleotide catabolic process	47	1	3.17	1207	1	0.96287	1	0.32	
+GO:0046395	carboxylic acid catabolic process	118	5	7.97	1082	1	0.90763	1	0.63	
+GO:0001558	regulation of cell growth	93	5	6.28	806	1	0.76162	1	0.8	
+GO:0048598	embryonic morphogenesis	35	4	2.36	188	1	0.20886	1	1.69	
+GO:0006081	aldehyde metabolic process	49	1	3.31	1220	1	0.96774	1	0.3	
+GO:0019682	glyceraldehyde-3-phosphate metabolic process	17	1	1.15	709	1	0.69571	1	0.87	
+GO:0006082	organic acid metabolic process	798	28	53.91	1392	1	0.99999	1	0.52	
+GO:0008283	cell population proliferation	84	1	5.67	1333	1	0.99725	1	0.18	
+GO:0071383	cellular response to steroid hormone stimulus	74	6	5	319	1	0.38372	1	1.2	
+GO:0019684	photosynthesis, light reaction	140	3	9.46	1324	1	0.99664	1	0.32	
+GO:0034284	response to monosaccharide	74	10	5	51	1	0.02648	0.984031283433077	2	
+GO:0019685	photosynthesis, dark reaction	21	2	1.42	358	1	0.41967	1	1.41	
+GO:0034285	response to disaccharide	81	8	5.47	158	1	0.17971	1	1.46	
+GO:0097306	cellular response to alcohol	232	13	15.67	870	1	0.79589	1	0.83	
+GO:1902373	negative regulation of mRNA catabolic process	11	1	0.74	502	1	0.53683	1	1.35	
+GO:0006074	(1->3)-beta-D-glucan metabolic process	14	3	0.95	96	1	0.06392	1	3.16	
+GO:0071322	cellular response to carbohydrate stimulus	59	3	3.99	834	1	0.77063	1	0.75	
+GO:0006163	purine nucleotide metabolic process	159	3	10.74	1351	1	0.99889	1	0.28	
+GO:0006164	purine nucleotide biosynthetic process	73	2	4.93	1203	1	0.96226	1	0.41	
+GO:0071324	cellular response to disaccharide stimulus	12	1	0.81	538	1	0.56815	1	1.23	
+GO:0071326	cellular response to monosaccharide stimulus	21	1	1.42	830	1	0.77007	1	0.7	
+GO:0015851	nucleobase transport	25	1	1.69	923	1	0.82627	1	0.59	
+GO:0140352	export from cell	132	8	8.92	673	1	0.67549	1	0.9	
+GO:0033993	response to lipid	924	66	62.42	285	1	0.33237	1	1.06	
+GO:0015995	chlorophyll biosynthetic process	61	2	4.12	1116	1	0.92444	1	0.49	
+GO:0015858	nucleoside transport	23	1	1.55	878	1	0.80013	1	0.65	
+GO:0008219	cell death	158	12	10.67	316	1	0.38004	1	1.12	
+GO:0048580	regulation of post-embryonic development	346	18	23.37	1068	1	0.90289	1	0.77	
+GO:0009581	detection of external stimulus	28	1	1.89	984	1	0.85922	1	0.53	
+GO:0009582	detection of abiotic stimulus	28	1	1.89	985	1	0.85922	1	0.53	
+GO:0022402	cell cycle process	329	11	22.22	1340	1	0.99781	1	0.5	
+GO:0048583	regulation of response to stimulus	764	56	51.61	235	1	0.27724	1	1.09	
+GO:0009583	detection of light stimulus	20	1	1.35	797	1	0.75338	1	0.74	
+GO:0048585	negative regulation of response to stimulus	221	9	14.93	1215	1	0.96694	1	0.6	
+GO:0006188	IMP biosynthetic process	11	1	0.74	503	1	0.53683	1	1.35	
+GO:0048588	developmental cell growth	200	11	13.51	881	1	0.80093	1	0.81	
+GO:0048589	developmental growth	485	28	32.76	935	1	0.83404	1	0.85	
+GO:0071331	cellular response to hexose stimulus	21	1	1.42	831	1	0.77007	1	0.7	
+GO:0048571	long-day photoperiodism	45	2	3.04	908	1	0.81748	1	0.66	
+GO:0043933	protein-containing complex organization	353	18	23.85	1100	1	0.91856	1	0.75	
+GO:0043934	sporulation	38	2	2.57	767	1	0.73736	1	0.78	
+GO:0048574	long-day photoperiodism, flowering	41	2	2.77	839	1	0.77484	1	0.72	
+GO:0010375	stomatal complex patterning	19	1	1.28	763	1	0.73549	1	0.78	
+GO:0048437	floral organ development	215	6	14.52	1329	1	0.9971	1	0.41	
+GO:0019637	organophosphate metabolic process	516	17	34.86	1377	1	0.99984	1	0.49	
+GO:0048438	floral whorl development	172	5	11.62	1295	1	0.9921	1	0.43	
+GO:0071824	protein-DNA complex organization	31	1	2.09	1033	1	0.88592	1	0.48	
+GO:0006664	glycolipid metabolic process	39	4	2.63	226	1	0.26843	1	1.52	
+GO:0051726	regulation of cell cycle	137	2	9.25	1355	1	0.99928	1	0.22	
+GO:0043450	alkene biosynthetic process	29	1	1.96	1003	1	0.86875	1	0.51	
+GO:0006650	glycerophospholipid metabolic process	125	9	8.44	398	1	0.47157	1	1.07	
+GO:0048511	rhythmic process	143	21	9.66	19	1	6e-04	0.0618957937982942	2.17	
+GO:0098754	detoxification	256	20	17.29	240	1	0.28123	1	1.16	
+GO:0043455	regulation of secondary metabolic process	32	1	2.16	1049	1	0.89364	1	0.46	
+GO:0051716	cellular response to stimulus	2176	143	146.99	657	1	0.66067	1	0.97	
+GO:0045017	glycerolipid biosynthetic process	106	6	7.16	751	1	0.72962	1	0.84	
+GO:0048518	positive regulation of biological process	936	60	63.23	681	1	0.68865	1	0.95	
+GO:0048519	negative regulation of biological process	932	56	62.96	952	1	0.84427	1	0.89	
+GO:0071840	cellular component organization or biogenesis	2088	118	141.05	1282	1	0.98893	1	0.84	
+GO:1901000	regulation of response to salt stress	44	1	2.97	1178	1	0.95417	1	0.34	
+GO:0065001	specification of axis polarity	30	1	2.03	1015	1	0.87763	1	0.49	
+GO:0065002	intracellular protein transmembrane transport	17	1	1.15	710	1	0.69571	1	0.87	
+GO:2000242	negative regulation of reproductive process	50	1	3.38	1230	1	0.96993	1	0.3	
+GO:0009403	toxin biosynthetic process	17	1	1.15	711	1	0.69571	1	0.87	
+GO:2000243	positive regulation of reproductive process	48	1	3.24	1212	1	0.96539	1	0.31	
+GO:0045184	establishment of protein localization	336	14	22.7	1270	1	0.984	1	0.62	
+GO:0065004	protein-DNA complex assembly	30	1	2.03	1016	1	0.87763	1	0.49	
+GO:0009404	toxin metabolic process	55	5	3.72	272	1	0.31355	1	1.34	
+GO:0046885	regulation of hormone biosynthetic process	19	1	1.28	764	1	0.73549	1	0.78	
+GO:0048545	response to steroid hormone	77	6	5.2	360	1	0.4206	1	1.15	
+GO:0055086	nucleobase-containing small molecule metabolic process	321	5	21.68	1398	1	1	1	0.23	
+GO:0010346	shoot axis formation	31	1	2.09	1034	1	0.88592	1	0.48	
+GO:0044786	cell cycle DNA replication	58	1	3.92	1269	1	0.98286	1	0.26	
+GO:0070646	protein modification by small protein removal	61	8	4.12	82	1	0.05172	1	1.94	
+GO:0065007	biological regulation	4017	241	271.35	1291	1	0.99104	1	0.89	
+GO:0043487	regulation of RNA stability	48	2	3.24	955	1	0.84456	1	0.62	
+GO:0070647	protein modification by small protein conjugation or removal	580	34	39.18	932	1	0.83171	1	0.87	
+GO:0160307	protein biosynthetic process	459	13	31.01	1389	1	0.99995	1	0.42	
+GO:0065008	regulation of biological quality	398	13	26.89	1356	1	0.99931	1	0.48	
+GO:0043488	regulation of mRNA stability	45	2	3.04	909	1	0.81748	1	0.66	
+GO:0065009	regulation of molecular function	29	2	1.96	562	1	0.59234	1	1.02	
+GO:0043489	RNA stabilization	13	1	0.88	574	1	0.59735	1	1.14	
+GO:0015849	organic acid transport	88	5	5.94	742	1	0.71764	1	0.84	
+GO:0048532	anatomical structure arrangement	87	3	5.88	1149	1	0.93928	1	0.51	
+GO:0015833	peptide transport	44	2	2.97	887	1	0.80755	1	0.67	
+GO:0055074	calcium ion homeostasis	35	3	2.36	366	1	0.42436	1	1.27	
+GO:1901135	carbohydrate derivative metabolic process	490	17	33.1	1363	1	0.99954	1	0.51	
+GO:0002376	immune system process	243	19	16.42	245	1	0.28657	1	1.16	
+GO:0010876	lipid localization	94	5	6.35	822	1	0.76977	1	0.79	
+GO:1901136	carbohydrate derivative catabolic process	87	5	5.88	718	1	0.70818	1	0.85	
+GO:0015977	carbon fixation	25	2	1.69	448	1	0.51098	1	1.18	
+GO:0006139	nucleobase-containing compound metabolic process	3129	321	211.37	5	1	4.4e-18	1.71017347041754e-15	1.52	
+GO:0140962	multicellular organismal-level chemical homeostasis	27	1	1.82	966	1	0.84899	1	0.55	
+GO:0010962	regulation of glucan biosynthetic process	33	2	2.23	659	1	0.66316	1	0.9	
+GO:0009062	fatty acid catabolic process	39	2	2.63	777	1	0.75041	1	0.76	
+GO:0009063	amino acid catabolic process	61	4	4.12	576	1	0.59768	1	0.97	
+GO:0098727	maintenance of cell number	84	5	5.67	675	1	0.67851	1	0.88	
+GO:0040011	locomotion	32	1	2.16	1050	1	0.89364	1	0.46	
+GO:0009191	ribonucleoside diphosphate catabolic process	46	1	3.11	1191	1	0.96017	1	0.32	
+GO:0071491	cellular response to red light	12	1	0.81	539	1	0.56815	1	1.23	
+GO:0043412	macromolecule modification	1118	185	75.52	2	1	1e-30	8.56262353433479e-30	2.45	
+GO:0043414	macromolecule methylation	27	2	1.82	518	1	0.55297	1	1.1	
+GO:0071495	cellular response to endogenous stimulus	667	43	45.06	647	1	0.65099	1	0.95	
+GO:0009056	catabolic process	963	53	65.05	1181	1	0.95635	1	0.81	
+GO:0010817	regulation of hormone levels	246	8	16.62	1306	1	0.99476	1	0.48	
+GO:0009057	macromolecule catabolic process	477	26	32.22	1057	1	0.89737	1	0.81	
+GO:0070297	regulation of phosphorelay signal transduction system	28	2	1.89	549	1	0.57298	1	1.06	
+GO:0070298	negative regulation of phosphorelay signal transduction system	20	1	1.35	798	1	0.75338	1	0.74	
+GO:0015919	peroxisomal membrane transport	12	1	0.81	540	1	0.56815	1	1.23	
+GO:0009059	macromolecule biosynthetic process	3316	220	224	621	1	0.63971	1	0.98	
+GO:0032101	regulation of response to external stimulus	200	21	13.51	57	1	0.02922	0.984031283433077	1.55	
+GO:0009081	branched-chain amino acid metabolic process	40	3	2.7	454	1	0.51315	1	1.11	
+GO:0006641	triglyceride metabolic process	26	3	1.76	218	1	0.2552	1	1.7	
+GO:1901642	nucleoside transmembrane transport	23	1	1.55	879	1	0.80013	1	0.65	
+GO:0044743	protein transmembrane import into intracellular organelle	16	1	1.08	671	1	0.67364	1	0.93	
+GO:0048506	regulation of timing of meristematic phase transition	40	1	2.7	1151	1	0.93932	1	0.37	
+GO:0015807	L-amino acid transport	23	1	1.55	880	1	0.80013	1	0.65	
+GO:0048507	meristem development	291	10	19.66	1315	1	0.99547	1	0.51	
+GO:0060688	regulation of morphogenesis of a branching structure	11	1	0.74	504	1	0.53683	1	1.35	
+GO:0006109	regulation of carbohydrate metabolic process	70	4	4.73	716	1	0.70495	1	0.85	
+GO:0048509	regulation of meristem development	59	1	3.99	1272	1	0.98402	1	0.25	
+GO:0015931	nucleobase-containing compound transport	99	6	6.69	660	1	0.66677	1	0.9	
+GO:0009072	aromatic amino acid metabolic process	64	1	4.32	1281	1	0.98875	1	0.23	
+GO:0009073	aromatic amino acid family biosynthetic process	49	1	3.31	1221	1	0.96774	1	0.3	
+GO:0040034	regulation of development, heterochronic	44	1	2.97	1179	1	0.95417	1	0.34	
+GO:0043574	peroxisomal transport	12	1	0.81	541	1	0.56815	1	1.23	
+GO:0097435	supramolecular fiber organization	140	3	9.46	1325	1	0.99664	1	0.32	
+GO:0043436	oxoacid metabolic process	798	28	53.91	1393	1	0.99999	1	0.52	
+GO:0006638	neutral lipid metabolic process	30	3	2.03	282	1	0.33064	1	1.48	
+GO:0046839	phospholipid dephosphorylation	22	1	1.49	857	1	0.78563	1	0.67	
+GO:0006639	acylglycerol metabolic process	30	3	2.03	283	1	0.33064	1	1.48	
+GO:0042221	response to chemical	2542	180	171.72	212	1	0.24443	1	1.05	
+GO:0019222	regulation of metabolic process	2297	147	155.17	859	1	0.78618	1	0.95	
+GO:0000725	recombinational repair	48	2	3.24	956	1	0.84456	1	0.62	
+GO:0009165	nucleotide biosynthetic process	108	2	7.3	1316	1	0.99549	1	0.27	
+GO:0009166	nucleotide catabolic process	49	1	3.31	1222	1	0.96774	1	0.3	
+GO:0009167	purine ribonucleoside monophosphate metabolic process	24	1	1.62	901	1	0.81366	1	0.62	
+GO:0010927	cellular component assembly involved in morphogenesis	38	1	2.57	1135	1	0.93018	1	0.39	
+GO:0009168	purine ribonucleoside monophosphate biosynthetic process	21	1	1.42	832	1	0.77007	1	0.7	
+GO:0046490	isopentenyl diphosphate metabolic process	20	1	1.35	799	1	0.75338	1	0.74	
+GO:0009150	purine ribonucleotide metabolic process	121	3	8.17	1287	1	0.99014	1	0.37	
+GO:0090351	seedling development	218	11	14.73	1019	1	0.87841	1	0.75	
+GO:0009692	ethylene metabolic process	29	1	1.96	1004	1	0.86875	1	0.51	
+GO:1901292	nucleoside phosphate catabolic process	51	1	3.45	1234	1	0.97197	1	0.29	
+GO:0071453	cellular response to oxygen levels	177	14	11.96	265	1	0.30909	1	1.17	
+GO:1901293	nucleoside phosphate biosynthetic process	178	2	12.02	1385	1	0.99995	1	0.17	
+GO:0043094	metabolic compound salvage	65	1	4.39	1283	1	0.98952	1	0.23	
+GO:0009694	jasmonic acid metabolic process	34	1	2.3	1079	1	0.90756	1	0.43	
+GO:0009154	purine ribonucleotide catabolic process	46	1	3.11	1192	1	0.96017	1	0.32	
+GO:0090354	regulation of auxin metabolic process	20	1	1.35	800	1	0.75338	1	0.74	
+GO:0009696	salicylic acid metabolic process	29	1	1.96	1005	1	0.86875	1	0.51	
+GO:0046496	nicotinamide nucleotide metabolic process	84	1	5.67	1334	1	0.99725	1	0.18	
+GO:0009156	ribonucleoside monophosphate biosynthetic process	36	1	2.43	1105	1	0.91966	1	0.41	
+GO:0018958	phenol-containing compound metabolic process	45	2	3.04	910	1	0.81748	1	0.66	
+GO:0019219	regulation of nucleobase-containing compound metabolic process	1701	121	114.91	237	1	0.27821	1	1.05	
+GO:0000741	karyogamy	22	1	1.49	858	1	0.78563	1	0.67	
+GO:0009181	purine ribonucleoside diphosphate catabolic process	46	1	3.11	1193	1	0.96017	1	0.32	
+GO:0043401	steroid hormone receptor signaling pathway	74	6	5	320	1	0.38372	1	1.2	
+GO:0046942	carboxylic acid transport	88	5	5.94	743	1	0.71764	1	0.84	
+GO:0009185	ribonucleoside diphosphate metabolic process	49	1	3.31	1223	1	0.96774	1	0.3	
+GO:1901605	alpha-amino acid metabolic process	200	6	13.51	1302	1	0.99402	1	0.44	
+GO:0044706	multi-multicellular organism process	232	12	15.67	993	1	0.86707	1	0.77	
+GO:1901606	alpha-amino acid catabolic process	53	3	3.58	715	1	0.70417	1	0.84	
+GO:1901607	alpha-amino acid biosynthetic process	123	3	8.31	1293	1	0.99118	1	0.36	
+GO:0040008	regulation of growth	223	12	15.06	931	1	0.83099	1	0.8	
+GO:0071489	cellular response to red or far red light	60	4	4.05	555	1	0.58442	1	0.99	
+GO:0002831	regulation of response to biotic stimulus	200	21	13.51	58	1	0.02922	0.984031283433077	1.55	
+GO:0001676	long-chain fatty acid metabolic process	50	1	3.38	1231	1	0.96993	1	0.3	
+GO:0071478	cellular response to radiation	117	7	7.9	678	1	0.68415	1	0.89	
+GO:0009179	purine ribonucleoside diphosphate metabolic process	49	1	3.31	1224	1	0.96774	1	0.3	
+GO:0046460	neutral lipid biosynthetic process	26	3	1.76	219	1	0.2552	1	1.7	
+GO:0006261	DNA-templated DNA replication	78	1	5.27	1319	1	0.9958	1	0.19	
+GO:0022622	root system development	595	32	40.19	1138	1	0.93092	1	0.8	
+GO:0046463	acylglycerol biosynthetic process	26	3	1.76	220	1	0.2552	1	1.7	
+GO:0009123	nucleoside monophosphate metabolic process	43	1	2.9	1171	1	0.95084	1	0.34	
+GO:0009124	nucleoside monophosphate biosynthetic process	39	1	2.63	1144	1	0.93491	1	0.38	
+GO:0009126	purine nucleoside monophosphate metabolic process	24	1	1.62	902	1	0.81366	1	0.62	
+GO:0009127	purine nucleoside monophosphate biosynthetic process	21	1	1.42	833	1	0.77007	1	0.7	
+GO:0010467	gene expression	2992	209	202.11	259	1	0.2957	1	1.03	
+GO:0034728	nucleosome organization	20	1	1.35	801	1	0.75338	1	0.74	
+GO:0030029	actin filament-based process	99	2	6.69	1296	1	0.99213	1	0.3	
+GO:0090329	regulation of DNA-templated DNA replication	38	1	2.57	1136	1	0.93018	1	0.39	
+GO:0009110	vitamin biosynthetic process	81	3	5.47	1099	1	0.91797	1	0.55	
+GO:0009653	anatomical structure morphogenesis	932	42	62.96	1350	1	0.99889	1	0.67	
+GO:0022613	ribonucleoprotein complex biogenesis	156	21	10.54	24	1	0.00187	0.151895794993989	1.99	
+GO:0010453	regulation of cell fate commitment	12	1	0.81	542	1	0.56815	1	1.23	
+GO:0071554	cell wall organization or biogenesis	412	17	27.83	1294	1	0.99181	1	0.61	
+GO:0033554	cellular response to stress	886	57	59.85	672	1	0.67417	1	0.95	
+GO:0071555	cell wall organization	223	14	15.06	648	1	0.6515	1	0.93	
+GO:0050657	nucleic acid transport	28	5	1.89	67	1	0.03732	1	2.65	
+GO:1905957	regulation of cellular response to alcohol	116	8	7.84	464	1	0.52861	1	1.02	
+GO:0009117	nucleotide metabolic process	202	3	13.65	1381	1	0.99992	1	0.22	
+GO:1905958	negative regulation of cellular response to alcohol	51	2	3.45	998	1	0.86795	1	0.58	
+GO:0032259	methylation	31	2	2.09	615	1	0.62906	1	0.96	
+GO:0033559	unsaturated fatty acid metabolic process	25	1	1.69	924	1	0.82627	1	0.59	
+GO:0001101	response to acid chemical	466	41	31.48	75	1	0.04888	1	1.3	
+GO:0009141	nucleoside triphosphate metabolic process	94	1	6.35	1347	1	0.99864	1	0.16	
+GO:0009144	purine nucleoside triphosphate metabolic process	83	1	5.61	1328	1	0.99705	1	0.18	
+GO:0046486	glycerolipid metabolic process	155	12	10.47	300	1	0.35507	1	1.15	
+GO:0071446	cellular response to salicylic acid stimulus	68	6	4.59	266	1	0.31032	1	1.31	
+GO:0035670	plant-type ovary development	55	2	3.72	1052	1	0.8941	1	0.54	
+GO:0009132	nucleoside diphosphate metabolic process	50	1	3.38	1232	1	0.96993	1	0.3	
+GO:0009134	nucleoside diphosphate catabolic process	46	1	3.11	1194	1	0.96017	1	0.32	
+GO:0009135	purine nucleoside diphosphate metabolic process	49	1	3.31	1225	1	0.96774	1	0.3	
+GO:0006275	regulation of DNA replication	43	1	2.9	1172	1	0.95084	1	0.34	
+GO:0030036	actin cytoskeleton organization	86	2	5.81	1266	1	0.9826	1	0.34	
+GO:0009137	purine nucleoside diphosphate catabolic process	46	1	3.11	1195	1	0.96017	1	0.32	
+GO:0010565	regulation of ketone metabolic process	49	3	3.31	653	1	0.65225	1	0.91	
+GO:0009629	response to gravity	97	6	6.55	628	1	0.64722	1	0.92	
+GO:0060255	regulation of macromolecule metabolic process	2054	136	138.75	591	1	0.61935	1	0.98	
+GO:0005996	monosaccharide metabolic process	108	2	7.3	1317	1	0.99549	1	0.27	
+GO:0010556	regulation of macromolecule biosynthetic process	1945	136	131.39	286	1	0.34017	1	1.04	
+GO:0010557	positive regulation of macromolecule biosynthetic process	376	25	25.4	525	1	0.56355	1	0.98	
+GO:0061458	reproductive system development	1125	68	76	975	1	0.85531	1	0.89	
+GO:0021700	developmental maturation	221	11	14.93	1037	1	0.88859	1	0.74	
+GO:0009100	glycoprotein metabolic process	90	1	6.08	1345	1	0.9982	1	0.16	
+GO:0010440	stomatal lineage progression	25	1	1.69	925	1	0.82627	1	0.59	
+GO:2001141	regulation of RNA biosynthetic process	1571	118	106.12	118	1	0.11185	1	1.11	
+GO:0030001	metal ion transport	234	9	15.81	1255	1	0.97986	1	0.57	
+GO:0070201	regulation of establishment of protein localization	14	1	0.95	608	1	0.62458	1	1.05	
+GO:0009642	response to light intensity	165	8	11.15	1013	1	0.87636	1	0.72	
+GO:0022603	regulation of anatomical structure morphogenesis	134	7	9.05	890	1	0.80885	1	0.77	
+GO:0090304	nucleic acid metabolic process	2824	316	190.77	4	1	5e-24	2.42769191815316e-21	1.66	
+GO:0022604	regulation of cell morphogenesis	76	5	5.13	557	1	0.59004	1	0.97	
+GO:0048646	anatomical structure formation involved in morphogenesis	189	6	12.77	1285	1	0.98997	1	0.47	
+GO:0009648	photoperiodism	162	12	10.94	343	1	0.41358	1	1.1	
+GO:0043170	macromolecule metabolic process	5080	431	343.16	6	1	2e-10	6.56296391248927e-08	1.26	
+GO:0170033	L-amino acid metabolic process	170	6	11.48	1245	1	0.97637	1	0.52	
+GO:0000375	RNA splicing, via transesterification reactions	137	12	9.25	192	1	0.21497	1	1.3	
+GO:0000377	RNA splicing, via transesterification reactions with bulged adenosine as nucleophile	137	12	9.25	193	1	0.21497	1	1.3	
+GO:0009639	response to red or far red light	235	9	15.87	1258	1	0.98063	1	0.57	
+GO:0170039	proteinogenic amino acid metabolic process	176	6	11.89	1263	1	0.98188	1	0.5	
+GO:0007062	sister chromatid cohesion	35	1	2.36	1092	1	0.91382	1	0.42	
+GO:0140527	reciprocal homologous recombination	44	2	2.97	888	1	0.80755	1	0.67	
+GO:0045229	external encapsulating structure organization	262	15	17.7	843	1	0.78325	1	0.85	
+GO:0019750	chloroplast localization	21	2	1.42	359	1	0.41967	1	1.41	
+GO:0019751	polyol metabolic process	41	1	2.77	1157	1	0.94343	1	0.36	
+GO:0009292	horizontal gene transfer	24	1	1.62	903	1	0.81366	1	0.62	
+GO:0019752	carboxylic acid metabolic process	702	22	47.42	1397	1	1	1	0.46	
+GO:0098813	nuclear chromosome segregation	61	4	4.12	577	1	0.59768	1	0.97	
+GO:0051493	regulation of cytoskeleton organization	39	2	2.63	778	1	0.75041	1	0.76	
+GO:0042759	long-chain fatty acid biosynthetic process	31	1	2.09	1035	1	0.88592	1	0.48	
+GO:0007059	chromosome segregation	76	4	5.13	816	1	0.76399	1	0.78	
+GO:0005984	disaccharide metabolic process	59	3	3.99	835	1	0.77063	1	0.75	
+GO:0009605	response to external stimulus	1312	96	88.63	190	1	0.21088	1	1.08	
+GO:0009606	tropism	106	6	7.16	752	1	0.72962	1	0.84	
+GO:0140546	defense response to symbiont	283	23	19.12	186	1	0.20546	1	1.2	
+GO:0009607	response to biotic stimulus	1148	87	77.55	132	1	0.13541	1	1.12	
+GO:0043687	post-translational protein modification	587	34	39.65	967	1	0.85052	1	0.86	
+GO:0048608	reproductive structure development	1125	68	76	976	1	0.85531	1	0.89	
+GO:0048609	multicellular organismal reproductive process	169	10	11.42	726	1	0.713	1	0.88	
+GO:0005976	polysaccharide metabolic process	375	22	25.33	845	1	0.78534	1	0.87	
+GO:0009260	ribonucleotide biosynthetic process	76	2	5.13	1227	1	0.96838	1	0.39	
+GO:0009261	ribonucleotide catabolic process	46	1	3.11	1196	1	0.96017	1	0.32	
+GO:1905421	regulation of plant organ morphogenesis	47	1	3.17	1208	1	0.96287	1	0.32	
+GO:0019725	cellular homeostasis	198	9	13.38	1118	1	0.92504	1	0.67	
+GO:1902025	nitrate import	28	2	1.89	550	1	0.57298	1	1.06	
+GO:0042726	flavin-containing compound metabolic process	14	1	0.95	609	1	0.62458	1	1.05	
+GO:0035266	meristem growth	79	4	5.34	865	1	0.78986	1	0.75	
+GO:0007167	enzyme-linked receptor protein signaling pathway	11	1	0.74	505	1	0.53683	1	1.35	
+GO:0042727	flavin-containing compound biosynthetic process	11	1	0.74	506	1	0.53683	1	1.35	
+GO:1905428	regulation of plant organ formation	15	1	1.01	645	1	0.64997	1	0.99	
+GO:0072329	monocarboxylic acid catabolic process	52	2	3.51	1009	1	0.87499	1	0.57	
+GO:0006790	sulfur compound metabolic process	270	13	18.24	1124	1	0.92618	1	0.71	
+GO:0009250	glucan biosynthetic process	122	9	8.24	373	1	0.44235	1	1.09	
+GO:0016310	phosphorylation	164	7	11.08	1140	1	0.93265	1	0.63	
+GO:0009251	glucan catabolic process	21	6	1.42	25	1	0.0021	0.164271063328113	4.23	
+GO:1903311	regulation of mRNA metabolic process	58	2	3.92	1083	1	0.91047	1	0.51	
+GO:0016311	dephosphorylation	49	2	3.31	970	1	0.85275	1	0.6	
+GO:0010051	xylem and phloem pattern formation	61	5	4.12	332	1	0.3955	1	1.21	
+GO:1903312	negative regulation of mRNA metabolic process	11	1	0.74	507	1	0.53683	1	1.35	
+GO:0010192	mucilage biosynthetic process	30	1	2.03	1017	1	0.87763	1	0.49	
+GO:0006793	phosphorus metabolic process	714	26	48.23	1382	1	0.99992	1	0.54	
+GO:0033013	tetrapyrrole metabolic process	99	5	6.69	884	1	0.80733	1	0.75	
+GO:1903313	positive regulation of mRNA metabolic process	37	1	2.5	1122	1	0.9251	1	0.4	
+GO:0140053	mitochondrial gene expression	34	6	2.3	46	1	0.02468	0.984031283433077	2.61	
+GO:0010053	root epidermal cell differentiation	146	7	9.86	1006	1	0.87128	1	0.71	
+GO:0015693	magnesium ion transport	20	1	1.35	802	1	0.75338	1	0.74	
+GO:0007154	cell communication	1228	82	82.95	526	1	0.56369	1	0.99	
+GO:0033014	tetrapyrrole biosynthetic process	72	2	4.86	1188	1	0.95998	1	0.41	
+GO:0010054	trichoblast differentiation	133	7	8.98	882	1	0.80273	1	0.78	
+GO:0071695	anatomical structure maturation	128	7	8.65	823	1	0.76989	1	0.81	
+GO:0033015	tetrapyrrole catabolic process	25	2	1.69	449	1	0.51098	1	1.18	
+GO:0000956	nuclear-transcribed mRNA catabolic process	43	1	2.9	1173	1	0.95084	1	0.34	
+GO:0015698	inorganic anion transport	85	6	5.74	456	1	0.51675	1	1.05	
+GO:0009259	ribonucleotide metabolic process	137	3	9.25	1322	1	0.99601	1	0.32	
+GO:0000959	mitochondrial RNA metabolic process	54	19	3.65	7	1	9.1e-10	2.54864916085886e-07	5.21	
+GO:0042743	hydrogen peroxide metabolic process	90	7	6.08	339	1	0.40688	1	1.15	
+GO:0033043	regulation of organelle organization	84	4	5.67	930	1	0.82788	1	0.71	
+GO:0048284	organelle fusion	36	1	2.43	1106	1	0.91966	1	0.41	
+GO:0048285	organelle fission	153	7	10.34	1059	1	0.89921	1	0.68	
+GO:0019748	secondary metabolic process	233	10	15.74	1186	1	0.95763	1	0.64	
+GO:0043648	dicarboxylic acid metabolic process	66	1	4.46	1288	1	0.99023	1	0.22	
+GO:0072348	sulfur compound transport	34	1	2.3	1080	1	0.90756	1	0.43	
+GO:0007049	cell cycle	387	12	26.14	1364	1	0.99955	1	0.46	
+GO:0015031	protein transport	299	10	20.2	1326	1	0.99676	1	0.5	
+GO:0043632	modification-dependent macromolecule catabolic process	215	8	14.52	1257	1	0.98047	1	0.55	
+GO:0010073	meristem maintenance	159	6	10.74	1200	1	0.96208	1	0.56	
+GO:0010075	regulation of meristem growth	63	2	4.26	1139	1	0.93258	1	0.47	
+GO:0033036	macromolecule localization	539	23	36.41	1309	1	0.99507	1	0.63	
+GO:0033037	polysaccharide localization	45	1	3.04	1185	1	0.95728	1	0.33	
+GO:2000377	regulation of reactive oxygen species metabolic process	58	2	3.92	1084	1	0.91047	1	0.51	
+GO:0010022	meristem determinacy	14	1	0.95	610	1	0.62458	1	1.05	
+GO:0070726	cell wall assembly	18	1	1.22	739	1	0.7163	1	0.82	
+GO:0010166	wax metabolic process	30	1	2.03	1018	1	0.87763	1	0.49	
+GO:0006766	vitamin metabolic process	82	3	5.54	1112	1	0.92194	1	0.54	
+GO:0090567	reproductive shoot system development	422	20	28.51	1216	1	0.96754	1	0.7	
+GO:0071669	plant-type cell wall organization or biogenesis	238	11	16.08	1142	1	0.93387	1	0.68	
+GO:0048229	gametophyte development	392	20	26.48	1126	1	0.92803	1	0.76	
+GO:0010029	regulation of seed germination	95	3	6.42	1187	1	0.95977	1	0.47	
+GO:0000910	cytokinesis	76	1	5.13	1311	1	0.99517	1	0.19	
+GO:0023051	regulation of signaling	306	21	20.67	416	1	0.50301	1	1.02	
+GO:0000911	cytokinesis by cell plate formation	57	1	3.85	1261	1	0.98161	1	0.26	
+GO:0023052	signaling	1207	81	81.53	510	1	0.54413	1	0.99	
+GO:0051552	flavone metabolic process	19	3	1.28	131	1	0.13302	1	2.34	
+GO:0051553	flavone biosynthetic process	18	3	1.22	123	1	0.11762	1	2.46	
+GO:0140013	meiotic nuclear division	92	6	6.21	564	1	0.59543	1	0.97	
+GO:0006753	nucleoside phosphate metabolic process	293	3	19.79	1399	1	1	1	0.15	
+GO:0140694	membraneless organelle assembly	44	2	2.97	889	1	0.80755	1	0.67	
+GO:0051554	flavonol metabolic process	17	3	1.15	113	1	0.10294	1	2.61	
+GO:0010015	root morphogenesis	323	13	21.82	1278	1	0.98699	1	0.6	
+GO:0023056	positive regulation of signaling	88	4	5.94	974	1	0.85402	1	0.67	
+GO:0010016	shoot system morphogenesis	186	11	12.56	744	1	0.71935	1	0.88	
+GO:0023057	negative regulation of signaling	102	5	6.89	929	1	0.82743	1	0.73	
+GO:0030258	lipid modification	72	5	4.86	509	1	0.54115	1	1.03	
+GO:0090558	plant epidermis development	292	13	19.73	1204	1	0.9626	1	0.66	
+GO:0009240	isopentenyl diphosphate biosynthetic process	20	1	1.35	803	1	0.75338	1	0.74	
+GO:0046040	IMP metabolic process	11	1	0.74	508	1	0.53683	1	1.35	
+GO:1902680	positive regulation of RNA biosynthetic process	309	21	20.87	460	1	0.52159	1	1.01	
+GO:0007006	mitochondrial membrane organization	18	1	1.22	740	1	0.7163	1	0.82	
+GO:0007007	inner mitochondrial membrane organization	12	1	0.81	543	1	0.56815	1	1.23	
+GO:0006787	porphyrin-containing compound catabolic process	25	2	1.69	450	1	0.51098	1	1.18	
+GO:0046031	ADP metabolic process	46	1	3.11	1197	1	0.96017	1	0.32	
+GO:0006771	riboflavin metabolic process	10	1	0.68	436	1	0.50325	1	1.47	
+GO:0046032	ADP catabolic process	46	1	3.11	1198	1	0.96017	1	0.32	
+GO:0048232	male gamete generation	48	4	3.24	341	1	0.40883	1	1.23	
+GO:0046034	ATP metabolic process	78	1	5.27	1320	1	0.9958	1	0.19	
+GO:0048236	plant-type sporogenesis	38	2	2.57	768	1	0.73736	1	0.78	
+GO:0010038	response to metal ion	226	11	15.27	1069	1	0.904	1	0.72	
+GO:0006778	porphyrin-containing compound metabolic process	97	5	6.55	868	1	0.79293	1	0.76	
+GO:0006779	porphyrin-containing compound biosynthetic process	67	2	4.53	1162	1	0.94644	1	0.44	
+GO:1902679	negative regulation of RNA biosynthetic process	196	17	13.24	154	1	0.17314	1	1.28	
+GO:0000018	regulation of DNA recombination	16	0	1.08	1402	1	1	1	0	
+GO:0000045	autophagosome assembly	18	0	1.22	1403	1	1	1	0	
+GO:0000070	mitotic sister chromatid segregation	16	0	1.08	1404	1	1	1	0	
+GO:0000075	cell cycle checkpoint signaling	15	0	1.01	1405	1	1	1	0	
+GO:0000086	G2/M transition of mitotic cell cycle	15	0	1.01	1406	1	1	1	0	
+GO:0000096	sulfur amino acid metabolic process	35	0	2.36	1407	1	1	1	0	
+GO:0000097	sulfur amino acid biosynthetic process	25	0	1.69	1408	1	1	1	0	
+GO:0000105	L-histidine biosynthetic process	10	0	0.68	1409	1	1	1	0	
+GO:0000209	protein polyubiquitination	13	0	0.88	1410	1	1	1	0	
+GO:0000290	deadenylation-dependent decapping of nuclear-transcribed mRNA	15	0	1.01	1411	1	1	1	0	
+GO:0000303	response to superoxide	17	0	1.15	1412	1	1	1	0	
+GO:0000305	response to oxygen radical	17	0	1.15	1413	1	1	1	0	
+GO:0000723	telomere maintenance	20	0	1.35	1414	1	1	1	0	
+GO:0000768	syncytium formation by plasma membrane fusion	10	0	0.68	1415	1	1	1	0	
+GO:0000819	sister chromatid segregation	19	0	1.28	1416	1	1	1	0	
+GO:0001732	formation of cytoplasmic translation initiation complex	11	0	0.74	1417	1	1	1	0	
+GO:0002181	cytoplasmic translation	22	0	1.49	1418	1	1	1	0	
+GO:0002183	cytoplasmic translational initiation	14	0	0.95	1419	1	1	1	0	
+GO:0002683	negative regulation of immune system process	26	0	1.76	1420	1	1	1	0	
+GO:0005991	trehalose metabolic process	20	0	1.35	1421	1	1	1	0	
+GO:0005992	trehalose biosynthetic process	18	0	1.22	1422	1	1	1	0	
+GO:0006002	fructose 6-phosphate metabolic process	10	0	0.68	1423	1	1	1	0	
+GO:0006006	glucose metabolic process	32	0	2.16	1424	1	1	1	0	
+GO:0006020	inositol metabolic process	14	0	0.95	1425	1	1	1	0	
+GO:0006022	aminoglycan metabolic process	11	0	0.74	1426	1	1	1	0	
+GO:0006026	aminoglycan catabolic process	11	0	0.74	1427	1	1	1	0	
+GO:0006029	proteoglycan metabolic process	10	0	0.68	1428	1	1	1	0	
+GO:0006030	chitin metabolic process	11	0	0.74	1429	1	1	1	0	
+GO:0006032	chitin catabolic process	11	0	0.74	1430	1	1	1	0	
+GO:0006084	acetyl-CoA metabolic process	23	0	1.55	1431	1	1	1	0	
+GO:0006085	acetyl-CoA biosynthetic process	15	0	1.01	1432	1	1	1	0	
+GO:0006086	pyruvate decarboxylation to acetyl-CoA	10	0	0.68	1433	1	1	1	0	
+GO:0006094	gluconeogenesis	16	0	1.08	1434	1	1	1	0	
+GO:0006098	pentose-phosphate shunt	20	0	1.35	1435	1	1	1	0	
+GO:0006099	tricarboxylic acid cycle	39	0	2.63	1436	1	1	1	0	
+GO:0006102	isocitrate metabolic process	10	0	0.68	1437	1	1	1	0	
+GO:0006108	malate metabolic process	18	0	1.22	1438	1	1	1	0	
+GO:0006119	oxidative phosphorylation	40	0	2.7	1439	1	1	1	0	
+GO:0006144	purine nucleobase metabolic process	17	0	1.15	1440	1	1	1	0	
+GO:0006206	pyrimidine nucleobase metabolic process	16	0	1.08	1441	1	1	1	0	
+GO:0006220	pyrimidine nucleotide metabolic process	25	0	1.69	1442	1	1	1	0	
+GO:0006221	pyrimidine nucleotide biosynthetic process	25	0	1.69	1443	1	1	1	0	
+GO:0006222	UMP biosynthetic process	11	0	0.74	1444	1	1	1	0	
+GO:0006241	CTP biosynthetic process	12	0	0.81	1445	1	1	1	0	
+GO:0006265	DNA topological change	13	0	0.88	1446	1	1	1	0	
+GO:0006270	DNA replication initiation	13	0	0.88	1447	1	1	1	0	
+GO:0006284	base-excision repair	17	0	1.15	1448	1	1	1	0	
+GO:0006289	nucleotide-excision repair	24	0	1.62	1449	1	1	1	0	
+GO:0006298	mismatch repair	12	0	0.81	1450	1	1	1	0	
+GO:0006301	DNA damage tolerance	10	0	0.68	1451	1	1	1	0	
+GO:0006303	double-strand break repair via nonhomologous end joining	10	0	0.68	1452	1	1	1	0	
+GO:0006367	transcription initiation at RNA polymerase II promoter	20	0	1.35	1453	1	1	1	0	
+GO:0006414	translational elongation	35	0	2.36	1454	1	1	1	0	
+GO:0006418	tRNA aminoacylation for protein translation	47	0	3.17	1455	1	1	1	0	
+GO:0006450	regulation of translational fidelity	13	0	0.88	1456	1	1	1	0	
+GO:0006473	protein acetylation	13	0	0.88	1457	1	1	1	0	
+GO:0006474	N-terminal protein amino acid acetylation	10	0	0.68	1458	1	1	1	0	
+GO:0006487	protein N-linked glycosylation	29	0	1.96	1459	1	1	1	0	
+GO:0006491	N-glycan processing	10	0	0.68	1460	1	1	1	0	
+GO:0006493	protein O-linked glycosylation	15	0	1.01	1461	1	1	1	0	
+GO:0006505	GPI anchor metabolic process	14	0	0.95	1462	1	1	1	0	
+GO:0006506	GPI anchor biosynthetic process	13	0	0.88	1463	1	1	1	0	
+GO:0006525	arginine metabolic process	15	0	1.01	1464	1	1	1	0	
+GO:0006526	L-arginine biosynthetic process	11	0	0.74	1465	1	1	1	0	
+GO:0006534	cysteine metabolic process	19	0	1.28	1466	1	1	1	0	
+GO:0006544	glycine metabolic process	11	0	0.74	1467	1	1	1	0	
+GO:0006547	L-histidine metabolic process	10	0	0.68	1468	1	1	1	0	
+GO:0006551	L-leucine metabolic process	23	0	1.55	1469	1	1	1	0	
+GO:0006555	methionine metabolic process	17	0	1.15	1470	1	1	1	0	
+GO:0006558	L-phenylalanine metabolic process	18	0	1.22	1471	1	1	1	0	
+GO:0006560	L-proline metabolic process	13	0	0.88	1472	1	1	1	0	
+GO:0006566	L-threonine metabolic process	10	0	0.68	1473	1	1	1	0	
+GO:0006596	polyamine biosynthetic process	14	0	0.95	1474	1	1	1	0	
+GO:0006623	protein targeting to vacuole	30	0	2.03	1475	1	1	1	0	
+GO:0006637	acyl-CoA metabolic process	33	0	2.23	1476	1	1	1	0	
+GO:0006655	phosphatidylglycerol biosynthetic process	10	0	0.68	1477	1	1	1	0	
+GO:0006656	phosphatidylcholine biosynthetic process	14	0	0.95	1478	1	1	1	0	
+GO:0006665	sphingolipid metabolic process	39	0	2.63	1479	1	1	1	0	
+GO:0006672	ceramide metabolic process	10	0	0.68	1480	1	1	1	0	
+GO:0006694	steroid biosynthetic process	42	0	2.84	1481	1	1	1	0	
+GO:0006722	triterpenoid metabolic process	16	0	1.08	1482	1	1	1	0	
+GO:0006730	one-carbon metabolic process	20	0	1.35	1483	1	1	1	0	
+GO:0006739	NADP+ metabolic process	29	0	1.96	1484	1	1	1	0	
+GO:0006740	NADPH regeneration	21	0	1.42	1485	1	1	1	0	
+GO:0006743	ubiquinone metabolic process	13	0	0.88	1486	1	1	1	0	
+GO:0006744	ubiquinone biosynthetic process	13	0	0.88	1487	1	1	1	0	
+GO:0006754	ATP biosynthetic process	28	0	1.89	1488	1	1	1	0	
+GO:0006760	folic acid-containing compound metabolic process	33	0	2.23	1489	1	1	1	0	
+GO:0006783	heme biosynthetic process	11	0	0.74	1490	1	1	1	0	
+GO:0006801	superoxide metabolic process	19	0	1.28	1491	1	1	1	0	
+GO:0006813	potassium ion transport	68	0	4.59	1492	1	1	1	0	
+GO:0006814	sodium ion transport	14	0	0.95	1493	1	1	1	0	
+GO:0006821	chloride transport	15	0	1.01	1494	1	1	1	0	
+GO:0006825	copper ion transport	11	0	0.74	1495	1	1	1	0	
+GO:0006828	manganese ion transport	19	0	1.28	1496	1	1	1	0	
+GO:0006833	water transport	29	0	1.96	1497	1	1	1	0	
+GO:0006862	nucleotide transport	24	0	1.62	1498	1	1	1	0	
+GO:0006882	intracellular zinc ion homeostasis	10	0	0.68	1499	1	1	1	0	
+GO:0006885	regulation of pH	19	0	1.28	1500	1	1	1	0	
+GO:0006888	endoplasmic reticulum to Golgi vesicle-mediated transport	37	0	2.5	1501	1	1	1	0	
+GO:0006890	retrograde vesicle-mediated transport, Golgi to endoplasmic reticulum	19	0	1.28	1502	1	1	1	0	
+GO:0006892	post-Golgi vesicle-mediated transport	17	0	1.15	1503	1	1	1	0	
+GO:0006900	vesicle budding from membrane	12	0	0.81	1504	1	1	1	0	
+GO:0006906	vesicle fusion	13	0	0.88	1505	1	1	1	0	
+GO:0006914	autophagy	53	0	3.58	1506	1	1	1	0	
+GO:0006949	syncytium formation	10	0	0.68	1507	1	1	1	0	
+GO:0007029	endoplasmic reticulum organization	16	0	1.08	1508	1	1	1	0	
+GO:0007030	Golgi organization	20	0	1.35	1509	1	1	1	0	
+GO:0007033	vacuole organization	53	0	3.58	1510	1	1	1	0	
+GO:0007034	vacuolar transport	73	0	4.93	1511	1	1	1	0	
+GO:0007064	mitotic sister chromatid cohesion	11	0	0.74	1512	1	1	1	0	
+GO:0007267	cell-cell signaling	49	0	3.31	1513	1	1	1	0	
+GO:0008064	regulation of actin polymerization or depolymerization	13	0	0.88	1514	1	1	1	0	
+GO:0008154	actin polymerization or depolymerization	34	0	2.3	1515	1	1	1	0	
+GO:0008202	steroid metabolic process	56	0	3.78	1516	1	1	1	0	
+GO:0008215	spermine metabolic process	10	0	0.68	1517	1	1	1	0	
+GO:0008285	negative regulation of cell population proliferation	36	0	2.43	1518	1	1	1	0	
+GO:0008300	isoprenoid catabolic process	18	0	1.22	1519	1	1	1	0	
+GO:0008645	hexose transmembrane transport	13	0	0.88	1520	1	1	1	0	
+GO:0008655	pyrimidine-containing compound salvage	10	0	0.68	1521	1	1	1	0	
+GO:0009067	aspartate family amino acid biosynthetic process	20	0	1.35	1522	1	1	1	0	
+GO:0009074	aromatic amino acid family catabolic process	12	0	0.81	1523	1	1	1	0	
+GO:0009079	pyruvate family amino acid biosynthetic process	20	0	1.35	1524	1	1	1	0	
+GO:0009082	branched-chain amino acid biosynthetic process	22	0	1.49	1525	1	1	1	0	
+GO:0009084	L-glutamine family amino acid biosynthetic process	22	0	1.49	1526	1	1	1	0	
+GO:0009098	L-leucine biosynthetic process	15	0	1.01	1527	1	1	1	0	
+GO:0009112	nucleobase metabolic process	33	0	2.23	1528	1	1	1	0	
+GO:0009129	pyrimidine nucleoside monophosphate metabolic process	15	0	1.01	1529	1	1	1	0	
+GO:0009130	pyrimidine nucleoside monophosphate biosynthetic process	14	0	0.95	1530	1	1	1	0	
+GO:0009142	nucleoside triphosphate biosynthetic process	42	0	2.84	1531	1	1	1	0	
+GO:0009145	purine nucleoside triphosphate biosynthetic process	33	0	2.23	1532	1	1	1	0	
+GO:0009147	pyrimidine nucleoside triphosphate metabolic process	14	0	0.95	1533	1	1	1	0	
+GO:0009148	pyrimidine nucleoside triphosphate biosynthetic process	13	0	0.88	1534	1	1	1	0	
+GO:0009173	pyrimidine ribonucleoside monophosphate metabolic process	12	0	0.81	1535	1	1	1	0	
+GO:0009174	pyrimidine ribonucleoside monophosphate biosynthetic process	11	0	0.74	1536	1	1	1	0	
+GO:0009201	ribonucleoside triphosphate biosynthetic process	40	0	2.7	1537	1	1	1	0	
+GO:0009206	purine ribonucleoside triphosphate biosynthetic process	33	0	2.23	1538	1	1	1	0	
+GO:0009208	pyrimidine ribonucleoside triphosphate metabolic process	12	0	0.81	1539	1	1	1	0	
+GO:0009209	pyrimidine ribonucleoside triphosphate biosynthetic process	12	0	0.81	1540	1	1	1	0	
+GO:0009218	pyrimidine ribonucleotide metabolic process	18	0	1.22	1541	1	1	1	0	
+GO:0009220	pyrimidine ribonucleotide biosynthetic process	18	0	1.22	1542	1	1	1	0	
+GO:0009225	nucleotide-sugar metabolic process	46	0	3.11	1543	1	1	1	0	
+GO:0009226	nucleotide-sugar biosynthetic process	38	0	2.57	1544	1	1	1	0	
+GO:0009268	response to pH	13	0	0.88	1545	1	1	1	0	
+GO:0009299	mRNA transcription	15	0	1.01	1546	1	1	1	0	
+GO:0009396	folic acid-containing compound biosynthetic process	13	0	0.88	1547	1	1	1	0	
+GO:0009438	methylglyoxal metabolic process	11	0	0.74	1548	1	1	1	0	
+GO:0009566	fertilization	29	0	1.96	1549	1	1	1	0	
+GO:0009567	double fertilization forming a zygote and endosperm	27	0	1.82	1550	1	1	1	0	
+GO:0009612	response to mechanical stimulus	26	0	1.76	1551	1	1	1	0	
+GO:0009641	shade avoidance	21	0	1.42	1552	1	1	1	0	
+GO:0009645	response to low light intensity stimulus	18	0	1.22	1553	1	1	1	0	
+GO:0009650	UV protection	11	0	0.74	1554	1	1	1	0	
+GO:0009684	indoleacetic acid biosynthetic process	11	0	0.74	1555	1	1	1	0	
+GO:0009685	gibberellin metabolic process	28	0	1.89	1556	1	1	1	0	
+GO:0009686	gibberellin biosynthetic process	25	0	1.69	1557	1	1	1	0	
+GO:0009687	abscisic acid metabolic process	34	0	2.3	1558	1	1	1	0	
+GO:0009688	abscisic acid biosynthetic process	24	0	1.62	1559	1	1	1	0	
+GO:0009690	cytokinin metabolic process	30	0	2.03	1560	1	1	1	0	
+GO:0009691	cytokinin biosynthetic process	19	0	1.28	1561	1	1	1	0	
+GO:0009704	de-etiolation	18	0	1.22	1562	1	1	1	0	
+GO:0009740	gibberellic acid mediated signaling pathway	48	0	3.24	1563	1	1	1	0	
+GO:0009765	photosynthesis, light harvesting	35	0	2.36	1564	1	1	1	0	
+GO:0009768	photosynthesis, light harvesting in photosystem I	10	0	0.68	1565	1	1	1	0	
+GO:0009772	photosynthetic electron transport in photosystem II	10	0	0.68	1566	1	1	1	0	
+GO:0009773	photosynthetic electron transport in photosystem I	16	0	1.08	1567	1	1	1	0	
+GO:0009785	blue light signaling pathway	22	0	1.49	1568	1	1	1	0	
+GO:0009819	drought recovery	12	0	0.81	1569	1	1	1	0	
+GO:0009825	multidimensional cell growth	40	0	2.7	1570	1	1	1	0	
+GO:0009828	plant-type cell wall loosening	28	0	1.89	1571	1	1	1	0	
+GO:0009834	plant-type secondary cell wall biogenesis	61	0	4.12	1572	1	1	1	0	
+GO:0009838	abscission	30	0	2.03	1573	1	1	1	0	
+GO:0009861	jasmonic acid and ethylene-dependent systemic resistance	13	0	0.88	1574	1	1	1	0	
+GO:0009900	dehiscence	22	0	1.49	1575	1	1	1	0	
+GO:0009901	anther dehiscence	16	0	1.08	1576	1	1	1	0	
+GO:0009934	regulation of meristem structural organization	20	0	1.35	1577	1	1	1	0	
+GO:0009937	regulation of gibberellic acid mediated signaling pathway	23	0	1.55	1578	1	1	1	0	
+GO:0009938	negative regulation of gibberellic acid mediated signaling pathway	12	0	0.81	1579	1	1	1	0	
+GO:0009956	radial pattern formation	26	0	1.76	1580	1	1	1	0	
+GO:0009959	negative gravitropism	13	0	0.88	1581	1	1	1	0	
+GO:0009970	cellular response to sulfate starvation	13	0	0.88	1582	1	1	1	0	
+GO:0010020	chloroplast fission	21	0	1.42	1583	1	1	1	0	
+GO:0010037	response to carbon dioxide	18	0	1.22	1584	1	1	1	0	
+GO:0010065	primary meristem tissue development	11	0	0.74	1585	1	1	1	0	
+GO:0010067	procambium histogenesis	10	0	0.68	1586	1	1	1	0	
+GO:0010072	primary shoot apical meristem specification	16	0	1.08	1587	1	1	1	0	
+GO:0010078	maintenance of root meristem identity	42	0	2.84	1588	1	1	1	0	
+GO:0010089	xylem development	46	0	3.11	1589	1	1	1	0	
+GO:0010090	trichome morphogenesis	67	0	4.53	1590	1	1	1	0	
+GO:0010091	trichome branching	31	0	2.09	1591	1	1	1	0	
+GO:0010093	specification of floral organ identity	11	0	0.74	1592	1	1	1	0	
+GO:0010099	regulation of photomorphogenesis	40	0	2.7	1593	1	1	1	0	
+GO:0010100	negative regulation of photomorphogenesis	12	0	0.81	1594	1	1	1	0	
+GO:0010115	regulation of abscisic acid biosynthetic process	16	0	1.08	1595	1	1	1	0	
+GO:0010143	cutin biosynthetic process	18	0	1.22	1596	1	1	1	0	
+GO:0010152	pollen maturation	17	0	1.15	1597	1	1	1	0	
+GO:0010158	abaxial cell fate specification	10	0	0.68	1598	1	1	1	0	
+GO:0010162	seed dormancy process	48	0	3.24	1599	1	1	1	0	
+GO:0010167	response to nitrate	26	0	1.76	1600	1	1	1	0	
+GO:0010189	vitamin E biosynthetic process	14	0	0.95	1601	1	1	1	0	
+GO:0010196	nonphotochemical quenching	12	0	0.81	1602	1	1	1	0	
+GO:0010205	photoinhibition	11	0	0.74	1603	1	1	1	0	
+GO:0010206	photosystem II repair	14	0	0.95	1604	1	1	1	0	
+GO:0010212	response to ionizing radiation	29	0	1.96	1605	1	1	1	0	
+GO:0010215	cellulose microfibril organization	11	0	0.74	1606	1	1	1	0	
+GO:0010227	floral organ abscission	21	0	1.42	1607	1	1	1	0	
+GO:0010239	chloroplast mRNA processing	11	0	0.74	1608	1	1	1	0	
+GO:0010256	endomembrane system organization	64	0	4.32	1609	1	1	1	0	
+GO:0010257	NADH dehydrogenase complex assembly	15	0	1.01	1610	1	1	1	0	
+GO:0010262	somatic embryogenesis	20	0	1.35	1611	1	1	1	0	
+GO:0010267	ta-siRNA processing	17	0	1.15	1612	1	1	1	0	
+GO:0010310	regulation of hydrogen peroxide metabolic process	11	0	0.74	1613	1	1	1	0	
+GO:0010332	response to gamma radiation	20	0	1.35	1614	1	1	1	0	
+GO:0010344	seed oilbody biogenesis	10	0	0.68	1615	1	1	1	0	
+GO:0010363	regulation of plant-type hypersensitive response	24	0	1.62	1616	1	1	1	0	
+GO:0010383	cell wall polysaccharide metabolic process	69	0	4.66	1617	1	1	1	0	
+GO:0010384	cell wall proteoglycan metabolic process	10	0	0.68	1618	1	1	1	0	
+GO:0010389	regulation of G2/M transition of mitotic cell cycle	13	0	0.88	1619	1	1	1	0	
+GO:0010393	galacturonan metabolic process	18	0	1.22	1620	1	1	1	0	
+GO:0010405	arabinogalactan protein metabolic process	10	0	0.68	1621	1	1	1	0	
+GO:0010413	glucuronoxylan metabolic process	11	0	0.74	1622	1	1	1	0	
+GO:0010417	glucuronoxylan biosynthetic process	11	0	0.74	1623	1	1	1	0	
+GO:0010476	gibberellin mediated signaling pathway	52	0	3.51	1624	1	1	1	0	
+GO:0010496	intercellular transport	28	0	1.89	1625	1	1	1	0	
+GO:0010497	plasmodesmata-mediated intercellular transport	23	0	1.55	1626	1	1	1	0	
+GO:0010506	regulation of autophagy	16	0	1.08	1627	1	1	1	0	
+GO:0010508	positive regulation of autophagy	10	0	0.68	1628	1	1	1	0	
+GO:0010540	basipetal auxin transport	14	0	0.95	1629	1	1	1	0	
+GO:0010581	regulation of starch biosynthetic process	14	0	0.95	1630	1	1	1	0	
+GO:0010584	pollen exine formation	19	0	1.28	1631	1	1	1	0	
+GO:0010586	miRNA metabolic process	11	0	0.74	1632	1	1	1	0	
+GO:0010639	negative regulation of organelle organization	23	0	1.55	1633	1	1	1	0	
+GO:0010948	negative regulation of cell cycle process	27	0	1.82	1634	1	1	1	0	
+GO:0010959	regulation of metal ion transport	17	0	1.15	1635	1	1	1	0	
+GO:0015743	malate transport	11	0	0.74	1636	1	1	1	0	
+GO:0015749	monosaccharide transmembrane transport	24	0	1.62	1637	1	1	1	0	
+GO:0015780	nucleotide-sugar transmembrane transport	22	0	1.49	1638	1	1	1	0	
+GO:0015804	neutral amino acid transport	18	0	1.22	1639	1	1	1	0	
+GO:0015837	amine transport	10	0	0.68	1640	1	1	1	0	
+GO:0015850	organic hydroxy compound transport	19	0	1.28	1641	1	1	1	0	
+GO:0015865	purine nucleotide transport	23	0	1.55	1642	1	1	1	0	
+GO:0015866	ADP transport	14	0	0.95	1643	1	1	1	0	
+GO:0015867	ATP transport	15	0	1.01	1644	1	1	1	0	
+GO:0015868	purine ribonucleotide transport	19	0	1.28	1645	1	1	1	0	
+GO:0015936	coenzyme A metabolic process	14	0	0.95	1646	1	1	1	0	
+GO:0015937	coenzyme A biosynthetic process	12	0	0.81	1647	1	1	1	0	
+GO:0015976	carbon utilization	10	0	0.68	1648	1	1	1	0	
+GO:0015986	proton motive force-driven ATP synthesis	28	0	1.89	1649	1	1	1	0	
+GO:0016024	CDP-diacylglycerol biosynthetic process	16	0	1.08	1650	1	1	1	0	
+GO:0016050	vesicle organization	31	0	2.09	1651	1	1	1	0	
+GO:0016104	triterpenoid biosynthetic process	11	0	0.74	1652	1	1	1	0	
+GO:0016115	terpenoid catabolic process	18	0	1.22	1653	1	1	1	0	
+GO:0016122	xanthophyll metabolic process	11	0	0.74	1654	1	1	1	0	
+GO:0016125	sterol metabolic process	34	0	2.3	1655	1	1	1	0	
+GO:0016126	sterol biosynthetic process	26	0	1.76	1656	1	1	1	0	
+GO:0016129	phytosteroid biosynthetic process	15	0	1.01	1657	1	1	1	0	
+GO:0016131	brassinosteroid metabolic process	19	0	1.28	1658	1	1	1	0	
+GO:0016132	brassinosteroid biosynthetic process	15	0	1.01	1659	1	1	1	0	
+GO:0016144	S-glycoside biosynthetic process	45	0	3.04	1660	1	1	1	0	
+GO:0016236	macroautophagy	24	0	1.62	1661	1	1	1	0	
+GO:0016444	somatic cell DNA recombination	10	0	0.68	1662	1	1	1	0	
+GO:0016559	peroxisome fission	11	0	0.74	1663	1	1	1	0	
+GO:0016925	protein sumoylation	17	0	1.15	1664	1	1	1	0	
+GO:0016998	cell wall macromolecule catabolic process	12	0	0.81	1665	1	1	1	0	
+GO:0017148	negative regulation of translation	19	0	1.28	1666	1	1	1	0	
+GO:0018193	peptidyl-amino acid modification	58	0	3.92	1667	1	1	1	0	
+GO:0018205	peptidyl-lysine modification	40	0	2.7	1668	1	1	1	0	
+GO:0018342	protein prenylation	10	0	0.68	1669	1	1	1	0	
+GO:0019319	hexose biosynthetic process	19	0	1.28	1670	1	1	1	0	
+GO:0019321	pentose metabolic process	14	0	0.95	1671	1	1	1	0	
+GO:0019344	L-cysteine biosynthetic process	14	0	0.95	1672	1	1	1	0	
+GO:0019359	nicotinamide nucleotide biosynthetic process	11	0	0.74	1673	1	1	1	0	
+GO:0019363	pyridine nucleotide biosynthetic process	12	0	0.81	1674	1	1	1	0	
+GO:0019430	removal of superoxide radicals	15	0	1.01	1675	1	1	1	0	
+GO:0019646	aerobic electron transport chain	26	0	1.76	1676	1	1	1	0	
+GO:0019674	NAD+ metabolic process	15	0	1.01	1677	1	1	1	0	
+GO:0019740	nitrogen utilization	10	0	0.68	1678	1	1	1	0	
+GO:0019761	glucosinolate biosynthetic process	45	0	3.04	1679	1	1	1	0	
+GO:0019852	L-ascorbic acid metabolic process	25	0	1.69	1680	1	1	1	0	
+GO:0019853	L-ascorbic acid biosynthetic process	19	0	1.28	1681	1	1	1	0	
+GO:0019856	pyrimidine nucleobase biosynthetic process	13	0	0.88	1682	1	1	1	0	
+GO:0019915	lipid storage	13	0	0.88	1683	1	1	1	0	
+GO:0022611	dormancy process	48	0	3.24	1684	1	1	1	0	
+GO:0022904	respiratory electron transport chain	47	0	3.17	1685	1	1	1	0	
+GO:0030041	actin filament polymerization	20	0	1.35	1686	1	1	1	0	
+GO:0030042	actin filament depolymerization	20	0	1.35	1687	1	1	1	0	
+GO:0030148	sphingolipid biosynthetic process	26	0	1.76	1688	1	1	1	0	
+GO:0030198	extracellular matrix organization	12	0	0.81	1689	1	1	1	0	
+GO:0030307	positive regulation of cell growth	16	0	1.08	1690	1	1	1	0	
+GO:0030308	negative regulation of cell growth	10	0	0.68	1691	1	1	1	0	
+GO:0030522	intracellular receptor signaling pathway	22	0	1.49	1692	1	1	1	0	
+GO:0030832	regulation of actin filament length	13	0	0.88	1693	1	1	1	0	
+GO:0030833	regulation of actin filament polymerization	11	0	0.74	1694	1	1	1	0	
+GO:0030865	cortical cytoskeleton organization	45	0	3.04	1695	1	1	1	0	
+GO:0030968	endoplasmic reticulum unfolded protein response	11	0	0.74	1696	1	1	1	0	
+GO:0031122	cytoplasmic microtubule organization	44	0	2.97	1697	1	1	1	0	
+GO:0031124	mRNA 3'-end processing	13	0	0.88	1698	1	1	1	0	
+GO:0031333	negative regulation of protein-containing complex assembly	10	0	0.68	1699	1	1	1	0	
+GO:0031399	regulation of protein modification process	16	0	1.08	1700	1	1	1	0	
+GO:0031647	regulation of protein stability	28	0	1.89	1701	1	1	1	0	
+GO:0032200	telomere organization	20	0	1.35	1702	1	1	1	0	
+GO:0032272	negative regulation of protein polymerization	10	0	0.68	1703	1	1	1	0	
+GO:0032507	maintenance of protein location in cell	11	0	0.74	1704	1	1	1	0	
+GO:0032509	endosome transport via multivesicular body sorting pathway	16	0	1.08	1705	1	1	1	0	
+GO:0032511	late endosome to vacuole transport via multivesicular body sorting pathway	10	0	0.68	1706	1	1	1	0	
+GO:0032922	circadian regulation of gene expression	11	0	0.74	1707	1	1	1	0	
+GO:0032956	regulation of actin cytoskeleton organization	18	0	1.22	1708	1	1	1	0	
+GO:0032958	inositol phosphate biosynthetic process	11	0	0.74	1709	1	1	1	0	
+GO:0032970	regulation of actin filament-based process	18	0	1.22	1710	1	1	1	0	
+GO:0033206	meiotic cytokinesis	10	0	0.68	1711	1	1	1	0	
+GO:0033356	UDP-L-arabinose metabolic process	10	0	0.68	1712	1	1	1	0	
+GO:0034052	positive regulation of plant-type hypersensitive response	11	0	0.74	1713	1	1	1	0	
+GO:0034330	cell junction organization	13	0	0.88	1714	1	1	1	0	
+GO:0034389	lipid droplet organization	11	0	0.74	1715	1	1	1	0	
+GO:0034406	cell wall beta-glucan metabolic process	16	0	1.08	1716	1	1	1	0	
+GO:0034410	cell wall beta-glucan biosynthetic process	13	0	0.88	1717	1	1	1	0	
+GO:0034755	iron ion transmembrane transport	21	0	1.42	1718	1	1	1	0	
+GO:0034762	regulation of transmembrane transport	26	0	1.76	1719	1	1	1	0	
+GO:0034765	regulation of monoatomic ion transmembrane transport	13	0	0.88	1720	1	1	1	0	
+GO:0035195	miRNA-mediated post-transcriptional gene silencing	15	0	1.01	1721	1	1	1	0	
+GO:0035196	miRNA processing	26	0	1.76	1722	1	1	1	0	
+GO:0035434	copper ion transmembrane transport	11	0	0.74	1723	1	1	1	0	
+GO:0035442	dipeptide transmembrane transport	17	0	1.15	1724	1	1	1	0	
+GO:0035999	tetrahydrofolate interconversion	14	0	0.95	1725	1	1	1	0	
+GO:0040020	regulation of meiotic nuclear division	11	0	0.74	1726	1	1	1	0	
+GO:0042044	fluid transport	29	0	1.96	1727	1	1	1	0	
+GO:0042126	nitrate metabolic process	14	0	0.95	1728	1	1	1	0	
+GO:0042128	nitrate assimilation	14	0	0.95	1729	1	1	1	0	
+GO:0042168	heme metabolic process	16	0	1.08	1730	1	1	1	0	
+GO:0042176	regulation of protein catabolic process	21	0	1.42	1731	1	1	1	0	
+GO:0042181	ketone biosynthetic process	31	0	2.09	1732	1	1	1	0	
+GO:0042182	ketone catabolic process	11	0	0.74	1733	1	1	1	0	
+GO:0042214	terpene metabolic process	13	0	0.88	1734	1	1	1	0	
+GO:0042325	regulation of phosphorylation	10	0	0.68	1735	1	1	1	0	
+GO:0042335	cuticle development	10	0	0.68	1736	1	1	1	0	
+GO:0042360	vitamin E metabolic process	14	0	0.95	1737	1	1	1	0	
+GO:0042362	fat-soluble vitamin biosynthetic process	24	0	1.62	1738	1	1	1	0	
+GO:0042371	vitamin K biosynthetic process	11	0	0.74	1739	1	1	1	0	
+GO:0042372	phylloquinone biosynthetic process	10	0	0.68	1740	1	1	1	0	
+GO:0042373	vitamin K metabolic process	11	0	0.74	1741	1	1	1	0	
+GO:0042398	modified amino acid biosynthetic process	24	0	1.62	1742	1	1	1	0	
+GO:0042547	cell wall modification involved in multidimensional cell growth	10	0	0.68	1743	1	1	1	0	
+GO:0042548	regulation of photosynthesis, light reaction	27	0	1.82	1744	1	1	1	0	
+GO:0042558	pteridine-containing compound metabolic process	35	0	2.36	1745	1	1	1	0	
+GO:0042559	pteridine-containing compound biosynthetic process	15	0	1.01	1746	1	1	1	0	
+GO:0042631	cellular response to water deprivation	37	0	2.5	1747	1	1	1	0	
+GO:0042762	regulation of sulfur metabolic process	15	0	1.01	1748	1	1	1	0	
+GO:0042773	ATP synthesis coupled electron transport	37	0	2.5	1749	1	1	1	0	
+GO:0042775	mitochondrial ATP synthesis coupled electron transport	25	0	1.69	1750	1	1	1	0	
+GO:0042938	dipeptide transport	17	0	1.15	1751	1	1	1	0	
+GO:0042939	tripeptide transport	19	0	1.28	1752	1	1	1	0	
+GO:0043038	amino acid activation	50	0	3.38	1753	1	1	1	0	
+GO:0043039	tRNA aminoacylation	50	0	3.38	1754	1	1	1	0	
+GO:0043062	extracellular structure organization	12	0	0.81	1755	1	1	1	0	
+GO:0043155	negative regulation of photosynthesis, light reaction	11	0	0.74	1756	1	1	1	0	
+GO:0043173	nucleotide salvage	15	0	1.01	1757	1	1	1	0	
+GO:0043269	regulation of monoatomic ion transport	29	0	1.96	1758	1	1	1	0	
+GO:0043289	apocarotenoid biosynthetic process	24	0	1.62	1759	1	1	1	0	
+GO:0043467	regulation of generation of precursor metabolites and energy	29	0	1.96	1760	1	1	1	0	
+GO:0043484	regulation of RNA splicing	20	0	1.35	1761	1	1	1	0	
+GO:0043543	protein acylation	18	0	1.22	1762	1	1	1	0	
+GO:0043572	plastid fission	21	0	1.42	1763	1	1	1	0	
+GO:0043622	cortical microtubule organization	41	0	2.77	1764	1	1	1	0	
+GO:0043650	dicarboxylic acid biosynthetic process	26	0	1.76	1765	1	1	1	0	
+GO:0044001	migration in host	11	0	0.74	1766	1	1	1	0	
+GO:0044036	cell wall macromolecule metabolic process	93	0	6.28	1767	1	1	1	0	
+GO:0044038	cell wall macromolecule biosynthetic process	64	0	4.32	1768	1	1	1	0	
+GO:0044092	negative regulation of molecular function	10	0	0.68	1769	1	1	1	0	
+GO:0044770	cell cycle phase transition	54	0	3.65	1770	1	1	1	0	
+GO:0044772	mitotic cell cycle phase transition	40	0	2.7	1771	1	1	1	0	
+GO:0044839	cell cycle G2/M phase transition	18	0	1.22	1772	1	1	1	0	
+GO:0045010	actin nucleation	27	0	1.82	1773	1	1	1	0	
+GO:0045168	cell-cell signaling involved in cell fate commitment	31	0	2.09	1774	1	1	1	0	
+GO:0045185	maintenance of protein location	11	0	0.74	1775	1	1	1	0	
+GO:0045216	cell-cell junction organization	12	0	0.81	1776	1	1	1	0	
+GO:0045324	late endosome to vacuole transport	21	0	1.42	1777	1	1	1	0	
+GO:0045337	farnesyl diphosphate biosynthetic process	10	0	0.68	1778	1	1	1	0	
+GO:0045338	farnesyl diphosphate metabolic process	14	0	0.95	1779	1	1	1	0	
+GO:0045454	cell redox homeostasis	21	0	1.42	1780	1	1	1	0	
+GO:0045491	xylan metabolic process	52	0	3.51	1781	1	1	1	0	
+GO:0045492	xylan biosynthetic process	34	0	2.3	1782	1	1	1	0	
+GO:0045493	xylan catabolic process	15	0	1.01	1783	1	1	1	0	
+GO:0045596	negative regulation of cell differentiation	14	0	0.95	1784	1	1	1	0	
+GO:0045786	negative regulation of cell cycle	29	0	1.96	1785	1	1	1	0	
+GO:0045787	positive regulation of cell cycle	28	0	1.89	1786	1	1	1	0	
+GO:0045824	negative regulation of innate immune response	22	0	1.49	1787	1	1	1	0	
+GO:0045930	negative regulation of mitotic cell cycle	11	0	0.74	1788	1	1	1	0	
+GO:0046036	CTP metabolic process	12	0	0.81	1789	1	1	1	0	
+GO:0046049	UMP metabolic process	11	0	0.74	1790	1	1	1	0	
+GO:0046112	nucleobase biosynthetic process	22	0	1.49	1791	1	1	1	0	
+GO:0046164	alcohol catabolic process	12	0	0.81	1792	1	1	1	0	
+GO:0046173	polyol biosynthetic process	21	0	1.42	1793	1	1	1	0	
+GO:0046184	aldehyde biosynthetic process	12	0	0.81	1794	1	1	1	0	
+GO:0046185	aldehyde catabolic process	13	0	0.88	1795	1	1	1	0	
+GO:0046271	phenylpropanoid catabolic process	17	0	1.15	1796	1	1	1	0	
+GO:0046274	lignin catabolic process	17	0	1.15	1797	1	1	1	0	
+GO:0046341	CDP-diacylglycerol metabolic process	16	0	1.08	1798	1	1	1	0	
+GO:0046348	amino sugar catabolic process	11	0	0.74	1799	1	1	1	0	
+GO:0046364	monosaccharide biosynthetic process	42	0	2.84	1800	1	1	1	0	
+GO:0046417	chorismate metabolic process	12	0	0.81	1801	1	1	1	0	
+GO:0046439	L-cysteine metabolic process	19	0	1.28	1802	1	1	1	0	
+GO:0046471	phosphatidylglycerol metabolic process	11	0	0.74	1803	1	1	1	0	
+GO:0046653	tetrahydrofolate metabolic process	26	0	1.76	1804	1	1	1	0	
+GO:0046654	tetrahydrofolate biosynthetic process	10	0	0.68	1805	1	1	1	0	
+GO:0046685	response to arsenic-containing substance	15	0	1.01	1806	1	1	1	0	
+GO:0046688	response to copper ion	18	0	1.22	1807	1	1	1	0	
+GO:0046739	transport of virus in multicellular host	11	0	0.74	1808	1	1	1	0	
+GO:0046794	transport of virus	13	0	0.88	1809	1	1	1	0	
+GO:0046854	phosphatidylinositol phosphate biosynthetic process	16	0	1.08	1810	1	1	1	0	
+GO:0048193	Golgi vesicle transport	80	0	5.4	1811	1	1	1	0	
+GO:0048363	mucilage pectin metabolic process	12	0	0.81	1812	1	1	1	0	
+GO:0048439	flower morphogenesis	11	0	0.74	1813	1	1	1	0	
+GO:0048441	petal development	17	0	1.15	1814	1	1	1	0	
+GO:0048465	corolla development	17	0	1.15	1815	1	1	1	0	
+GO:0048572	short-day photoperiodism	16	0	1.08	1816	1	1	1	0	
+GO:0048575	short-day photoperiodism, flowering	15	0	1.01	1817	1	1	1	0	
+GO:0048587	regulation of short-day photoperiodism, flowering	11	0	0.74	1818	1	1	1	0	
+GO:0048640	negative regulation of developmental growth	13	0	0.88	1819	1	1	1	0	
+GO:0048653	anther development	58	0	3.92	1820	1	1	1	0	
+GO:0048658	anther wall tapetum development	14	0	0.95	1821	1	1	1	0	
+GO:0048759	xylem vessel member cell differentiation	10	0	0.68	1822	1	1	1	0	
+GO:0048829	root cap development	11	0	0.74	1823	1	1	1	0	
+GO:0048859	formation of anatomical boundary	13	0	0.88	1824	1	1	1	0	
+GO:0050665	hydrogen peroxide biosynthetic process	12	0	0.81	1825	1	1	1	0	
+GO:0050684	regulation of mRNA processing	11	0	0.74	1826	1	1	1	0	
+GO:0050777	negative regulation of immune response	26	0	1.76	1827	1	1	1	0	
+GO:0050821	protein stabilization	19	0	1.28	1828	1	1	1	0	
+GO:0051017	actin filament bundle assembly	19	0	1.28	1829	1	1	1	0	
+GO:0051050	positive regulation of transport	14	0	0.95	1830	1	1	1	0	
+GO:0051053	negative regulation of DNA metabolic process	17	0	1.15	1831	1	1	1	0	
+GO:0051054	positive regulation of DNA metabolic process	13	0	0.88	1832	1	1	1	0	
+GO:0051225	spindle assembly	11	0	0.74	1833	1	1	1	0	
+GO:0051235	maintenance of location	11	0	0.74	1834	1	1	1	0	
+GO:0051248	negative regulation of protein metabolic process	28	0	1.89	1835	1	1	1	0	
+GO:0051261	protein depolymerization	25	0	1.69	1836	1	1	1	0	
+GO:0051445	regulation of meiotic cell cycle	14	0	0.95	1837	1	1	1	0	
+GO:0051494	negative regulation of cytoskeleton organization	12	0	0.81	1838	1	1	1	0	
+GO:0051503	adenine nucleotide transport	23	0	1.55	1839	1	1	1	0	
+GO:0051595	response to methylglyoxal	12	0	0.81	1840	1	1	1	0	
+GO:0051596	methylglyoxal catabolic process	11	0	0.74	1841	1	1	1	0	
+GO:0051651	maintenance of location in cell	11	0	0.74	1842	1	1	1	0	
+GO:0051701	biological process involved in interaction with host	15	0	1.01	1843	1	1	1	0	
+GO:0051781	positive regulation of cell division	13	0	0.88	1844	1	1	1	0	
+GO:0051783	regulation of nuclear division	19	0	1.28	1845	1	1	1	0	
+GO:0051784	negative regulation of nuclear division	10	0	0.68	1846	1	1	1	0	
+GO:0051865	protein autoubiquitination	16	0	1.08	1847	1	1	1	0	
+GO:0052324	plant-type cell wall cellulose biosynthetic process	13	0	0.88	1848	1	1	1	0	
+GO:0052325	cell wall pectin biosynthetic process	14	0	0.95	1849	1	1	1	0	
+GO:0052541	plant-type cell wall cellulose metabolic process	15	0	1.01	1850	1	1	1	0	
+GO:0052546	cell wall pectin metabolic process	26	0	1.76	1851	1	1	1	0	
+GO:0052803	imidazole-containing compound metabolic process	10	0	0.68	1852	1	1	1	0	
+GO:0060147	regulation of post-transcriptional gene silencing	15	0	1.01	1853	1	1	1	0	
+GO:0060284	regulation of cell development	10	0	0.68	1854	1	1	1	0	
+GO:0061025	membrane fusion	49	0	3.31	1855	1	1	1	0	
+GO:0061572	actin filament bundle organization	19	0	1.28	1856	1	1	1	0	
+GO:0061615	glycolytic process through fructose-6-phosphate	11	0	0.74	1857	1	1	1	0	
+GO:0061687	detoxification of inorganic compound	11	0	0.74	1858	1	1	1	0	
+GO:0061919	process utilizing autophagic mechanism	53	0	3.58	1859	1	1	1	0	
+GO:0062013	positive regulation of small molecule metabolic process	23	0	1.55	1860	1	1	1	0	
+GO:0070370	cellular heat acclimation	11	0	0.74	1861	1	1	1	0	
+GO:0070592	cell wall polysaccharide biosynthetic process	63	0	4.26	1862	1	1	1	0	
+GO:0071103	DNA conformation change	13	0	0.88	1863	1	1	1	0	
+GO:0071265	L-methionine biosynthetic process	11	0	0.74	1864	1	1	1	0	
+GO:0071421	manganese ion transmembrane transport	17	0	1.15	1865	1	1	1	0	
+GO:0071450	cellular response to oxygen radical	15	0	1.01	1866	1	1	1	0	
+GO:0071451	cellular response to superoxide	15	0	1.01	1867	1	1	1	0	
+GO:0071462	cellular response to water stimulus	38	0	2.57	1868	1	1	1	0	
+GO:0071483	cellular response to blue light	28	0	1.89	1869	1	1	1	0	
+GO:0071484	cellular response to light intensity	13	0	0.88	1870	1	1	1	0	
+GO:0071616	acyl-CoA biosynthetic process	20	0	1.35	1871	1	1	1	0	
+GO:0071805	potassium ion transmembrane transport	59	0	3.99	1872	1	1	1	0	
+GO:0071897	DNA biosynthetic process	27	0	1.82	1873	1	1	1	0	
+GO:0071941	nitrogen cycle metabolic process	20	0	1.35	1874	1	1	1	0	
+GO:0071985	multivesicular body sorting pathway	19	0	1.28	1875	1	1	1	0	
+GO:0072350	tricarboxylic acid metabolic process	15	0	1.01	1876	1	1	1	0	
+GO:0072525	pyridine-containing compound biosynthetic process	21	0	1.42	1877	1	1	1	0	
+GO:0072665	protein localization to vacuole	39	0	2.63	1878	1	1	1	0	
+GO:0072666	establishment of protein localization to vacuole	39	0	2.63	1879	1	1	1	0	
+GO:0080001	mucilage extrusion from seed coat	12	0	0.81	1880	1	1	1	0	
+GO:0080050	regulation of seed development	25	0	1.69	1881	1	1	1	0	
+GO:0080086	stamen filament development	10	0	0.68	1882	1	1	1	0	
+GO:0080112	seed growth	16	0	1.08	1883	1	1	1	0	
+GO:0080113	regulation of seed growth	12	0	0.81	1884	1	1	1	0	
+GO:0090068	positive regulation of cell cycle process	19	0	1.28	1885	1	1	1	0	
+GO:0090174	organelle membrane fusion	14	0	0.95	1886	1	1	1	0	
+GO:0090481	pyrimidine nucleotide-sugar transmembrane transport	17	0	1.15	1887	1	1	1	0	
+GO:0090691	formation of plant organ boundary	13	0	0.88	1888	1	1	1	0	
+GO:0090701	specification of plant organ identity	12	0	0.81	1889	1	1	1	0	
+GO:0097238	cellular response to methylglyoxal	12	0	0.81	1890	1	1	1	0	
+GO:0097354	prenylation	10	0	0.68	1891	1	1	1	0	
+GO:0097501	stress response to metal ion	19	0	1.28	1892	1	1	1	0	
+GO:0098656	monoatomic anion transmembrane transport	29	0	1.96	1893	1	1	1	0	
+GO:0098659	inorganic cation import across plasma membrane	13	0	0.88	1894	1	1	1	0	
+GO:0098739	import across plasma membrane	26	0	1.76	1895	1	1	1	0	
+GO:0098876	vesicle-mediated transport to the plasma membrane	20	0	1.35	1896	1	1	1	0	
+GO:0099587	inorganic ion import across plasma membrane	13	0	0.88	1897	1	1	1	0	
+GO:0106074	aminoacyl-tRNA metabolism involved in translational fidelity	10	0	0.68	1898	1	1	1	0	
+GO:0110053	regulation of actin filament organization	17	0	1.15	1899	1	1	1	0	
+GO:0110095	cellular detoxification of aldehyde	16	0	1.08	1900	1	1	1	0	
+GO:0110154	RNA decapping	21	0	1.42	1901	1	1	1	0	
+GO:0110156	mRNA methylguanosine-cap decapping	20	0	1.35	1902	1	1	1	0	
+GO:0140041	cellular detoxification of methylglyoxal	12	0	0.81	1903	1	1	1	0	
+GO:0140253	cell-cell fusion	10	0	0.68	1904	1	1	1	0	
+GO:0140964	intracellular auxin homeostasis	16	0	1.08	1905	1	1	1	0	
+GO:0141067	intracellular nitrogen homeostasis	10	0	0.68	1906	1	1	1	0	
+GO:0160062	cutin-based cuticle development	38	0	2.57	1907	1	1	1	0	
+GO:0170062	nutrient storage	13	0	0.88	1908	1	1	1	0	
+GO:0180046	GPI anchored protein biosynthesis	14	0	0.95	1909	1	1	1	0	
+GO:1900425	negative regulation of defense response to bacterium	15	0	1.01	1910	1	1	1	0	
+GO:1900618	regulation of shoot system morphogenesis	14	0	0.95	1911	1	1	1	0	
+GO:1901002	positive regulation of response to salt stress	15	0	1.01	1912	1	1	1	0	
+GO:1901072	glucosamine-containing compound catabolic process	11	0	0.74	1913	1	1	1	0	
+GO:1901334	lactone metabolic process	32	0	2.16	1914	1	1	1	0	
+GO:1901336	lactone biosynthetic process	24	0	1.62	1915	1	1	1	0	
+GO:1901371	regulation of leaf morphogenesis	14	0	0.95	1916	1	1	1	0	
+GO:1901655	cellular response to ketone	12	0	0.81	1917	1	1	1	0	
+GO:1901659	glycosyl compound biosynthetic process	49	0	3.31	1918	1	1	1	0	
+GO:1901661	quinone metabolic process	20	0	1.35	1919	1	1	1	0	
+GO:1901663	quinone biosynthetic process	20	0	1.35	1920	1	1	1	0	
+GO:1901679	nucleotide transmembrane transport	12	0	0.81	1921	1	1	1	0	
+GO:1901703	protein localization involved in auxin polar transport	21	0	1.42	1922	1	1	1	0	
+GO:1901879	regulation of protein depolymerization	12	0	0.81	1923	1	1	1	0	
+GO:1901880	negative regulation of protein depolymerization	10	0	0.68	1924	1	1	1	0	
+GO:1901987	regulation of cell cycle phase transition	33	0	2.23	1925	1	1	1	0	
+GO:1901988	negative regulation of cell cycle phase transition	15	0	1.01	1926	1	1	1	0	
+GO:1901990	regulation of mitotic cell cycle phase transition	20	0	1.35	1927	1	1	1	0	
+GO:1902182	shoot apical meristem development	14	0	0.95	1928	1	1	1	0	
+GO:1902183	regulation of shoot apical meristem development	10	0	0.68	1929	1	1	1	0	
+GO:1902456	regulation of stomatal opening	21	0	1.42	1930	1	1	1	0	
+GO:1902476	chloride transmembrane transport	12	0	0.81	1931	1	1	1	0	
+GO:1902584	positive regulation of response to water deprivation	17	0	1.15	1932	1	1	1	0	
+GO:1902644	tertiary alcohol metabolic process	34	0	2.3	1933	1	1	1	0	
+GO:1902645	tertiary alcohol biosynthetic process	24	0	1.62	1934	1	1	1	0	
+GO:1902652	secondary alcohol metabolic process	10	0	0.68	1935	1	1	1	0	
+GO:1902749	regulation of cell cycle G2/M phase transition	16	0	1.08	1936	1	1	1	0	
+GO:1902850	microtubule cytoskeleton organization involved in mitosis	10	0	0.68	1937	1	1	1	0	
+GO:1902882	regulation of response to oxidative stress	15	0	1.01	1938	1	1	1	0	
+GO:1902904	negative regulation of supramolecular fiber organization	12	0	0.81	1939	1	1	1	0	
+GO:1903338	regulation of cell wall organization or biogenesis	37	0	2.5	1940	1	1	1	0	
+GO:1904276	regulation of wax biosynthetic process	10	0	0.68	1941	1	1	1	0	
+GO:1905037	autophagosome organization	20	0	1.35	1942	1	1	1	0	
+GO:1905177	tracheary element differentiation	16	0	1.08	1943	1	1	1	0	
+GO:1990066	energy quenching	12	0	0.81	1944	1	1	1	0	
+GO:1990069	stomatal opening	24	0	1.62	1945	1	1	1	0	
+GO:1990641	response to iron ion starvation	16	0	1.08	1946	1	1	1	0	
+GO:2000030	regulation of response to red or far red light	51	0	3.45	1947	1	1	1	0	
+GO:2000033	regulation of seed dormancy process	14	0	0.95	1948	1	1	1	0	
+GO:2000034	regulation of seed maturation	21	0	1.42	1949	1	1	1	0	
+GO:2000142	regulation of DNA-templated transcription initiation	11	0	0.74	1950	1	1	1	0	
+GO:2000652	regulation of secondary cell wall biogenesis	30	0	2.03	1951	1	1	1	0	
+GO:2000895	hemicellulose catabolic process	15	0	1.01	1952	1	1	1	0	
+GO:2000904	regulation of starch metabolic process	20	0	1.35	1953	1	1	1	0	

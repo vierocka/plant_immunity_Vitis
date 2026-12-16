@@ -1,0 +1,10 @@
+bin,genes,detected_in_1_library,detected_in_le3_libraries,never_2plus_reps_in_any_condition,one_library_ge50pct_of_reads,one_library_ge90pct_of_reads,only_one_condition,only_one_genotype,only_one_time,only_one_batch
+0,5359,0,5359,5359,0,0,0,0,0,0
+1-9,3011,1436,2607,2564,2365,1436,1527,1751,1755,2033
+10-14,595,3,96,236,103,6,8,49,23,112
+15-19,400,1,18,56,42,2,3,21,8,39
+20-50,1344,0,9,45,47,2,1,21,1,43
+>50,24425,0,0,0,46,0,0,19,0,22
+total>=10,26764,4,123,337,238,10,12,110,32,216
+total>=15,26169,1,27,101,135,4,4,61,9,104
+total>=20,25769,0,9,45,93,2,1,40,1,65

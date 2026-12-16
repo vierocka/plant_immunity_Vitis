@@ -1,0 +1,61 @@
+found results columns, replacing these
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+computing FSOS 'false sign or small' s-values (T=1)
+found results columns, replacing these
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+computing FSOS 'false sign or small' s-values (T=1)
+found results columns, replacing these
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+computing FSOS 'false sign or small' s-values (T=1)
+found results columns, replacing these
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+computing FSOS 'false sign or small' s-values (T=1)
+found results columns, replacing these
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+computing FSOS 'false sign or small' s-values (T=1)
+found results columns, replacing these
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+computing FSOS 'false sign or small' s-values (T=1)
+found results columns, replacing these
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+computing FSOS 'false sign or small' s-values (T=1)
+found results columns, replacing these
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+computing FSOS 'false sign or small' s-values (T=1)
+found results columns, replacing these
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+computing FSOS 'false sign or small' s-values (T=1)
+ genotype_0hpi          direction n_vs_susc_0 n_vs_susc_6 n_vs_susc_24 retained_at_6 retained_at_24 lost_at_24_only lost_at_6_only    p_mcnemar jaccard_0_6 jaccard_0_24 new_at_24_not_at_0       fdr_bh
+         Rpv12 higher in genotype        2765        2214         2454         0.714          0.635             609            392 8.664405e-12       0.657        0.508                697 5.198643e-11
+         Rpv12  lower in genotype        1359        1112         1700         0.646          0.711             206            294 9.993144e-05       0.551        0.462                734 1.498972e-04
+       Rpv12+1 higher in genotype        2171        1417         1967         0.569          0.593             388            439 8.209276e-02       0.526        0.451                680 9.851132e-02
+       Rpv12+1  lower in genotype         988         649         1210         0.540          0.620             158            237 8.687183e-05       0.484        0.387                597 1.498972e-04
+     Rpv12+1+3 higher in genotype         856         954         1136         0.762          0.639             202             97 1.804703e-09       0.563        0.379                589 5.414109e-09
+     Rpv12+1+3  lower in genotype        2101        2300         3094         0.825          0.810             264            232 1.639402e-01       0.650        0.487               1393 1.639402e-01

@@ -23,6 +23,7 @@ suppressPackageStartupMessages({
   library(ggplot2)
   library(patchwork)
   library(Cairo)
+  library(ggtext)   # 2026-12-11: italic genotype/species names in legends (markdown labels)
 })
 
 out_dir <- "03_AED/analysis/combat_protected/tables"
@@ -67,15 +68,16 @@ panelB_data$geno_label <- factor(panelB_data$geno_label, levels = geno_levels[-1
 
 ############################ EXTERNAL BENCHMARK REFERENCE DATA #################
 froussios_noise_floor <- 0.844      # inter-experiment AggrDiv, isogenic Col-0
-froussios_label <- "Isogenic Arabidopsis,\nbetween experiments"  # 2026-10-15: reference magnitude, not a floor/ceiling
+froussios_label <- "Isogenic *Arabidopsis*,<br>between experiments"   # 2026-12-11: markdown (italic genus)  # 2026-10-15: reference magnitude, not a floor/ceiling
 
 chitarrini_mock_points <- data.frame(
   hpi = c(12, 24),
   AggrDiv = c(0.862221807888797, 0.62577704745583),
-  lbl = "Independent Rpv12 dataset:\nmock vs 0 h"
+  lbl = "Independent *Rpv12* dataset:<br>mock vs 0 h"
 )
 chitarrini_mock_drift <- mean(chitarrini_mock_points$AggrDiv)  # mean of 0-6(proxy 12h) and 0-24
-chitarrini_line_label <- "Independent Rpv12 dataset:\nmock mean (12, 24 h)"
+chitarrini_line_label <- "Independent *Rpv12* dataset:<br>mock mean (12, 24 h)"
+geno_md <- c(Susceptible = "Susceptible", Rpv12 = "*Rpv12*", `Rpv12+1` = "*Rpv12+1*", `Rpv12+1+3` = "*Rpv12+1+3*")   # 2026-12-11 italic genotypes
 
 permnull_mean_points <- data.frame(
   hpi = c(0, 6, 24),
@@ -121,14 +123,14 @@ panelA <- ggplot(panelA_data, aes(x = hpi, y = AggrDiv, color = geno_label, grou
              inherit.aes = FALSE, color = "darkolivegreen3", alpha = 1, size = 4) +
   scale_x_continuous(breaks = c(0, 6, 12, 24), limits = c(0, 24)) +
   scale_y_continuous(limits = c(0, y_max)) +
-  scale_color_manual(values = geno_colors, drop = FALSE) +
+  scale_color_manual(values = geno_colors, labels = geno_md, drop = FALSE) +
   scale_linetype_manual(values = setNames(c("dashed", "dashed"), c(froussios_label, chitarrini_line_label)),
                         breaks = c(froussios_label, chitarrini_line_label)) +  # fixes key order = override colours
   scale_shape_manual(values = setNames(18, chitarrini_mock_points$lbl[1])) +
   guides(color = guide_legend(order = 1, nrow = 1), shape = "none", linetype = "none") +  # reference legend sits under Panel B
-  labs(title = "A", x = "hours post inoculation (hpi)",
-       y = "AED (vs. own 0 hpi)") +   # 2026-10-16: axis label AggrDiv -> AED
-  theme(legend.text = element_text(size = 18)) + base_theme
+  labs(title = "A", x = "Hours post inoculation (hpi)",
+       y = "Expression distance\n(vs own 0 hpi)") +   # 2026-12-14 VK: AED -> term of the text   # 2026-10-16: axis label AggrDiv -> AED; 2026-12-11 "vs" as in the text, capitalized
+  base_theme + theme(legend.text = element_markdown(size = 16))   # 2026-12-11: after the complete theme (it reset legend.text); 16 = previous effective size (0.8 x 20)
 
 # 2026-10-15: no asterisks / null means - the fixed-reference triplet null was biased; the exact
 # label-permutation test cannot go below p = 0.10 with 3 vs 3 (AED_selfinclusion_sensitivity_check.R).
@@ -151,9 +153,9 @@ panelB <- ggplot(panelB_data, aes(x = hpi, y = AggrDiv, color = geno_label, grou
          linetype = guide_legend(order = 2, nrow = 2,
                                  theme = theme(legend.key.width = grid::unit(1.75, "cm"), legend.key.height = grid::unit(0.5, "cm")),
                                  override.aes = list(color = c("grey40", "darkolivegreen3"), alpha = 0.6, linewidth = 1.3))) +
-  labs(title = "B", x = "hours post inoculation (hpi)",
-       y = "AED (vs. Susceptible, same hpi)") +
-  theme(legend.text = element_text(size = 18)) + base_theme
+  labs(title = "B", x = "Hours post inoculation (hpi)",
+       y = "Expression distance\n(vs Susceptible, same hpi)") +   # 2026-12-14 VK: AED -> term of the text
+  base_theme + theme(legend.text = element_markdown(size = 16))   # 2026-12-11: after the complete theme (it reset legend.text); 16 = previous effective size (0.8 x 20)
 
 # NOT collected: each panel keeps its own local legend directly beneath it,
 # rather than one shared legend pooled under the whole row.

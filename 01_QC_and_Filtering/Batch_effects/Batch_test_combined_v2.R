@@ -9,6 +9,7 @@ suppressPackageStartupMessages({
   library(patchwork)
   library(cowplot)
 })
+cowplot::set_null_device("cairo")   # 2026-12-14: grobs measured with the Cairo device that draws them (gridtext word spacing)
 
 # set working directory to 01_QC_and_Filtering/Batch_effects/ before running
 
@@ -150,9 +151,11 @@ batch_legend_panel <- cowplot::ggdraw(batch_legend_grob) +
 
 geno_legend_src <- ggplot(panel_data, aes(PC1, PC2, color = genotype, shape = timing)) +
   geom_point(size = 4) +
-  scale_color_manual(values = genotype_colors, name = "Genotype") +
-  scale_shape_manual(values = timing_shapes, name = "Timing") +
-  guides(color = guide_legend(override.aes = list(size = 4), order = 1, direction = "vertical"),
+  scale_color_manual(values = genotype_colors, name = "Genotype",   # 2026-12-11: italic genotype names, "Susceptible" capitalized
+                     labels = c(Rpv12 = "*Rpv12*", `Rpv12+1` = "*Rpv12+1*", `Rpv12+1+3` = "*Rpv12+1+3*", susceptible = "Susceptible")) +
+  scale_shape_manual(values = timing_shapes, name = "Time (hpi)", labels = c(`0 hpi` = "0", `6 hpi` = "6", `24 hpi` = "24")) +   # 2026-12-11: as in Figures 2 and 5
+  guides(color = guide_legend(override.aes = list(size = 4), order = 1, direction = "vertical",
+                              theme = theme(legend.text = ggtext::element_markdown(size = 11))),
          shape = guide_legend(override.aes = list(size = 4), order = 2, direction = "vertical")) +
   legend_theme +
   theme(legend.box = "horizontal", legend.spacing.x = unit(1.2, "cm"))
@@ -173,11 +176,11 @@ row4 <- geno_panels[["rlog"]] + geno_panels[["rlog +ComBat (unprotected)"]] +
 final_fig <- (row1 / row2 / row3 / row4) +
   plot_layout(nrow = 4) +
   plot_annotation(
-    title = "Batch and genotype/timing structure across normalization and batch-correction choices",
+    title = "Batch and genotype/time-point structure across normalization and batch-correction choices",
     theme = theme(plot.title = element_text(size = 13, face = "bold", hjust = 0.5))
   )
 
-ggsave("Batch_test_combined.png", final_fig, width = 16, height = 16, dpi = 300, bg = "white")
-ggsave("Batch_test_combined.pdf", final_fig, width = 16, height = 16, bg = "white")
+ggsave("Batch_test_combined.png", final_fig, width = 16, height = 16, dpi = 300, bg = "white", device = grDevices::png, type = "cairo")   # 2026-12-11: Cairo device, Nimbus Sans in PNG and PDF alike
+ggsave("Batch_test_combined.pdf", final_fig, width = 16, height = 16, bg = "white", device = cairo_pdf)
 
 message("Done. Wrote Batch_test_combined.png / .pdf and Batch_test_combined_v2_panel_data.csv")

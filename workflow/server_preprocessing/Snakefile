@@ -1,0 +1,163 @@
+# Server pipeline: FASTQ to count matrix, everything before DESeq2.
+# snakemake -s workflow/server_preprocessing/Snakefile --configfile config/server_preprocessing.yaml -j 8
+import csv
+
+configfile: "config/server_preprocessing.yaml"
+
+SAMPLES = [r["sample_id"] for r in csv.DictReader(open(config["samples"]))]
+W = config["work_dir"]
+REF = config["reference"]
+T = config["threads"]
+
+
+rule all:
+    input:
+        "01_QC_and_Filtering/counts/RawCounts.csv",
+        "01_QC_and_Filtering/counts/mapping_statistics.tsv",
+        "01_QC_and_Filtering/Batch_effects/reads_overview.csv",
+        "01_QC_and_Filtering/RNA_degradation/TIN_median_per_library_36.csv",
+        expand(W + "/fastqc_raw/{s}_1_fastqc.html", s=SAMPLES),
+        expand(W + "/fastqc_trimmed/{s}_1P_fastqc.html", s=SAMPLES),
+
+
+# FastQC on raw pairs; inspected visually to set trimming
+rule fastqc_raw:
+    input:
+        r1=config["fastq_dir"] + "/{s}_1.fq.gz",
+        r2=config["fastq_dir"] + "/{s}_2.fq.gz",
+    output:
+        html1=W + "/fastqc_raw/{s}_1_fastqc.html",
+        html2=W + "/fastqc_raw/{s}_2_fastqc.html",
+    params:
+        outdir=W + "/fastqc_raw",
+    threads: T
+    shell:
+        "fastqc -q -t {threads} -o {params.outdir} {input.r1} {input.r2}"
+
+
+# Trimmomatic PE: adapters, leading/trailing 3, window 4:20, minlen 36
+rule trim:
+    input:
+        r1=config["fastq_dir"] + "/{s}_1.fq.gz",
+        r2=config["fastq_dir"] + "/{s}_2.fq.gz",
+    output:
+        p1=W + "/trimmed/{s}_1P.fq.gz",
+        u1=W + "/trimmed/{s}_1U.fq.gz",
+        p2=W + "/trimmed/{s}_2P.fq.gz",
+        u2=W + "/trimmed/{s}_2U.fq.gz",
+        summary=W + "/trimmed/{s}_summary.txt",
+    params:
+        adapters=config["adapters"],
+    threads: T
+    shell:
+        "trimmomatic PE -threads {threads} -summary {output.summary} -quiet -validatePairs "
+        "{input.r1} {input.r2} {output.p1} {output.u1} {output.p2} {output.u2} "
+        "ILLUMINACLIP:{params.adapters}:2:28:8 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 MINLEN:36"
+
+
+# FastQC again on the surviving pairs
+rule fastqc_trimmed:
+    input:
+        p1=rules.trim.output.p1,
+        p2=rules.trim.output.p2,
+    output:
+        html=W + "/fastqc_trimmed/{s}_1P_fastqc.html",
+    params:
+        outdir=W + "/fastqc_trimmed",
+    threads: T
+    shell:
+        "fastqc -q -t {threads} -o {params.outdir} {input.p1} {input.p2}"
+
+
+# Four read-retention metrics per library, input of the batch test
+rule reads_overview:
+    input:
+        expand(W + "/trimmed/{s}_summary.txt", s=SAMPLES),
+    output:
+        "01_QC_and_Filtering/Batch_effects/reads_overview.csv",
+    shell:
+        "python3 workflow/server_preprocessing/reads_overview.py --out {output} {input}"
+
+
+# One combined index: host PN40024 v4 plus the pathogen
+rule star_index:
+    input:
+        host=REF["genome_fasta"],
+        pathogen=REF["pathogen_fasta"],
+    output:
+        directory(REF["star_index"]),
+    threads: T
+    shell:
+        "STAR --runMode genomeGenerate --runThreadN {threads} --genomeDir {output} "
+        "--genomeSAindexNbases 12 --genomeFastaFiles {input.host} {input.pathogen}"
+
+
+# STAR: BySJout filtering, max 10 loci, max 4 mismatches per 100 bp
+rule star_align:
+    input:
+        p1=rules.trim.output.p1,
+        p2=rules.trim.output.p2,
+        idx=rules.star_index.output,
+    output:
+        bam=W + "/star/{s}_Aligned.sortedByCoord.out.bam",
+        log=W + "/star/{s}_Log.final.out",
+    params:
+        prefix=W + "/star/{s}_",
+    threads: T
+    shell:
+        "STAR --runThreadN {threads} --genomeDir {input.idx} --outFilterType BySJout "
+        "--outFilterMultimapNmax 10 --alignSJoverhangMin 8 --alignSJDBoverhangMin 1 "
+        "--outFilterMismatchNmax 12 --outFilterMismatchNoverReadLmax 0.04 --alignIntronMin 20 "
+        "--outFileNamePrefix {params.prefix} --outReadsUnmapped Fastx --genomeLoad LoadAndRemove "
+        "--limitBAMsortRAM 12000000000 --outSAMtype BAM SortedByCoordinate --readFilesCommand gunzip -c "
+        "--readFilesIn {input.p1} {input.p2}"
+
+
+# featureCounts on the host+pathogen SAF; --countReadPairs counts fragments
+rule feature_counts:
+    input:
+        bam=rules.star_align.output.bam,
+        saf=REF["saf"],
+    output:
+        counts=W + "/counts/{s}.count",
+        summary=W + "/counts/{s}.count.summary",
+    threads: 4
+    shell:
+        "featureCounts -T {threads} -p --countReadPairs -F SAF -a {input.saf} -o {output.counts} {input.bam}"
+
+
+# Merge libraries, drop features below the total-count cutoff
+rule count_matrix:
+    input:
+        expand(W + "/counts/{s}.count", s=SAMPLES),
+    output:
+        "01_QC_and_Filtering/counts/RawCounts.csv",
+    params:
+        cutoff=config["min_total_reads"],
+    shell:
+        "python3 workflow/server_preprocessing/merge_counts.py --cutoff {params.cutoff} --out {output} {input}"
+
+
+# STAR Log.final.out fields used by the batch and genotype tests
+rule mapping_statistics:
+    input:
+        expand(W + "/star/{s}_Log.final.out", s=SAMPLES),
+    output:
+        "01_QC_and_Filtering/counts/mapping_statistics.tsv",
+    shell:
+        "python3 workflow/server_preprocessing/collect_star_logs.py --out {output} {input}"
+
+
+# RNA integrity per library: RSeQC tin.py, median TIN
+rule rna_integrity:
+    input:
+        bams=expand(W + "/star/{s}_Aligned.sortedByCoord.out.bam", s=SAMPLES),
+        bed=REF["bed12"],
+    output:
+        "01_QC_and_Filtering/RNA_degradation/TIN_median_per_library_36.csv",
+    params:
+        samples=" ".join(SAMPLES),
+        tin_dir="01_QC_and_Filtering/RNA_degradation/TIN",
+    shell:
+        "bash 01_QC_and_Filtering/RNA_degradation/run_one_by_one.sh {params.samples} && "
+        "python3 workflow/server_preprocessing/collect_tin.py --tin-dir {params.tin_dir} --out {output}"

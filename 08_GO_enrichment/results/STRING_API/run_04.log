@@ -1,0 +1,265 @@
+[ 1/63] vsSusc__Rpv12_vs_Susc_0hpi__all                         proteins  3495  bg 19417  terms 203
+[ 2/63] vsSusc__Rpv12_vs_Susc_0hpi__up                          proteins  2370  bg 19417  terms 221
+[ 3/63] vsSusc__Rpv12_vs_Susc_0hpi__down                        proteins  1198  bg 19417  terms 116
+[ 4/63] vsSusc__Rpv12_vs_Susc_6hpi__all                         proteins  1307  bg 19174  terms 98
+[ 5/63] vsSusc__Rpv12_vs_Susc_6hpi__up                          proteins   582  bg 19174  terms 103
+[ 6/63] vsSusc__Rpv12_vs_Susc_6hpi__down                        proteins   748  bg 19174  terms 46
+[ 7/63] vsSusc__Rpv12_vs_Susc_24hpi__all                        proteins  2278  bg 19417  terms 166
+[ 8/63] vsSusc__Rpv12_vs_Susc_24hpi__up                         proteins   864  bg 19417  terms 61
+[ 9/63] vsSusc__Rpv12_vs_Susc_24hpi__down                       proteins  1467  bg 19417  terms 236
+[10/63] vsSusc__Rpv12+1_vs_Susc_0hpi__all                       proteins  2770  bg 19636  terms 191
+[11/63] vsSusc__Rpv12+1_vs_Susc_0hpi__up                        proteins  1944  bg 19636  terms 190
+[12/63] vsSusc__Rpv12+1_vs_Susc_0hpi__down                      proteins   872  bg 19636  terms 45
+[13/63] vsSusc__Rpv12+1_vs_Susc_6hpi__all                       proteins  1327  bg 19417  terms 132
+[14/63] vsSusc__Rpv12+1_vs_Susc_6hpi__up                        proteins   737  bg 19417  terms 99
+[15/63] vsSusc__Rpv12+1_vs_Susc_6hpi__down                      proteins   618  bg 19417  terms 46
+[16/63] vsSusc__Rpv12+1_vs_Susc_24hpi__all                      proteins  2007  bg 19636  terms 223
+[17/63] vsSusc__Rpv12+1_vs_Susc_24hpi__up                       proteins   953  bg 19636  terms 39
+[18/63] vsSusc__Rpv12+1_vs_Susc_24hpi__down                     proteins  1112  bg 19636  terms 337
+[19/63] vsSusc__Rpv12+1+3_vs_Susc_0hpi__all                     proteins  2545  bg 19174  terms 123
+[20/63] vsSusc__Rpv12+1+3_vs_Susc_0hpi__up                      proteins   741  bg 19174  terms 57
+[21/63] vsSusc__Rpv12+1+3_vs_Susc_0hpi__down                    proteins  1865  bg 19174  terms 145
+[22/63] vsSusc__Rpv12+1+3_vs_Susc_6hpi__all                     proteins  3377  bg 19417  terms 164
+[23/63] vsSusc__Rpv12+1+3_vs_Susc_6hpi__up                      proteins  1019  bg 19417  terms 119
+[24/63] vsSusc__Rpv12+1+3_vs_Susc_6hpi__down                    proteins  2420  bg 19417  terms 188
+[25/63] vsSusc__Rpv12+1+3_vs_Susc_24hpi__all                    proteins  2951  bg 19636  terms 172
+[26/63] vsSusc__Rpv12+1+3_vs_Susc_24hpi__up                     proteins   921  bg 19636  terms 35
+[27/63] vsSusc__Rpv12+1+3_vs_Susc_24hpi__down                   proteins  2102  bg 19636  terms 244
+[28/63] RvsR__Rpv12_vs_Rpv12+1_0hpi__all                        proteins  2184  bg 19546  terms 187
+[29/63] RvsR__Rpv12_vs_Rpv12+1_0hpi__up_in_first                proteins  1010  bg 19546  terms 132
+[30/63] RvsR__Rpv12_vs_Rpv12+1_0hpi__up_in_second               proteins  1214  bg 19546  terms 121
+[31/63] RvsR__Rpv12_vs_Rpv12+1_6hpi__all                        proteins   952  bg 19367  terms 96
+[32/63] RvsR__Rpv12_vs_Rpv12+1_6hpi__up_in_first                proteins   471  bg 19367  terms 85
+[33/63] RvsR__Rpv12_vs_Rpv12+1_6hpi__up_in_second               proteins   497  bg 19367  terms 24
+[34/63] RvsR__Rpv12_vs_Rpv12+1_24hpi__all                       proteins  1717  bg 19372  terms 120
+[35/63] RvsR__Rpv12_vs_Rpv12+1_24hpi__up_in_first               proteins   654  bg 19372  terms 94
+[36/63] RvsR__Rpv12_vs_Rpv12+1_24hpi__up_in_second              proteins  1103  bg 19372  terms 64
+[37/63] RvsR__Rpv12_vs_Rpv12+1+3_0hpi__all                      proteins  5428  bg 19265  terms 169
+[38/63] RvsR__Rpv12_vs_Rpv12+1+3_0hpi__up_in_first              proteins  3949  bg 19265  terms 243
+[39/63] RvsR__Rpv12_vs_Rpv12+1+3_0hpi__up_in_second             proteins  1525  bg 19265  terms 88
+[40/63] RvsR__Rpv12_vs_Rpv12+1+3_6hpi__all                      proteins   733  bg 19093  terms 93
+[41/63] RvsR__Rpv12_vs_Rpv12+1+3_6hpi__up_in_first              proteins   571  bg 19093  terms 110
+[42/63] RvsR__Rpv12_vs_Rpv12+1+3_6hpi__up_in_second             proteins   164  bg 19093  terms 9
+[43/63] RvsR__Rpv12_vs_Rpv12+1+3_24hpi__all                     proteins  3661  bg 19586  terms 130
+[44/63] RvsR__Rpv12_vs_Rpv12+1+3_24hpi__up_in_first             proteins  2144  bg 19586  terms 162
+[45/63] RvsR__Rpv12_vs_Rpv12+1+3_24hpi__up_in_second            proteins  1579  bg 19586  terms 55
+[46/63] RvsR__Rpv12+1_vs_Rpv12+1+3_0hpi__all                    proteins  5254  bg 19508  terms 174
+[47/63] RvsR__Rpv12+1_vs_Rpv12+1+3_0hpi__up_in_first            proteins  4046  bg 19508  terms 224
+[48/63] RvsR__Rpv12+1_vs_Rpv12+1+3_0hpi__up_in_second           proteins  1298  bg 19508  terms 44
+[49/63] RvsR__Rpv12+1_vs_Rpv12+1+3_6hpi__all                    proteins  1744  bg 19320  terms 81
+[50/63] RvsR__Rpv12+1_vs_Rpv12+1+3_6hpi__up_in_first            proteins  1323  bg 19320  terms 69
+[51/63] RvsR__Rpv12+1_vs_Rpv12+1+3_6hpi__up_in_second           proteins   454  bg 19320  terms 15
+[52/63] RvsR__Rpv12+1_vs_Rpv12+1+3_24hpi__all                   proteins  1974  bg 19380  terms 83
+[53/63] RvsR__Rpv12+1_vs_Rpv12+1+3_24hpi__up_in_first           proteins  1416  bg 19380  terms 57
+[54/63] RvsR__Rpv12+1_vs_Rpv12+1+3_24hpi__up_in_second          proteins   590  bg 19380  terms 80
+[55/63] group__Group_I__all                                     proteins   309  bg 19636  terms 26
+[56/63] group__Group_II__all                                    proteins   427  bg 19636  terms 46
+[57/63] group__Group_III__all                                   proteins   172  bg 19636  terms 102
+[58/63] group__Group_IV__all                                    proteins   224  bg 19636  terms 40
+[59/63] group__Group_Va__all                                    proteins  1338  bg 19636  terms 1
+[60/63] group__Group_Vb__all                                    proteins   936  bg 19636  terms 25
+[61/63] group__Group_Vc__all                                    proteins  1320  bg 19636  terms 10
+[62/63] group__Group_VI__all                                    proteins  3646  bg 19636  terms 239
+[63/63] allDE__all_9459_DEGs__all                               proteins  7710  bg 19636  terms 157
+Key: <family, set, direction>
+    family                        set    direction n_genes n_proteins
+    <char>                     <char>       <char>   <int>      <int>
+ 1:   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi          all    6150       5254
+ 2:   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi  up_in_first    4665       4046
+ 3:   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi up_in_second    1485       1298
+ 4:   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi          all    2271       1974
+ 5:   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi  up_in_first    1564       1416
+ 6:   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi up_in_second     707        590
+ 7:   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi          all    2013       1744
+ 8:   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi  up_in_first    1483       1323
+ 9:   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi up_in_second     530        454
+10:   RvsR    Rpv12_vs_Rpv12+1+3_0hpi          all    6285       5428
+11:   RvsR    Rpv12_vs_Rpv12+1+3_0hpi  up_in_first    4599       3949
+12:   RvsR    Rpv12_vs_Rpv12+1+3_0hpi up_in_second    1686       1525
+13:   RvsR   Rpv12_vs_Rpv12+1+3_24hpi          all    4203       3661
+14:   RvsR   Rpv12_vs_Rpv12+1+3_24hpi  up_in_first    2443       2144
+15:   RvsR   Rpv12_vs_Rpv12+1+3_24hpi up_in_second    1760       1579
+16:   RvsR    Rpv12_vs_Rpv12+1+3_6hpi          all     817        733
+17:   RvsR    Rpv12_vs_Rpv12+1+3_6hpi  up_in_first     645        571
+18:   RvsR    Rpv12_vs_Rpv12+1+3_6hpi up_in_second     172        164
+19:   RvsR      Rpv12_vs_Rpv12+1_0hpi          all    2554       2184
+20:   RvsR      Rpv12_vs_Rpv12+1_0hpi  up_in_first    1198       1010
+21:   RvsR      Rpv12_vs_Rpv12+1_0hpi up_in_second    1356       1214
+22:   RvsR     Rpv12_vs_Rpv12+1_24hpi          all    2049       1717
+23:   RvsR     Rpv12_vs_Rpv12+1_24hpi  up_in_first     829        654
+24:   RvsR     Rpv12_vs_Rpv12+1_24hpi up_in_second    1220       1103
+25:   RvsR      Rpv12_vs_Rpv12+1_6hpi          all    1113        952
+26:   RvsR      Rpv12_vs_Rpv12+1_6hpi  up_in_first     565        471
+27:   RvsR      Rpv12_vs_Rpv12+1_6hpi up_in_second     548        497
+28:  allDE              all_9459_DEGs          all    9459       7710
+29:  group                    Group_I          all     338        309
+30:  group                   Group_II          all     471        427
+31:  group                  Group_III          all     182        172
+32:  group                   Group_IV          all     254        224
+33:  group                   Group_VI          all    4221       3646
+34:  group                   Group_Va          all    1487       1338
+35:  group                   Group_Vb          all    1030        936
+36:  group                   Group_Vc          all    1476       1320
+37: vsSusc     Rpv12+1+3_vs_Susc_0hpi          all    2957       2545
+38: vsSusc     Rpv12+1+3_vs_Susc_0hpi         down    2101       1865
+39: vsSusc     Rpv12+1+3_vs_Susc_0hpi           up     856        741
+40: vsSusc    Rpv12+1+3_vs_Susc_24hpi          all    3433       2951
+41: vsSusc    Rpv12+1+3_vs_Susc_24hpi         down    2357       2102
+42: vsSusc    Rpv12+1+3_vs_Susc_24hpi           up    1076        921
+43: vsSusc     Rpv12+1+3_vs_Susc_6hpi          all    3877       3377
+44: vsSusc     Rpv12+1+3_vs_Susc_6hpi         down    2729       2420
+45: vsSusc     Rpv12+1+3_vs_Susc_6hpi           up    1148       1019
+46: vsSusc       Rpv12+1_vs_Susc_0hpi          all    3159       2770
+47: vsSusc       Rpv12+1_vs_Susc_0hpi         down     988        872
+48: vsSusc       Rpv12+1_vs_Susc_0hpi           up    2171       1944
+49: vsSusc      Rpv12+1_vs_Susc_24hpi          all    2392       2007
+50: vsSusc      Rpv12+1_vs_Susc_24hpi         down    1304       1112
+51: vsSusc      Rpv12+1_vs_Susc_24hpi           up    1088        953
+52: vsSusc       Rpv12+1_vs_Susc_6hpi          all    1522       1327
+53: vsSusc       Rpv12+1_vs_Susc_6hpi         down     700        618
+54: vsSusc       Rpv12+1_vs_Susc_6hpi           up     822        737
+55: vsSusc         Rpv12_vs_Susc_0hpi          all    4124       3495
+56: vsSusc         Rpv12_vs_Susc_0hpi         down    1359       1198
+57: vsSusc         Rpv12_vs_Susc_0hpi           up    2765       2370
+58: vsSusc        Rpv12_vs_Susc_24hpi          all    2693       2278
+59: vsSusc        Rpv12_vs_Susc_24hpi         down    1660       1467
+60: vsSusc        Rpv12_vs_Susc_24hpi           up    1033        864
+61: vsSusc         Rpv12_vs_Susc_6hpi          all    1503       1307
+62: vsSusc         Rpv12_vs_Susc_6hpi         down     822        748
+63: vsSusc         Rpv12_vs_Susc_6hpi           up     681        582
+    family                        set    direction n_genes n_proteins
+    <char>                     <char>       <char>   <int>      <int>
+    n_background n_terms_FDR05 COMPARTMENTS Component Function InterPro  KEGG
+           <int>         <int>        <int>     <int>    <int>    <int> <int>
+ 1:        19508           174            8        10       25       33     0
+ 2:        19508           224            9        11       17       63     2
+ 3:        19508            44            0         0        7       14     0
+ 4:        19380            83            1         8        6       21     1
+ 5:        19380            57            1         6        3       14     1
+ 6:        19380            80            0         0       18       22     0
+ 7:        19320            81            0         3        2       22     1
+ 8:        19320            69            0         3        1       26     1
+ 9:        19320            15            0         0        0        9     0
+10:        19265           169            7        12       21       28     5
+11:        19265           243           12        18       19       54     7
+12:        19265            88            1         0       16       21     0
+13:        19586           130            4        13       17       23     2
+14:        19586           162           23        26       19       19     4
+15:        19586            55            0         0       12       13     0
+16:        19093            93            0         8       13       14     1
+17:        19093           110            1         9       19       19     1
+18:        19093             9            0         0        0        0     0
+19:        19546           187            0         9       15       42     4
+20:        19546           132            8        15       14       32     3
+21:        19546           121            0         1       12       26     1
+22:        19372           120            0         0       14       31     0
+23:        19372            94            0         0       18       23     1
+24:        19372            64            0         0        7       15     0
+25:        19367            96            0         0       16       28     0
+26:        19367            85            0         0       16       22     0
+27:        19367            24            0         0        0       13     0
+28:        19636           157            4        10       23       28     0
+29:        19636            26            0         0        3       14     0
+30:        19636            46            0         5       16       13     1
+31:        19636           102            0         0        0        0     1
+32:        19636            40            0         0        1        7     0
+33:        19636           239            7        12       26       53     0
+34:        19636             1            0         0        0        0     0
+35:        19636            25            0         0       11        5     0
+36:        19636            10            0         2        0        2     1
+37:        19174           123            3         9        7       29     2
+38:        19174           145            6        12        6       43     2
+39:        19174            57            0         0        6       19     0
+40:        19636           172            5        15       21       31     1
+41:        19636           244            9        21       33       50     3
+42:        19636            35            0         0        0       17     0
+43:        19417           164            4        10       23       42     0
+44:        19417           188            9        15       16       55     1
+45:        19417           119            0         0        9       35     0
+46:        19636           191            0         8       29       38     0
+47:        19636            45            2         4        0       22     0
+48:        19636           190            7         9       22       38     0
+49:        19636           223            1         5       34       44     2
+50:        19636           337            0         7       31       54     4
+51:        19636            39            0         0        0       14     0
+52:        19417           132            1         0       20       40     0
+53:        19417            46            0         2        7       16     0
+54:        19417            99            0         0       12       30     0
+55:        19417           203            1        10       26       36     1
+56:        19417           116            0         0       16       32     0
+57:        19417           221            6        10       27       52     1
+58:        19417           166            2         5       10       38     7
+59:        19417           236            4         7       23       59     7
+60:        19417            61            0         0        1       19     0
+61:        19174            98            0         0       12       25     0
+62:        19174            46            1         7        0       10     0
+63:        19174           103            0         0       19       29     0
+    n_background n_terms_FDR05 COMPARTMENTS Component Function InterPro  KEGG
+           <int>         <int>        <int>     <int>    <int>    <int> <int>
+    Keyword NetworkNeighborAL  PMID  Pfam Process  RCTM SMART
+      <int>             <int> <int> <int>   <int> <int> <int>
+ 1:      22                11     0     7      49     5     4
+ 2:      33                15     0    15      47     6     6
+ 3:       5                 0     0     4       1    11     2
+ 4:      13                 8     0     4      15     3     3
+ 5:      16                 0     0     3       6     3     4
+ 6:       7                 8     0     3      11     3     8
+ 7:       8                13     0     6      18     4     4
+ 8:       8                 0     0     7      15     4     4
+ 9:       0                 0     0     2       0     3     1
+10:      30                26     0     5      30     3     2
+11:      30                52     0    15      33     0     3
+12:       9                13     0     9       7    12     0
+13:      19                24     0     6      15     5     2
+14:      17                29     0     7      14     0     4
+15:      14                 0     0     3       7     3     3
+16:      16                23     0     4      10     2     2
+17:      13                27     0     6      11     2     2
+18:       3                 0     6     0       0     0     0
+19:      28                33     0    11      32     9     4
+20:      19                21     0     8       6     3     3
+21:      12                10     4     9      31    14     1
+22:      14                19     0     6      23     7     6
+23:       7                26     0     6       6     4     3
+24:      10                 0     0     3      23     5     1
+25:      11                21     0     4       7     3     6
+26:      11                22     0     5       2     3     4
+27:       3                 0     0     1       3     3     1
+28:      22                27     1     8      24     7     3
+29:       2                 0     0     2       0     3     2
+30:       2                 0     0     1       2     1     5
+31:       0                 1   100     0       0     0     0
+32:       1                 6     0     1      14    10     0
+33:      29                35     2    14      44    13     4
+34:       0                 0     0     0       1     0     0
+35:       4                 3     0     0       1     0     1
+36:       5                 0     0     0       0     0     0
+37:      25                15     0     5      17     6     5
+38:      26                20     0     6      15     4     5
+39:       4                 5     2     2      10     6     3
+40:      26                34     0     3      25     6     5
+41:      29                40     0     7      42     4     6
+42:       2                 6     0     1       1     6     2
+43:      27                21     0    10      18     7     2
+44:      26                21     0    13      27     3     2
+45:       8                28     0     8      12    16     3
+46:      23                38     0     9      32     7     7
+47:       6                 0     0     3       0     4     4
+48:      25                29     0     9      38     7     6
+49:      19                50     3    14      31    15     5
+50:      21                55   100    18      27    15     5
+51:       1                10     0     3       3     6     2
+52:      16                16     0     8      10    14     7
+53:      12                 1     0     2       0     3     3
+54:      13                21     0     2      10     7     4
+55:      30                48     0     7      32     7     5
+56:      11                12     0     6      26     9     4
+57:      25                35     0    13      44     3     5
+58:      19                31     2     6      26    16     4
+59:      28                18    43     4      28     9     6
+60:       3                15     0     5      12     4     2
+61:      13                23     0     5      10     6     4
+62:      10                 1     0     1      11     4     1
+63:       9                24     0     5       6     7     4
+    Keyword NetworkNeighborAL  PMID  Pfam Process  RCTM SMART
+      <int>             <int> <int> <int>   <int> <int> <int>

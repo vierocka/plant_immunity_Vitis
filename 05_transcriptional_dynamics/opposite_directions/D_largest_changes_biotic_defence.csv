@@ -1,0 +1,46 @@
+gene,genotype,timing,log2FC_apeglm,padj,Athal,homolog,code
+Vitvi18g04752,Rpv12,0,-15.59,1.1e-08,"",Disease resistance protein (TIR-NBS-LRR class) family,DEE|EEE|DDD
+Vitvi09g01214,Rpv12,0,14.33,1.8e-28,"",Leucine-rich repeat protein kinase family protein,UUU|UUU|UUU
+Vitvi18g04003,Rpv12,0,-14.16,2.9e-17,WAKL4,.1 wall associated kinase-like 4,DDD|DDD|DDD
+Vitvi09g01214,Rpv12,24,14.12,2.5e-28,"",Leucine-rich repeat protein kinase family protein,UUU|UUU|UUU
+Vitvi09g01214,Rpv12,6,13.59,2.7e-26,"",Leucine-rich repeat protein kinase family protein,UUU|UUU|UUU
+Vitvi16g00787,Rpv12,0,-12.99,2.2e-07,RPP8,Disease resistance protein (CC-NBS-LRR class) family,DEE|EEU|EDE
+Vitvi05g01579,Rpv12,0,12.92,1.2e-18,EP3,homolog of carrot EP3-3 chitinase,UUU|UEU|UUU
+Vitvi05g04494,Rpv12,24,-12.34,1.9e-15,"",NB-ARC domain-containing disease resistance protein,DDD|DDD|DDD
+Vitvi13g01638,Rpv12,24,-12.31,1.3e-15,"",NB-ARC domain-containing disease resistance protein,DDD|UEE|DDD
+Vitvi08g02397,Rpv12,24,-12.19,1.6e-14,"",NB-ARC domain-containing disease resistance protein,EED|DDD|EED
+Vitvi12g04607,Rpv12,0,12.15,2e-17,RPS2,NB-ARC domain-containing disease resistance protein,UUU|EEE|UUU
+Vitvi01g01751,Rpv12,24,-12.02,2e-14,FER,Malectin/receptor-like protein kinase family protein,DDD|DDD|DDD
+Vitvi13g01638,Rpv12,6,-11.88,3e-14,"",NB-ARC domain-containing disease resistance protein,DDD|UEE|DDD
+Vitvi19g04110,Rpv12,24,11.38,2.5e-16,"",Heat shock protein 70 (Hsp 70) family protein,UUU|UEU|UUU
+Vitvi12g04607,Rpv12,6,11.32,5.7e-16,RPS2,NB-ARC domain-containing disease resistance protein,UUU|EEE|UUU
+Vitvi12g04185,Rpv12+1,24,-14.32,1.7e-17,"",.1 G-type lectin S-receptor-like Serine/Threonine-kinase,DEE|DDD|DDD
+Vitvi09g01214,Rpv12+1,0,13.48,1.6e-25,"",Leucine-rich repeat protein kinase family protein,UUU|UUU|UUU
+Vitvi09g01214,Rpv12+1,6,13.4,2.1e-25,"",Leucine-rich repeat protein kinase family protein,UUU|UUU|UUU
+Vitvi09g01214,Rpv12+1,24,13.28,3.8e-25,"",Leucine-rich repeat protein kinase family protein,UUU|UUU|UUU
+Vitvi08g02397,Rpv12+1,24,-12.64,1.4e-15,"",NB-ARC domain-containing disease resistance protein,EED|DDD|EED
+Vitvi08g02288,Rpv12+1,6,-12.27,8.4e-16,"",UDP-Glycosyltransferase superfamily protein,UEE|DDD|EEE
+Vitvi08g02397,Rpv12+1,0,-11.34,3.8e-12,"",NB-ARC domain-containing disease resistance protein,EED|DDD|EED
+Vitvi00g04500,Rpv12+1,6,-10.78,2.1e-09,"",.1 G-type lectin S-receptor-like Serine/Threonine-kinase,EED|DDD|EEE
+Vitvi12g02066,Rpv12+1,6,-10.45,1.2e-15,"",NB-ARC domain-containing disease resistance protein,DDD|DDD|DDD
+Vitvi12g04185,Rpv12+1,6,-10.43,1.6e-13,"",.1 G-type lectin S-receptor-like Serine/Threonine-kinase,DEE|DDD|DDD
+Vitvi18g02695,Rpv12+1,0,10.35,4.2e-14,PLA2A,phospholipase A 2A,UUU|UUU|UUU
+Vitvi16g00787,Rpv12+1,24,10.24,5e-06,RPP8,Disease resistance protein (CC-NBS-LRR class) family,DEE|EEU|EDE
+Vitvi08g02288,Rpv12+1,24,-10.17,1.5e-16,"",UDP-Glycosyltransferase superfamily protein,UEE|DDD|EEE
+Vitvi19g04110,Rpv12+1,24,10.14,2.6e-13,"",Heat shock protein 70 (Hsp 70) family protein,UUU|UEU|UUU
+Vitvi01g01355,Rpv12+1,0,-9.99,3.7e-11,TLP3,tubby like protein 3,EEE|DDD|EEE
+Vitvi18g04752,Rpv12+1+3,6,-14.65,5.3e-08,"",Disease resistance protein (TIR-NBS-LRR class) family,DEE|EEE|DDD
+Vitvi18g04752,Rpv12+1+3,24,-14.58,7.6e-09,"",Disease resistance protein (TIR-NBS-LRR class) family,DEE|EEE|DDD
+Vitvi18g04003,Rpv12+1+3,0,-14.43,5.2e-18,WAKL4,.1 wall associated kinase-like 4,DDD|DDD|DDD
+Vitvi18g04003,Rpv12+1+3,24,-14.15,6.3e-18,WAKL4,.1 wall associated kinase-like 4,DDD|DDD|DDD
+Vitvi12g04185,Rpv12+1+3,0,-14.1,4.6e-16,"",.1 G-type lectin S-receptor-like Serine/Threonine-kinase,DEE|DDD|DDD
+Vitvi12g04185,Rpv12+1+3,6,-13.93,1.1e-15,"",.1 G-type lectin S-receptor-like Serine/Threonine-kinase,DEE|DDD|DDD
+Vitvi12g04185,Rpv12+1+3,24,-13.87,7.1e-17,"",.1 G-type lectin S-receptor-like Serine/Threonine-kinase,DEE|DDD|DDD
+Vitvi16g00787,Rpv12+1+3,6,-13.76,4.9e-08,RPP8,Disease resistance protein (CC-NBS-LRR class) family,DEE|EEU|EDE
+Vitvi09g01214,Rpv12+1+3,24,13.31,2.3e-25,"",Leucine-rich repeat protein kinase family protein,UUU|UUU|UUU
+Vitvi18g04752,Rpv12+1+3,0,-13.08,6.6e-08,"",Disease resistance protein (TIR-NBS-LRR class) family,DEE|EEE|DDD
+Vitvi09g01214,Rpv12+1+3,6,12.79,3.2e-23,"",Leucine-rich repeat protein kinase family protein,UUU|UUU|UUU
+Vitvi09g01214,Rpv12+1+3,0,12.52,3.8e-22,"",Leucine-rich repeat protein kinase family protein,UUU|UUU|UUU
+Vitvi01g01751,Rpv12+1+3,24,-12.22,3e-15,FER,Malectin/receptor-like protein kinase family protein,DDD|DDD|DDD
+Vitvi13g01638,Rpv12+1+3,24,-12.1,4.6e-15,"",NB-ARC domain-containing disease resistance protein,DDD|UEE|DDD
+Vitvi13g01638,Rpv12+1+3,6,-11.58,4.2e-13,"",NB-ARC domain-containing disease resistance protein,DDD|UEE|DDD

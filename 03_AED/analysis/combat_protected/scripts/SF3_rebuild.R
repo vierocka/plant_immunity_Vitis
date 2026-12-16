@@ -80,12 +80,12 @@ panelB <- ggplot(noise_sub, aes(x = noise_pos, y = AggrDiv, group = noise_pos)) 
            fill = "steelblue", alpha = 0.12) +
   annotate("text", x = 0.55, y = real_range[2] * 1.15, hjust = 0, vjust = 0, size = 3.2,
            fontface = "italic", color = "steelblue4",
-           label = "observed AED range in this study (0.32-2.21)") +
+           label = "observed range in this study (0.32-2.21)") +   # 2026-12-14 VK: no "AED"
   geom_boxplot(fill = "grey85", outlier.size = 0.3, outlier.alpha = 0.3, width = 0.35) +
   scale_x_continuous(breaks = 1:3, labels = c("1%", "5%", "10%"), limits = c(0.4, 3.6)) +
   scale_y_log10(labels = scales::label_comma()) +
   labs(x = "Added per-gene Gaussian noise (% of each gene's own SD)",
-       y = "AED (log scale)") +
+       y = "Expression distance (log scale)") +   # 2026-12-14 VK: AED -> term of the text
   theme_bw(base_size = 13)
 
 ## =============================================================================
@@ -142,7 +142,7 @@ message(sprintf("Panel C model, live rerun against current canonical data: F(%d,
 message(sprintf("Dosage terms (dosage + dosage x time vs time only): F(%d,%d)=%.4f, p=%.4f", d_df1, d_df2, d_F, d_p))
 
 time_colors <- c("0" = "#D62728", "6" = "#2CA02C", "24" = "#1F77B4")
-stat_label <- sprintf("Overall model: F(%d,%d) = %.2f, p = %.2f\nDosage terms: F(%d,%d) = %.2f, p = %.2f\nDosage slope, permutation (10,000x): p = %.2f",
+stat_label <- sprintf("Overall model: F(%d,%d) = %.2f, p = %.2f\nDosage terms: F(%d,%d) = %.2f, p = %.2f\nDosage slope, permutation (10,000\u00d7): p = %.2f",
                        f_df1, f_df2, f_stat, f_p, d_df1, d_df2, d_F, d_p, p_perm)
 
 panelC <- ggplot(noise_df, aes(introgression, meanVar, color = time)) +
@@ -150,11 +150,13 @@ panelC <- ggplot(noise_df, aes(introgression, meanVar, color = time)) +
   annotate("text", x = 2.5, y = mean(noise_df$meanVar) + 0.03, label = "grand mean",
            color = "grey50", size = 3) +
   geom_line() +
-  geom_point(size = 2.2) +
-  annotate("label", x = 0, y = max(noise_df$meanVar) * 1.02, hjust = 0, vjust = 1,
+  geom_point(aes(shape = time), size = 2.6) +   # 2026-12-11: time also by symbol (circle 0, triangle 6, square 24 hpi) as in Figures 2 and 5
+  annotate("label", x = 0, y = max(noise_df$meanVar) * 1.32, hjust = 0, vjust = 1,   # 2026-12-14: above the data (box hid the 24 hpi point at dosage 0)
            label = stat_label, size = 3.1, fill = alpha("white", 0.8)) +
-  scale_color_manual(values = time_colors, name = "hpi") +
+  scale_color_manual(values = time_colors, name = "Time (hpi)") +
+  scale_shape_manual(values = c("0" = 16, "6" = 17, "24" = 15), name = "Time (hpi)") +
   scale_x_continuous(breaks = 0:3) +
+  expand_limits(y = max(noise_df$meanVar) * 1.32) +
   labs(x = "Major resistance locus dosage", y = "Mean between-replicate\nexpression variance") +
   theme_bw(base_size = 13)
 
@@ -165,9 +167,9 @@ combined <- (panelB | panelC) +
   theme(plot.tag = element_text(face = "bold", size = 14))
 
 sf_dir <- "../draft/Sections_by_VK/BMC_PlantBiology/Supplementary_figures"  # 2026-10-15: write to the BMC folder
-ggsave(file.path(sf_dir, "Additional_file_4_FigureS3.png"), combined, width = 30, height = 12, units = "cm", dpi = 300)
-ggsave(file.path(sf_dir, "Additional_file_4_FigureS3.pdf"), combined, width = 30, height = 12, units = "cm")
-ggsave("03_AED/analysis/combat_protected/tables/Supplementary_Figure_3_REBUILD.pdf", combined, width = 30, height = 12, units = "cm")
+ggsave(file.path(sf_dir, "Additional_file_4_FigureS3.png"), combined, width = 30, height = 12, units = "cm", dpi = 300, device = grDevices::png, type = "cairo")   # 2026-12-11: Cairo device, Nimbus Sans in PNG and PDF alike
+ggsave(file.path(sf_dir, "Additional_file_4_FigureS3.pdf"), combined, width = 30, height = 12, units = "cm", device = cairo_pdf)
+ggsave("03_AED/analysis/combat_protected/tables/Supplementary_Figure_3_REBUILD.pdf", combined, width = 30, height = 12, units = "cm", device = cairo_pdf)
 message("Done.")
 
 # 2026-10-16: BMC file names = Additional files (old Supplementary numbering mapped in BMC_PlantBiology/citation_changes.txt)

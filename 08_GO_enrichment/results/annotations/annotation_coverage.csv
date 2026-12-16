@@ -1,0 +1,7 @@
+source,genes_annotated,DEGs_annotated,gene_GO_pairs,genes_total,pct_genes,DEGs_total,pct_DEGs
+TAIR_GAF_column2_only (earlier scripts),13770,5099,,26169,52.6,9459,53.9
+TAIR_GAF,16215,5853,54937,26169,62,9459,61.9
+STRING_Athal,17304,6315,537463,26169,66.1,9459,66.8
+STRING_Vitis,20819,7526,458961,26169,79.6,9459,79.6
+v4 genes with Arabidopsis homolog (locus_tag),23022,,,,,,
+v4 genes mapped to a STRING Vitis protein,24344,,,,,,

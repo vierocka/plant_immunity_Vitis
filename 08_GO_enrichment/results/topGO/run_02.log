@@ -1,0 +1,389 @@
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+63 sets x 3 sources = 189 runs on 6 cores
+           source family                        set    direction n_set
+           <char> <char>                     <char>       <char> <int>
+  1: STRING_Athal vsSusc         Rpv12_vs_Susc_0hpi          all  4124
+  2: STRING_Athal vsSusc         Rpv12_vs_Susc_0hpi           up  2765
+  3: STRING_Athal vsSusc         Rpv12_vs_Susc_0hpi         down  1359
+  4: STRING_Athal vsSusc         Rpv12_vs_Susc_6hpi          all  1503
+  5: STRING_Athal vsSusc         Rpv12_vs_Susc_6hpi           up   681
+  6: STRING_Athal vsSusc         Rpv12_vs_Susc_6hpi         down   822
+  7: STRING_Athal vsSusc        Rpv12_vs_Susc_24hpi          all  2693
+  8: STRING_Athal vsSusc        Rpv12_vs_Susc_24hpi           up  1033
+  9: STRING_Athal vsSusc        Rpv12_vs_Susc_24hpi         down  1660
+ 10: STRING_Athal vsSusc       Rpv12+1_vs_Susc_0hpi          all  3159
+ 11: STRING_Athal vsSusc       Rpv12+1_vs_Susc_0hpi           up  2171
+ 12: STRING_Athal vsSusc       Rpv12+1_vs_Susc_0hpi         down   988
+ 13: STRING_Athal vsSusc       Rpv12+1_vs_Susc_6hpi          all  1522
+ 14: STRING_Athal vsSusc       Rpv12+1_vs_Susc_6hpi           up   822
+ 15: STRING_Athal vsSusc       Rpv12+1_vs_Susc_6hpi         down   700
+ 16: STRING_Athal vsSusc      Rpv12+1_vs_Susc_24hpi          all  2392
+ 17: STRING_Athal vsSusc      Rpv12+1_vs_Susc_24hpi           up  1088
+ 18: STRING_Athal vsSusc      Rpv12+1_vs_Susc_24hpi         down  1304
+ 19: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_0hpi          all  2957
+ 20: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_0hpi           up   856
+ 21: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_0hpi         down  2101
+ 22: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_6hpi          all  3877
+ 23: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_6hpi           up  1148
+ 24: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_6hpi         down  2729
+ 25: STRING_Athal vsSusc    Rpv12+1+3_vs_Susc_24hpi          all  3433
+ 26: STRING_Athal vsSusc    Rpv12+1+3_vs_Susc_24hpi           up  1076
+ 27: STRING_Athal vsSusc    Rpv12+1+3_vs_Susc_24hpi         down  2357
+ 28: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_0hpi          all  2554
+ 29: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_0hpi  up_in_first  1198
+ 30: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_0hpi up_in_second  1356
+ 31: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_6hpi          all  1113
+ 32: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_6hpi  up_in_first   565
+ 33: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_6hpi up_in_second   548
+ 34: STRING_Athal   RvsR     Rpv12_vs_Rpv12+1_24hpi          all  2049
+ 35: STRING_Athal   RvsR     Rpv12_vs_Rpv12+1_24hpi  up_in_first   829
+ 36: STRING_Athal   RvsR     Rpv12_vs_Rpv12+1_24hpi up_in_second  1220
+ 37: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_0hpi          all  6285
+ 38: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_0hpi  up_in_first  4599
+ 39: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_0hpi up_in_second  1686
+ 40: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_6hpi          all   817
+ 41: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_6hpi  up_in_first   645
+ 42: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_6hpi up_in_second   172
+ 43: STRING_Athal   RvsR   Rpv12_vs_Rpv12+1+3_24hpi          all  4203
+ 44: STRING_Athal   RvsR   Rpv12_vs_Rpv12+1+3_24hpi  up_in_first  2443
+ 45: STRING_Athal   RvsR   Rpv12_vs_Rpv12+1+3_24hpi up_in_second  1760
+ 46: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi          all  6150
+ 47: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi  up_in_first  4665
+ 48: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi up_in_second  1485
+ 49: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi          all  2013
+ 50: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi  up_in_first  1483
+ 51: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi up_in_second   530
+ 52: STRING_Athal   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi          all  2271
+ 53: STRING_Athal   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi  up_in_first  1564
+ 54: STRING_Athal   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi up_in_second   707
+ 55: STRING_Athal  group                    Group_I          all   338
+ 56: STRING_Athal  group                   Group_II          all   471
+ 57: STRING_Athal  group                  Group_III          all   182
+ 58: STRING_Athal  group                   Group_IV          all   254
+ 59: STRING_Athal  group                   Group_Va          all  1487
+ 60: STRING_Athal  group                   Group_Vb          all  1030
+ 61: STRING_Athal  group                   Group_Vc          all  1476
+ 62: STRING_Athal  group                   Group_VI          all  4221
+ 63: STRING_Athal  allDE              all_9459_DEGs          all  9459
+ 64: STRING_Vitis vsSusc         Rpv12_vs_Susc_0hpi          all  4124
+ 65: STRING_Vitis vsSusc         Rpv12_vs_Susc_0hpi           up  2765
+ 66: STRING_Vitis vsSusc         Rpv12_vs_Susc_0hpi         down  1359
+ 67: STRING_Vitis vsSusc         Rpv12_vs_Susc_6hpi          all  1503
+ 68: STRING_Vitis vsSusc         Rpv12_vs_Susc_6hpi           up   681
+ 69: STRING_Vitis vsSusc         Rpv12_vs_Susc_6hpi         down   822
+ 70: STRING_Vitis vsSusc        Rpv12_vs_Susc_24hpi          all  2693
+ 71: STRING_Vitis vsSusc        Rpv12_vs_Susc_24hpi           up  1033
+ 72: STRING_Vitis vsSusc        Rpv12_vs_Susc_24hpi         down  1660
+ 73: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_0hpi          all  3159
+ 74: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_0hpi           up  2171
+ 75: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_0hpi         down   988
+ 76: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_6hpi          all  1522
+ 77: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_6hpi           up   822
+ 78: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_6hpi         down   700
+ 79: STRING_Vitis vsSusc      Rpv12+1_vs_Susc_24hpi          all  2392
+ 80: STRING_Vitis vsSusc      Rpv12+1_vs_Susc_24hpi           up  1088
+ 81: STRING_Vitis vsSusc      Rpv12+1_vs_Susc_24hpi         down  1304
+ 82: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_0hpi          all  2957
+ 83: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_0hpi           up   856
+ 84: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_0hpi         down  2101
+ 85: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_6hpi          all  3877
+ 86: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_6hpi           up  1148
+ 87: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_6hpi         down  2729
+ 88: STRING_Vitis vsSusc    Rpv12+1+3_vs_Susc_24hpi          all  3433
+ 89: STRING_Vitis vsSusc    Rpv12+1+3_vs_Susc_24hpi           up  1076
+ 90: STRING_Vitis vsSusc    Rpv12+1+3_vs_Susc_24hpi         down  2357
+ 91: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_0hpi          all  2554
+ 92: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_0hpi  up_in_first  1198
+ 93: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_0hpi up_in_second  1356
+ 94: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_6hpi          all  1113
+ 95: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_6hpi  up_in_first   565
+ 96: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_6hpi up_in_second   548
+ 97: STRING_Vitis   RvsR     Rpv12_vs_Rpv12+1_24hpi          all  2049
+ 98: STRING_Vitis   RvsR     Rpv12_vs_Rpv12+1_24hpi  up_in_first   829
+ 99: STRING_Vitis   RvsR     Rpv12_vs_Rpv12+1_24hpi up_in_second  1220
+100: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_0hpi          all  6285
+101: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_0hpi  up_in_first  4599
+102: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_0hpi up_in_second  1686
+103: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_6hpi          all   817
+104: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_6hpi  up_in_first   645
+105: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_6hpi up_in_second   172
+106: STRING_Vitis   RvsR   Rpv12_vs_Rpv12+1+3_24hpi          all  4203
+107: STRING_Vitis   RvsR   Rpv12_vs_Rpv12+1+3_24hpi  up_in_first  2443
+108: STRING_Vitis   RvsR   Rpv12_vs_Rpv12+1+3_24hpi up_in_second  1760
+109: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi          all  6150
+110: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi  up_in_first  4665
+111: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi up_in_second  1485
+112: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi          all  2013
+113: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi  up_in_first  1483
+114: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi up_in_second   530
+115: STRING_Vitis   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi          all  2271
+116: STRING_Vitis   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi  up_in_first  1564
+117: STRING_Vitis   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi up_in_second   707
+118: STRING_Vitis  group                    Group_I          all   338
+119: STRING_Vitis  group                   Group_II          all   471
+120: STRING_Vitis  group                  Group_III          all   182
+121: STRING_Vitis  group                   Group_IV          all   254
+122: STRING_Vitis  group                   Group_Va          all  1487
+123: STRING_Vitis  group                   Group_Vb          all  1030
+124: STRING_Vitis  group                   Group_Vc          all  1476
+125: STRING_Vitis  group                   Group_VI          all  4221
+126: STRING_Vitis  allDE              all_9459_DEGs          all  9459
+127:     TAIR_GAF vsSusc         Rpv12_vs_Susc_0hpi          all  4124
+128:     TAIR_GAF vsSusc         Rpv12_vs_Susc_0hpi           up  2765
+129:     TAIR_GAF vsSusc         Rpv12_vs_Susc_0hpi         down  1359
+130:     TAIR_GAF vsSusc         Rpv12_vs_Susc_6hpi          all  1503
+131:     TAIR_GAF vsSusc         Rpv12_vs_Susc_6hpi           up   681
+132:     TAIR_GAF vsSusc         Rpv12_vs_Susc_6hpi         down   822
+133:     TAIR_GAF vsSusc        Rpv12_vs_Susc_24hpi          all  2693
+134:     TAIR_GAF vsSusc        Rpv12_vs_Susc_24hpi           up  1033
+135:     TAIR_GAF vsSusc        Rpv12_vs_Susc_24hpi         down  1660
+136:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_0hpi          all  3159
+137:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_0hpi           up  2171
+138:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_0hpi         down   988
+139:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_6hpi          all  1522
+140:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_6hpi           up   822
+141:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_6hpi         down   700
+142:     TAIR_GAF vsSusc      Rpv12+1_vs_Susc_24hpi          all  2392
+143:     TAIR_GAF vsSusc      Rpv12+1_vs_Susc_24hpi           up  1088
+144:     TAIR_GAF vsSusc      Rpv12+1_vs_Susc_24hpi         down  1304
+145:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_0hpi          all  2957
+146:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_0hpi           up   856
+147:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_0hpi         down  2101
+148:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_6hpi          all  3877
+149:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_6hpi           up  1148
+150:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_6hpi         down  2729
+151:     TAIR_GAF vsSusc    Rpv12+1+3_vs_Susc_24hpi          all  3433
+152:     TAIR_GAF vsSusc    Rpv12+1+3_vs_Susc_24hpi           up  1076
+153:     TAIR_GAF vsSusc    Rpv12+1+3_vs_Susc_24hpi         down  2357
+154:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_0hpi          all  2554
+155:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_0hpi  up_in_first  1198
+156:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_0hpi up_in_second  1356
+157:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_6hpi          all  1113
+158:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_6hpi  up_in_first   565
+159:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_6hpi up_in_second   548
+160:     TAIR_GAF   RvsR     Rpv12_vs_Rpv12+1_24hpi          all  2049
+161:     TAIR_GAF   RvsR     Rpv12_vs_Rpv12+1_24hpi  up_in_first   829
+162:     TAIR_GAF   RvsR     Rpv12_vs_Rpv12+1_24hpi up_in_second  1220
+163:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_0hpi          all  6285
+164:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_0hpi  up_in_first  4599
+165:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_0hpi up_in_second  1686
+166:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_6hpi          all   817
+167:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_6hpi  up_in_first   645
+168:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_6hpi up_in_second   172
+169:     TAIR_GAF   RvsR   Rpv12_vs_Rpv12+1+3_24hpi          all  4203
+170:     TAIR_GAF   RvsR   Rpv12_vs_Rpv12+1+3_24hpi  up_in_first  2443
+171:     TAIR_GAF   RvsR   Rpv12_vs_Rpv12+1+3_24hpi up_in_second  1760
+172:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi          all  6150
+173:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi  up_in_first  4665
+174:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi up_in_second  1485
+175:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi          all  2013
+176:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi  up_in_first  1483
+177:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi up_in_second   530
+178:     TAIR_GAF   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi          all  2271
+179:     TAIR_GAF   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi  up_in_first  1564
+180:     TAIR_GAF   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi up_in_second   707
+181:     TAIR_GAF  group                    Group_I          all   338
+182:     TAIR_GAF  group                   Group_II          all   471
+183:     TAIR_GAF  group                  Group_III          all   182
+184:     TAIR_GAF  group                   Group_IV          all   254
+185:     TAIR_GAF  group                   Group_Va          all  1487
+186:     TAIR_GAF  group                   Group_Vb          all  1030
+187:     TAIR_GAF  group                   Group_Vc          all  1476
+188:     TAIR_GAF  group                   Group_VI          all  4221
+189:     TAIR_GAF  allDE              all_9459_DEGs          all  9459
+           source family                        set    direction n_set
+           <char> <char>                     <char>       <char> <int>
+     n_set_annotated n_FDR05 n_w01
+               <int>   <int> <int>
+  1:            2780     126    61
+  2:            1849     120    60
+  3:             931      44    30
+  4:            1026      24    24
+  5:             451      28    15
+  6:             575      24    26
+  7:            1857     142    68
+  8:             662      12    24
+  9:            1195     142    70
+ 10:            2158      87    65
+ 11:            1522     124    70
+ 12:             636       8    18
+ 13:            1004      39    22
+ 14:             531      47    32
+ 15:             473       9    18
+ 16:            1601     124    62
+ 17:             687      37    25
+ 18:             914     106    58
+ 19:            2035      78    52
+ 20:             569      42    34
+ 21:            1466      56    43
+ 22:            2624     101    56
+ 23:             758      41    26
+ 24:            1866      85    55
+ 25:            2298     119    73
+ 26:             664      19    27
+ 27:            1634     105    62
+ 28:            1733      91    46
+ 29:             805      41    23
+ 30:             928      90    43
+ 31:             720      21    20
+ 32:             349      24    12
+ 33:             371       9    17
+ 34:            1314      46    30
+ 35:             510      28    25
+ 36:             804      44    33
+ 37:            4265     181    92
+ 38:            3124     167    83
+ 39:            1141      63    44
+ 40:             568      44    31
+ 41:             445      53    28
+ 42:             123      12     9
+ 43:            2846      55    57
+ 44:            1648      62    46
+ 45:            1198      83    54
+ 46:            4155     142    88
+ 47:            3185     182    89
+ 48:             970      21    26
+ 49:            1354      29    34
+ 50:            1013      39    35
+ 51:             341      20    18
+ 52:            1493      30    25
+ 53:            1038      28    24
+ 54:             455      27    20
+ 55:             230      21    13
+ 56:             319      11    14
+ 57:             118       0     4
+ 58:             164      31    13
+ 59:             975       1     9
+ 60:             653      34    31
+ 61:             951       3    16
+ 62:            2905     160    79
+ 63:            6315     225   122
+ 64:            3336     113    52
+ 65:            2215     101    57
+ 66:            1121      55    25
+ 67:            1216      25    21
+ 68:             568      18    18
+ 69:             648      31    16
+ 70:            2177      99    54
+ 71:             827      29    23
+ 72:            1350      83    52
+ 73:            2542      74    38
+ 74:            1757      86    43
+ 75:             785       0    12
+ 76:            1242      29    17
+ 77:             677      18    26
+ 78:             565       5    11
+ 79:            1933      78    43
+ 80:             863       9    27
+ 81:            1070      64    41
+ 82:            2407      68    45
+ 83:             714      38    30
+ 84:            1693      58    31
+ 85:            3125      81    51
+ 86:             948      32    28
+ 87:            2177      66    49
+ 88:            2758      87    54
+ 89:             860      10    21
+ 90:            1898      87    53
+ 91:            2024      80    40
+ 92:             956      47    34
+ 93:            1068      61    29
+ 94:             887      24    18
+ 95:             455      10    17
+ 96:             432      11    16
+ 97:            1594      54    23
+ 98:             636      32    15
+ 99:             958      48    21
+100:            5022     127    63
+101:            3655     111    72
+102:            1367      54    41
+103:             662      15    15
+104:             521      16    13
+105:             141       0     8
+106:            3380      42    44
+107:            1954      42    36
+108:            1426      32    35
+109:            4858      95    65
+110:            3672      95    72
+111:            1186      34    29
+112:            1584      29    26
+113:            1166      21    26
+114:             418       7    13
+115:            1785      28    28
+116:            1237      17    27
+117:             548      24    14
+118:             286       4    16
+119:             369       4    13
+120:             145       0     3
+121:             195      29    12
+122:            1177       3    15
+123:             791       1     7
+124:            1140       1    10
+125:            3423     107    57
+126:            7526     182    88
+127:            2592     163    70
+128:            1696     152    58
+129:             896      52    33
+130:             944      45    30
+131:             418      42    20
+132:             526      28    23
+133:            1714     177    73
+134:             597      28    21
+135:            1117     160    77
+136:            1963     134    68
+137:            1365     168    74
+138:             598      13    23
+139:             923      34    24
+140:             492      49    28
+141:             431      12    19
+142:            1484     158    62
+143:             626      31    25
+144:             858     141    65
+145:            1873      86    50
+146:             515      65    32
+147:            1358      74    45
+148:            2398     114    57
+149:             695      54    23
+150:            1703      98    52
+151:            2152     139    65
+152:             625      20    23
+153:            1527     102    51
+154:            1623     127    53
+155:             767      75    33
+156:             856      97    42
+157:             674      61    26
+158:             331      41    21
+159:             343      37    18
+160:            1219      38    29
+161:             473      23    24
+162:             746      44    29
+163:            3962     204   107
+164:            2860     215   104
+165:            1102      45    33
+166:             538      60    34
+167:             426      65    32
+168:             112      21    18
+169:            2613      63    47
+170:            1491      68    42
+171:            1122      82    58
+172:            3766     172   100
+173:            2872     220   114
+174:             894      27    26
+175:            1224      22    28
+176:             918      30    27
+177:             306      17    16
+178:            1360      30    23
+179:             935      26    23
+180:             425      58    31
+181:             219      18    13
+182:             290      22    21
+183:             114       0     5
+184:             149      27    14
+185:             924       4     8
+186:             606      46    35
+187:             877       1    12
+188:            2674     182    74
+189:            5853     285   121
+     n_set_annotated n_FDR05 n_w01
+               <int>   <int> <int>

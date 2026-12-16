@@ -1,0 +1,19 @@
+# Server pipeline (HPC): raw reads -> count matrix. Paths are cluster paths and must be set before a run.
+samples: "data_files/sample_metadata.csv"     # sample_id, genotype, time, batch; 36 libraries
+fastq_dir: "/path/to/raw_fastq"               # <sample>_1.fq.gz, <sample>_2.fq.gz
+work_dir: "/path/to/scratch"                  # trimmed reads, BAMs and per-library counts (large)
+reference:
+  genome_fasta: "/path/to/reference/Vitis_vinifera_PN40024_v4.fa"
+  pathogen_fasta: "/path/to/reference/Plasmopara_viticola.fa"   # combined index: host + pathogen
+  saf: "/path/to/reference/ref_Vv_Pv_genes.saf"                 # 51,094 features, 35,134 Vitvi genes
+  star_index: "/path/to/reference/STARref"
+  bed12: "01_QC_and_Filtering/RNA_degradation/genes26169.canonical.bed12"   # RSeQC tin.py
+adapters: "/path/to/trimmomatic/adapters/TruSeq3-PE.fa"
+threads: 8
+min_total_reads: 15        # genes with fewer total reads across all libraries are dropped (-> 26,169 genes)
+tools:                     # versions of the run reported in the manuscript
+  fastqc: "0.11.9"
+  trimmomatic: "0.39"
+  star: "2.7.10b"          # from the BAM headers; the 2023 illustrative script names 2.7.4a
+  subread: "2.0.6"         # featureCounts; the first (read-level) run used 2.0.3
+  rseqc: "5.0.4"

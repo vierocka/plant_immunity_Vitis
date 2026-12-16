@@ -1,0 +1,27 @@
+pairs/reads per library: 0.505 0.506 
+union DE genes: reads 9459 (manuscript 9,459; identical set: TRUE )  pairs 9306 
+Key: <contrast>
+       contrast genes_tested_both DE_reads DE_pairs DE_both only_reads
+         <char>             <int>    <int>    <int>   <int>      <int>
+1:      Rpv12.0             25235     4124     3994    3876        248
+2:    Rpv12.1.0             25235     3159     3105    2959        200
+3:   Rpv12.1.24             25235     2392     2331    2225        167
+4:  Rpv12.1.3.0             25235     2957     2770    2698        259
+5: Rpv12.1.3.24             25235     3433     3416    3251        182
+6:  Rpv12.1.3.6             25235     3877     3927    3710        167
+7:    Rpv12.1.6             25235     1522     1515    1414        108
+8:     Rpv12.24             25235     2693     2681    2536        157
+9:      Rpv12.6             25235     1503     1554    1401        102
+   only_pairs r_lfc r_wald median_wald_ratio jaccard
+        <int> <num>  <num>             <num>   <num>
+1:        118 0.975  0.992             0.995   0.914
+2:        146 0.970  0.992             0.995   0.895
+3:        106 0.967  0.992             0.998   0.891
+4:         72 0.970  0.990             0.995   0.891
+5:        165 0.970  0.993             0.998   0.904
+6:        217 0.975  0.992             1.002   0.906
+7:        101 0.956  0.990             1.000   0.871
+8:        145 0.970  0.993             0.995   0.894
+9:        153 0.957  0.990             1.002   0.846
+discordant (DE only with reads): n = 1590 ; median baseMean (pairs model) = 9.6 
+median |apeglm LFC| of these (reads): 1.56 ; median padj with pairs: 0.057 

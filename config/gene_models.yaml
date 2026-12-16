@@ -1,0 +1,13 @@
+# Gene-model pipeline: are the predicted interactions an artefact of the PN40024 v4 gene models?
+# Every interaction of the screen is re-tested with the models of three independent annotations.
+gene_set: "PPIs/results/gene_model_audit_43genes.tsv"     # the 43 genes of the structural interaction set
+assemblies:
+  v4:        {fasta: "/path/to/reference/Vitis_vinifera.PN40024.v4.fa",  pep: "/path/to/reference/Vitis_vinifera.PN40024.v4.pep.all.fa", source: "Ensembl Plants release 56/57"}
+  t2t_gb:    {fasta: "/path/to/reference/GCA_030704535.1.fa",            pep: "/path/to/reference/GCA_030704535.1_protein.fa",           source: "T2T PN40024, GenBank (VitviT2T_, WJZ proteins)"}
+  t2t_refseq: {fasta: "/path/to/reference/GCF_030704535.1.fa",            pep: "/path/to/reference/GCF_030704535.1_protein.fa",           source: "NCBI RefSeq Gnomon on T2T (XP_/NP_)"}
+  v2_12x:    {fasta: "/path/to/reference/Vvinifera_145_Genoscope.12X.fa", pep: "/path/to/reference/Vvinifera_145_Genoscope.12X.protein.fa", source: "Phytozome v2.1 on 12X"}
+arabidopsis_pep: "/path/to/reference/TAIR10_pep_20101214"
+missing_aa: 25             # incomplete when > 25 aa of the homolog are missing; gene_model_audit.py holds the same value
+                           # at either end of the best BLASTP HSP
+minimap_preset: "asm5"     # genome alignment used to place each v4 locus on the other assemblies
+threads: 8

@@ -1,0 +1,82 @@
+Allowing parallel execution with up to 6 working processes.
+hub-anchored modules: 7299 
+
+Module kME profile (largest 12):
+         module module_size ME_var_explained median_kME pct_kME_ge09
+         <char>       <int>            <num>      <num>        <num>
+ 1:   turquoise        5499        0.5322583  0.7481167         15.2
+ 2:        blue        3896        0.5060335  0.7246903          7.2
+ 3:       brown        1651        0.4335147  0.6531602          4.1
+ 4:      yellow        1334        0.5083370  0.7264416          6.4
+ 5:       green         943        0.4330726  0.6651849          1.9
+ 6:         red         892        0.4271588  0.6586357          1.8
+ 7:       black         848        0.4354802  0.6369793          7.4
+ 8:        pink         771        0.3912420  0.6038206          2.5
+ 9:     magenta         672        0.3821120  0.5956086          1.3
+10:      purple         661        0.4240058  0.6459403          3.0
+11: greenyellow         545        0.4426702  0.6642063          1.1
+12:         tan         533        0.4674741  0.6599966         11.8
+    pct_kME_ge08 pct_kME_lt05 n_hubs_kME09
+           <num>        <num>        <int>
+ 1:         40.1         17.2          836
+ 2:         31.2         14.6          279
+ 3:         18.2         21.1           67
+ 4:         29.7         14.0           85
+ 5:         17.0         20.9           18
+ 6:         17.2         22.4           16
+ 7:         21.1         25.8           63
+ 8:         16.6         32.4           19
+ 9:         11.6         29.0            9
+10:         16.6         25.6           20
+11:         12.1         14.7            6
+12:         26.8         23.5           63
+
+Coordination, largest 6 modules:
+       module   tier     n mean_pairwise_r null_q95 condprof median_kME
+       <char> <char> <int>           <num>    <num>    <num>      <num>
+ 1: turquoise  top10    10           0.966    0.109    0.985      0.976
+ 2: turquoise  top50    50           0.948    0.026    0.982      0.968
+ 3: turquoise top100   100           0.940    0.015    0.978      0.963
+ 4: turquoise top500   500           0.901    0.009    0.963      0.943
+ 5: turquoise    all  5499           0.492    0.007    0.807      0.748
+ 6:      blue  top10    10           0.943    0.109    0.983      0.966
+ 7:      blue  top50    50           0.915    0.026    0.967      0.952
+ 8:      blue top100   100           0.898    0.015    0.962      0.945
+ 9:      blue top500   500           0.825    0.009    0.936      0.905
+10:      blue    all  3896           0.485    0.007    0.791      0.725
+11:     brown  top10    10           0.915    0.109    0.965      0.946
+12:     brown  top50    50           0.884    0.026    0.953      0.928
+13:     brown top100   100           0.850    0.015    0.939      0.911
+14:     brown top500   500           0.684    0.009    0.862      0.815
+15:     brown    all  1651           0.395    0.007    0.721      0.653
+16:    yellow  top10    10           0.925    0.109    0.969      0.961
+17:    yellow  top50    50           0.886    0.026    0.947      0.937
+18:    yellow top100   100           0.854    0.015    0.933      0.920
+19:    yellow top500   500           0.722    0.009    0.867      0.842
+20:    yellow    all  1334           0.480    0.007    0.755      0.726
+21:     green  top10    10           0.887    0.109    0.954      0.931
+22:     green  top50    50           0.815    0.026    0.931      0.893
+23:     green top100   100           0.777    0.015    0.914      0.870
+24:     green top500   500           0.589    0.009    0.828      0.761
+25:     green    all   943           0.401    0.007    0.762      0.665
+26:       red  top10    10           0.855    0.109    0.948      0.919
+27:       red  top50    50           0.796    0.026    0.922      0.888
+28:       red top100   100           0.756    0.015    0.904      0.865
+29:       red top500   500           0.572    0.009    0.826      0.751
+30:       red    all   892           0.396    0.007    0.761      0.659
+       module   tier     n mean_pairwise_r null_q95 condprof median_kME
+       <char> <char> <int>           <num>    <num>    <num>      <num>
+
+Hub-anchored modules: mean pairwise r, quantiles:
+       0%        5%       25%       50%       75%       95%      100% 
+0.6326830 0.7438612 0.7809588 0.8059880 0.8259961 0.8566743 0.9732261 
+
+LMM (uncorrected ME), modules with FDR < 0.05 per term:
+            term     N
+          <char> <int>
+1:      genotype    42
+2:          time    35
+3: genotype:time    39
+4:         batch    10
+
+Hubs (kME >= 0.9): 1842 genes in 48 modules

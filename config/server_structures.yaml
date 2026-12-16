@@ -1,0 +1,17 @@
+# Server pipeline (GPU node): AlphaFold2-Multimer screen of candidate protein pairs, with its own quality checks.
+proteome: "/path/to/reference/Vitis_vinifera.PN40024.v4.pep.all.fa"   # one protein per gene model, v4
+pairs: "PPIs/results/pair_list.tsv"            # gene_a, gene_b, set (within_module, cross_module, control_pos,
+                                               # control_neg, promiscuity_panel)
+colabfold_dir: "/path/to/localcolabfold"       # installed once with PPIs/scripts/install_colabfold.sh
+work_dir: "/path/to/scratch/af2"               # MSAs, five models per pair, scores (large; not in the repository)
+pfam: "/path/to/Pfam-A.hmm"                    # hmmscan database; the 2026 run used the January 2026 release
+af2:
+  num_models: 5
+  num_recycle: 3
+  msa_mode: "mmseqs2_uniref_env"
+pass_rules:                                    # recorded here; the scripts carry the same values                                    # the screen's definitions, reproduced in gene_models/af2_rerun_scores.py
+  single_iptm: 0.70
+  strict_iptm: 0.75
+  min_contacts: 5                              # inter-chain CA-CA < 8 A with pLDDT >= 50 in both residues
+  max_contact_pae: 10                          # contact-filtered mean PAE, or >= 50% of contacts with PAE < 10
+threads: 8

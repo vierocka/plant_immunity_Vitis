@@ -1,0 +1,86 @@
+# Gene-model pipeline: do the predicted interactions survive other annotations?
+# snakemake -s workflow/gene_models/Snakefile --configfile config/gene_models.yaml -j 4
+configfile: "config/gene_models.yaml"
+
+A = config["assemblies"]
+
+
+rule all:
+    input:
+        "PPIs/results/gene_model_audit_43genes.tsv",
+        "PPIs/results/gene_model_cross_annotation.tsv",
+        "PPIs/results/af2_rerun_best_models_scores.tsv",
+        "PPIs/results/gene_model_sheets.xlsx",
+
+
+# BLASTP of every v4 model against the Arabidopsis proteome
+rule homolog_blast:
+    input:
+        pep=A["v4"]["pep"],
+        athal=config["arabidopsis_pep"],
+    output:
+        "PPIs/results/v4_vs_arabidopsis_blastp.tsv",
+    threads: config["threads"]
+    shell:
+        "blastp -query {input.pep} -subject {input.athal} -outfmt 6 -num_threads {threads} -evalue 1e-5 "
+        "-max_target_seqs 5 > {output}"
+
+
+# Flag v4 models missing more than 25 aa at either end
+rule audit_v4_models:
+    input:
+        blast=rules.homolog_blast.output,
+    output:
+        "PPIs/results/gene_model_audit_43genes.tsv",
+    shell:
+        "python3 PPIs/scripts/gene_model_audit.py > {output}"
+
+
+# Place each v4 locus on T2T and 12X (minimap2 asm5)
+rule place_loci:
+    input:
+        v4=A["v4"]["fasta"],
+        t2t=A["t2t_gb"]["fasta"],
+        x12=A["v2_12x"]["fasta"],
+    output:
+        t2t="PPIs/results/align_v4_to_T2T.paf",
+        x12="PPIs/results/align_v4_to_12X.paf",
+    params:
+        preset=config["minimap_preset"],
+    threads: config["threads"]
+    shell:
+        "minimap2 -x {params.preset} -t {threads} {input.t2t} {input.v4} > {output.t2t} && "
+        "minimap2 -x {params.preset} -t {threads} {input.x12} {input.v4} > {output.x12}"
+
+
+# Models of three annotations per locus, same completeness rule
+rule cross_annotation:
+    input:
+        audit=rules.audit_v4_models.output,
+        paf_t2t=rules.place_loci.output.t2t,
+        paf_12x=rules.place_loci.output.x12,
+    output:
+        "PPIs/results/gene_model_cross_annotation.tsv",
+    shell:
+        "VITIS_BASE=$(dirname $PWD)/ python3 PPIs/gene_models/gene_model_cross_annotation.py {input.audit} > {output}"
+
+
+# Predict the same pairs again with the longest models
+rule af2_rerun:
+    input:
+        rules.cross_annotation.output,
+    output:
+        "PPIs/results/af2_rerun_best_models_scores.tsv",
+    shell:
+        "VITIS_BASE=$(dirname $PWD)/ python3 PPIs/gene_models/af2_rerun_scores.py > {output}"
+
+
+# Sheets 13-16 of Additional file 18 (Table S11)
+rule sheets:
+    input:
+        rules.cross_annotation.output,
+        rules.af2_rerun.output,
+    output:
+        "PPIs/results/gene_model_sheets.xlsx",
+    shell:
+        "python3 PPIs/gene_models/st10_gene_model_sheet.py && cp PPIs/results/gene_model_sheets.xlsx {output}"

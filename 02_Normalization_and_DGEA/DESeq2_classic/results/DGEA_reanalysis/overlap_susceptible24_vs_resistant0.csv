@@ -1,0 +1,73 @@
+"fit","set_A","set_B","same_direction","n_A","n_B","overlap","universe","jaccard","expected","odds_ratio","p_fisher_greater","fdr_bh"
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi up",TRUE,2743,647,288,23114,0.0928,76.8,6.538,1.44503845878435e-99,1.15603076702748e-98
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi down",FALSE,2743,313,91,23114,0.0307,37.1,3.114,1.34837477055661e-16,4.22099928174242e-16
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi up",FALSE,1352,647,36,23114,0.0183,37.8,0.947,0.647391143463509,1
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi down",TRUE,1352,313,55,23114,0.0342,18.3,3.534,2.04391292382624e-13,5.88646922061957e-13
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi up",TRUE,2158,647,209,23114,0.0805,60.4,5.023,9.25709908392551e-62,5.1270087234049e-61
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi down",FALSE,2158,313,70,23114,0.0292,29.2,2.857,3.53018764995662e-12,9.77590426141834e-12
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi up",FALSE,986,647,7,23114,0.0043,27.6,0.24,0.999999574414316,1
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi down",TRUE,986,313,67,23114,0.0544,13.4,6.485,1.91993581980832e-28,6.58263709648566e-28
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi up",TRUE,853,647,109,23114,0.0784,23.9,5.914,1.35305674791469e-41,5.41222699165877e-41
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi down",FALSE,853,313,51,23114,0.0457,11.6,5.338,3.37890024562248e-19,1.10582189856736e-18
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi up",FALSE,2100,647,64,23114,0.0239,58.8,1.102,0.253110026540374,0.467280048997613
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi down",TRUE,2100,313,51,23114,0.0216,28.4,1.971,3.04255268717778e-05,7.55392391299312e-05
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi up",TRUE,2765,2,0,24129,0,0.2,0,1,1
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi down",FALSE,2765,2,0,24129,0,0.2,0,1,1
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi up",FALSE,1359,2,0,24129,0,0.1,0,1,1
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi down",TRUE,1359,2,1,24129,7e-04,0.1,16.76,0.109474540607497,0.225204769249709
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi up",TRUE,2171,2,1,24636,5e-04,0.2,10.35,0.1684837299685,0.330767382416436
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi down",FALSE,2171,2,2,24636,9e-04,0.2,Inf,0.00776241388602217,0.0174654312435499
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi up",FALSE,988,2,0,24636,0,0.1,0,1,1
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi down",TRUE,988,2,0,24636,0,0.1,0,1,1
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi up",TRUE,856,2,1,23622,0.0012,0.1,26.611,0.0711631405623141,0.15069841530843
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi down",FALSE,856,2,1,23622,0.0012,0.1,26.611,0.0711631405623141,0.15069841530843
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi up",FALSE,2101,2,0,23622,0,0.2,0,1,1
+"main (labels; susceptible 0 hpi = A, B, C)","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi down",TRUE,2101,2,1,23622,5e-04,0.2,10.245,0.169977682630668,0.330767382416436
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi up",TRUE,1555,481,154,22610,0.0818,33.1,6.967,1.59503572791204e-62,9.57021436747222e-62
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi down",FALSE,1555,377,63,22610,0.0337,25.9,2.789,4.48762013330774e-11,1.1966987022154e-10
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi up",FALSE,840,481,29,22610,0.0224,17.9,1.686,0.0075946954839078,0.0174654312435499
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi down",TRUE,840,377,78,22610,0.0685,14,7.351,4.51251556139569e-36,1.62450560210245e-35
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi up",TRUE,1096,481,117,22610,0.0801,23.3,6.944,1.09404397472419e-49,5.25141107867611e-49
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi down",FALSE,1096,377,42,22610,0.0294,18.3,2.519,4.87024510928185e-07,1.25234874238676e-06
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi up",FALSE,521,481,14,22610,0.0142,11.1,1.278,0.222415743027051,0.42141930257757
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi down",TRUE,521,377,70,22610,0.0845,8.7,11.009,8.647757834696e-43,3.66257978881242e-42
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi up",TRUE,854,481,106,22610,0.0862,18.2,8.079,4.41926533406757e-51,2.27276502894904e-50
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi down",FALSE,854,377,28,22610,0.0233,14.2,2.079,0.000560017823178876,0.0013440427756293
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi up",FALSE,2101,481,38,22610,0.0149,44.7,0.834,0.874909477337446,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi down",TRUE,2101,377,87,22610,0.0364,35,3.011,8.76986337280879e-16,2.63095901184264e-15
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi up",TRUE,1573,0,0,23625,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi down",FALSE,1573,0,0,23625,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi up",FALSE,842,0,0,23625,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi down",TRUE,842,0,0,23625,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi up",TRUE,1108,0,0,24132,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi down",FALSE,1108,0,0,24132,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi up",FALSE,522,0,0,24132,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi down",TRUE,522,0,0,24132,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi up",TRUE,856,0,0,23625,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi down",FALSE,856,0,0,23625,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi up",FALSE,2108,0,0,23625,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = A, C","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi down",TRUE,2108,0,0,23625,0,0,0,1,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi up",TRUE,3267,952,649,21089,0.1818,147.5,14.33,4.6506509325309e-313,1.67423433571112e-311
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi down",FALSE,3267,270,18,21089,0.0051,41.8,0.386,0.999997272779888,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi up",FALSE,1489,952,15,21089,0.0062,67.2,0.203,1,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi down",TRUE,1489,270,92,21089,0.0552,19.1,7.184,3.84704933905908e-39,1.45782922322239e-38
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi up",TRUE,2867,952,612,21089,0.1908,129.4,14.27,3.01020570506892e-307,7.2244936921654e-306
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi down",FALSE,2867,270,15,21089,0.0048,36.7,0.371,0.999994972241375,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi up",FALSE,1244,952,4,21089,0.0018,56.2,0.064,1,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi down",TRUE,1244,270,132,21089,0.0955,15.9,16.943,2.95960034358357e-89,2.13091224738017e-88
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi up",TRUE,876,952,263,21089,0.1681,39.5,12.152,2.23880119248906e-149,2.30276694084589e-148
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 24 vs 0 hpi down",FALSE,876,270,11,21089,0.0097,11.2,0.98,0.569477011809045,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi up",FALSE,1227,952,19,21089,0.0088,55.4,0.319,0.999999998817504,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 24 vs 0 hpi down",TRUE,1227,270,89,21089,0.0632,15.7,8.503,2.6679227248069e-43,1.20056522616311e-42
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi up",TRUE,3267,646,494,21089,0.1445,100.1,20.704,2.73651392038013e-273,4.92572505668424e-272
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi down",FALSE,3267,430,14,21089,0.0038,66.6,0.18,1,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi up",FALSE,1489,646,6,21089,0.0028,45.6,0.12,0.999999999999996,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi down",TRUE,1489,430,196,21089,0.1138,30.4,12.542,5.46166915985742e-111,4.91550224387168e-110
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi up",TRUE,2867,646,529,21089,0.1773,87.8,34.978,0,0
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi down",FALSE,2867,430,11,21089,0.0033,58.5,0.164,1,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi up",FALSE,1244,646,4,21089,0.0021,38.1,0.096,0.999999999999939,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi down",TRUE,1244,430,244,21089,0.1706,25.4,25.777,8.60669633941542e-189,1.03280356072985e-187
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi up",TRUE,876,646,261,21089,0.207,26.8,21.846,1.1352759058589e-196,1.63479730443681e-195
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1+3 0 hpi vs susceptible 0 hpi up","susceptible 6 vs 0 hpi down",FALSE,876,430,13,21089,0.0101,17.9,0.715,0.910110863376886,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi up",FALSE,1227,646,6,21089,0.0032,37.6,0.148,0.999999999990999,1
+"sensitivity: susceptible 0 hpi reference = B only (n = 1)","Rpv12+1+3 0 hpi vs susceptible 0 hpi down","susceptible 6 vs 0 hpi down",TRUE,1227,430,148,21089,0.0981,25,9.522,5.65188043494704e-75,3.69941264832897e-74

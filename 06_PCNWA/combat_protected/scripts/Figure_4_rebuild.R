@@ -42,6 +42,7 @@ library(igraph)
 library(cowplot)
 library(scales)
 library(grid)
+cowplot::set_null_device("cairo")   # 2026-12-14: grobs measured with the Cairo device that draws them (gridtext word spacing)
 
 outdir <- "06_PCNWA/combat_protected/figures"
 
@@ -96,8 +97,9 @@ Pa <- ggraph(layoutA) +
                  nudge_y = 0, lineheight = 0.8) +
   geom_node_text(aes(label = lab, filter = name %in% modelA_differs), size = bump(3.75, 2.75) * 0.82, fontface = "bold", color = "white",
                  nudge_y = 0, lineheight = 0.8) +   # marked labels slightly smaller so they stay inside the node
-  annotate("text", x = 1.02, y = -0.12, hjust = 1, size = bump(3.4, 2.75), color = "grey20",
-           label = "‡ gene model shorter than its Arabidopsis homolog\nEdges predicted from PN40024 v4 gene models;\nnot reproduced with longer gene models (Table S10)") +   # 2026-10-22 reframing
+  annotate("richtext", x = 1.02, y = -0.12, hjust = 1, halign = 1, size = bump(3.4, 2.75), color = "grey20",
+           fill = NA, label.colour = NA, label.padding = grid::unit(0, "pt"),
+           label = "‡ gene model shorter than its *Arabidopsis* homolog<br>Edges predicted from PN40024 v4 gene models") +   # 2026-10-22 reframing; 2026-12-11 italic genus; 2026-12-15 third line dropped (VK): it carried a stale table number (S10; the comparison is Table S11) and the point is not needed in the figure
   geom_node_text(aes(label = ifelse(de0h, "$", "")), size = 6, fontface = "bold",
                  color = de_true_col, nudge_x = 0.05, nudge_y = 0.055) +
   geom_node_text(
@@ -113,10 +115,11 @@ Pa <- ggraph(layoutA) +
   
   scale_color_manual(
     values = c(upregulated = de_true_col),
-    labels = c(upregulated = "Significant Rpv12\n0 hpi upregulation"),
+    labels = c(upregulated = "Significant *Rpv12*<br>0 hpi upregulation"),   # 2026-12-11: italic genotype (markdown, this key only)
     name = NULL,
     guide = guide_legend(
       order = 1,
+      theme = theme(legend.text = ggtext::element_markdown(size = 15)),
       override.aes = list(
         label = "$",
         size = 6,
@@ -160,7 +163,7 @@ domain_box <- function(x0, x1, y, h, fill, label, txt_col = "grey10", txt_size =
 Pb1 <- ggplot() +
   # 2026-10-19 redraw (Bar et al. 2010; Liebrand et al. 2013): EIX binds both LeEIX1 and LeEIX2; only LeEIX2 signals and
   # associates with SlSOBIR1; BAK1 binds the decoy LeEIX1 (not LeEIX2); EIX induces a LeEIX1-LeEIX2 heterodimer (dashed).
-  annotate("text", x = 0.6, y = 4.4, label = "tomato", fontface = "bold.italic", size = bump(3.75, 3.2), hjust = 0) +
+  annotate("text", x = 0.6, y = 4.4, label = "tomato", fontface = "bold", size = bump(3.75, 3.2), hjust = 0) +   # 2026-12-11: common name roman
   domain_box(0.5, 1.9, 3.1, 1.15, "#fdae6b", "EIX\nxylanase\nelicitor", txt_size = bump(3, 3.2)) +
   domain_box(2.4, 3.85, 3.9, 0.9, "grey90", "LeEIX2\n(RLP)", txt_size = bump(3, 3.2)) +
   domain_box(2.4, 3.85, 1.95, 0.9, "grey90", "LeEIX1\n(RLP, decoy)", txt_size = bump(3, 3.2)) +
@@ -177,8 +180,8 @@ Pb1 <- ggplot() +
   annotate("segment", x = 3.85, xend = 4.3, y = 1.95, yend = 1.95, linewidth = 0.6) + # LeEIX1 - BAK1
   annotate("segment", x = 2.65, xend = 2.65, y = 2.4, yend = 3.45, linewidth = 0.6, linetype = "dashed") +
   annotate("text", x = 2.75, y = 2.92, label = "EIX-induced\nheterodimer", hjust = 0, size = bump(2.5, 2.7), color = "grey30", lineheight = 0.85) +
-  annotate("text", x = 5.5, y = 0.9, label = "tomato (Solanum lycopersicum)\nBar et al. 2010; Liebrand et al. 2013",
-           size = bump(3.5, 3), fontface = "italic", color = "grey40") +
+  annotate("richtext", x = 5.5, y = 0.9, label = "tomato (*Solanum lycopersicum*)", fill = NA, label.colour = NA,
+           size = bump(3.5, 3), color = "grey40") +   # 2026-12-11: binomial italic; citations dropped (cited in the legend; numbers change at renumbering)
   coord_cartesian(xlim = c(0.5, 9), ylim = c(0.3, 4.6), clip = "off") +
   theme_void(base_size = 16) +
   theme(plot.background = element_rect(fill = "#fff3e0", color = "#e6ab02"),
@@ -200,8 +203,8 @@ Pb2 <- ggplot() +
   annotate("segment", x = 3.65, xend = 4.2, y = 3, yend = 3, linewidth = 0.6) +
   annotate("segment", x = 7.0, xend = 8.15, y = 3, yend = 3, linewidth = 0.6, linetype = "dashed") +
   annotate("text", x = 7.6, y = 4.3, label = "pathogen-specific,\nelicitor-dependent\nrecruitment", size = bump(2.75, 3), color = "grey30") +
-  annotate("text", x = 5.5, y = 0.9, label = "Arabidopsis thaliana\nLiu et al. 2026",
-           size = bump(3.5, 3), fontface = "italic", color = "grey40") +
+  annotate("text", x = 5.5, y = 0.9, label = "Arabidopsis thaliana",
+           size = bump(3.5, 3), fontface = "italic", color = "grey40") +   # 2026-12-11: citation dropped (cited in the legend)
   coord_cartesian(xlim = c(0.5, 10.2), ylim = c(0.3, 4.6), clip = "off") +
   theme_void(base_size = 16) +
   theme(plot.background = element_rect(fill = "#eaf3fb", color = "#4292c6"),
@@ -268,12 +271,12 @@ Pc_net <- ggraph(layoutC) +
   )
 
 Pc_text <- ggplot() +
-  annotate("text", x = 0, y = 3, hjust = 0, vjust = 1, lineheight = 1.5, size = bump(4, 3),
-           label = paste0(
-             "SAG101-I = Vitvi05g00062\n SAG101-II = Vitvi14g03030\n SAG101-III = Vitvi14g03031\n",
-             "SAG101-IV = Vitvi14g03032\nSAG101-V = Vitvi14g04642\n",
-             "† SAG101-like divergent paralog:\n retains the Lipase_3 domain only\n lacks EDS1_EP\n",
-             "‡ gene model shorter than its\n Arabidopsis homolog")) +
+  annotate("richtext", x = 0, y = 3, hjust = 0, vjust = 1, lineheight = 1.5, size = bump(4, 3), fill = NA, label.colour = NA,
+           label = paste0(   # 2026-12-11: continuation lines indented by an invisible copy of the symbol (gridtext drops leading spaces); italic genus
+             "SAG101-I = Vitvi05g00062<br>SAG101-II = Vitvi14g03030<br>SAG101-III = Vitvi14g03031<br>",
+             "SAG101-IV = Vitvi14g03032<br>SAG101-V = Vitvi14g04642<br>",
+             "† SAG101-like divergent paralog:<br><span style='color:white'>\u2020</span> retains the Lipase_3 domain only<br><span style='color:white'>\u2020</span> lacks EDS1_EP<br>",
+             "‡ gene model shorter than its<br><span style='color:white'>\u2021</span> *Arabidopsis* homolog")) +
   coord_cartesian(xlim = c(0, 1), ylim = c(-0.4, 3.2), clip = "off") +
   theme_void()
 
@@ -302,13 +305,13 @@ nD <- nrow(domD)
 row_yD <- c(4.2, 2.8, 1.6)
 
 Pd <- ggplot(domD) +
-  annotate("text", x = col_xD[1], y = row_yD, label = domD$category, hjust = 0, lineheight = 1.05, size = bump(3, 6), fontface = "italic") +
+  annotate("text", x = col_xD[1], y = row_yD, label = domD$category, hjust = 0, lineheight = 1.05, size = bump(3, 6)) +   # 2026-12-11: domains roman
   annotate("text", x = col_xD[2], y = row_yD, label = domD$n, hjust = 0.5, size = bump(3, 6), fontface = "bold") +
   annotate("text", x = col_xD[3], y = row_yD, label = domD$genes, hjust = 0, vjust = 0.5, lineheight = 1.1, size = bump(3, 6)) +
-  annotate("text", x = col_xD, y = 5.4, label = c("Domain category (Pfam models)", "Genes", "Genes carrying it"),
+  annotate("text", x = col_xD, y = 5.4, label = c("Domain category (Pfam models)", "Proteins", "Proteins carrying it"),   # 2026-12-11 VK: proteins
            hjust = c(0, 0.5, 0), size = bump(3, 6), fontface = "bold") +
   geom_hline(yintercept = 5.05, linewidth = 0.5, color = "grey30") +
-  labs(title = "Pfam domains of the 17 genes in panels A and C") +
+  labs(title = "Pfam domains of the 17 proteins in panels A and C") +
   coord_cartesian(xlim = c(0.5, 19), ylim = c(0.2, 5.9), clip = "off") +
   theme_void(base_size = 18) +
   theme(
@@ -337,10 +340,10 @@ domE <- data.frame(  # 2026-10-15: third row = pre-specified TF negative-control
 col_x <- c(0, 2.6, 4.1, 5.4)
 n <- nrow(domE)
 Pe <- ggplot(domE) +
-  annotate("text", x = col_x[1], y = c(3.3,2.5,1.8), label = domE$query, hjust = 0, size = bump(3.75, 2.75), fontface = "italic") +
+  annotate("text", x = col_x[1], y = c(3.3,2.5,1.8), label = domE$query, hjust = 0, size = bump(3.75, 2.75)) +   # 2026-12-11: query proteins roman
   annotate("text", x = col_x[2], y = c(3.3,2.5,1.8), label = domE$tested, hjust = 0.1, size = bump(3.75, 2.75)) +
   annotate("text", x = col_x[3], y = c(3.3,2.5,1.8), label = domE$passed, hjust = 0.1, size = bump(3.75, 2.75)) +
-  annotate("text", x = col_x[4], y = c(3.3,2.5,1.8), label = domE$pct, hjust = 0.1, size = bump(3.75, 2.75), fontface = "bold") +
+  annotate("text", x = col_x[4], y = c(3.3,2.5,1.8), label = domE$pct, hjust = 0.1, size = bump(3.75, 2.75)) +   # 2026-12-11: plain like the other columns
   annotate("text", x = col_x, y = n + 0.9, label = c("Query","Tested","Passed","Pass rate"),
            hjust = c(0,0.5,0.5,0.5), size = bump(3.75, 2.75), fontface = "bold") +
   geom_hline(yintercept = n + 0.65, linewidth = 0.5, color = "grey30") +
@@ -368,8 +371,8 @@ combined <- plot_grid(
   labels = c("", "C", ""), label_size = 18
 ) + theme(plot.background = element_rect(fill = "white", color = NA))
 
-ggsave(file.path(outdir, "Figure_4_rebuild.png"), combined, width = 42, height = 36, units = "cm", dpi = 300)
-ggsave(file.path(outdir, "Figure_4_rebuild.tiff"), combined, width = 42, height = 36, units = "cm", dpi = 600, compression = "lzw")
+ggsave(file.path(outdir, "Figure_4_rebuild.png"), combined, width = 42, height = 36, units = "cm", dpi = 300, device = grDevices::png, type = "cairo")   # 2026-12-11: Cairo device, Nimbus Sans in PNG and PDF alike
+ggsave(file.path(outdir, "Figure_4_rebuild.tiff"), combined, width = 42, height = 36, units = "cm", dpi = 600, compression = "lzw", device = grDevices::tiff, type = "cairo")   # 2026-12-11: Cairo device, Nimbus Sans in PNG and PDF alike
 cairo_pdf(file.path(outdir, "Figure_4_rebuild.pdf"), width = 42/2.54, height = 36/2.54)
 print(combined)
 dev.off()

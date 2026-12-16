@@ -1,0 +1,99 @@
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+overlap 12h: 7 (same dir 0); overlap 24h: 29 (same dir 7); not in 26,169: 0 of 97
+        family                     set           direction n_set n_universe
+        <char>                  <char>              <char> <int>      <int>
+ 1:       chit    path_inoc12_v_mock12                 all    19      21998
+ 2:       chit    path_inoc12_v_mock12                  up    19      21998
+ 3:       chit    path_inoc12_v_mock12                down     0      21998
+ 4:       chit    path_inoc24_v_mock24                 all    78      17375
+ 5:       chit    path_inoc24_v_mock24                  up    32      17375
+ 6:       chit    path_inoc24_v_mock24                down    46      17375
+ 7:       chit mocktime_mock12_v_mock0                 all  2636      22007
+ 8:       chit mocktime_mock12_v_mock0                  up  1073      22007
+ 9:       chit mocktime_mock12_v_mock0                down  1563      22007
+10:       chit mocktime_mock24_v_mock0                 all  1554      22037
+11:       chit mocktime_mock24_v_mock0                  up   723      22037
+12:       chit mocktime_mock24_v_mock0                down   831      22037
+13: own_x_chit         own6v0_x_path12                 all     7      21442
+14: own_x_chit         own6v0_x_path12      same_direction     0      21442
+15: own_x_chit         own6v0_x_path12   same_direction_up     0      21442
+16: own_x_chit         own6v0_x_path12 same_direction_down     0      21442
+17: own_x_chit        own24v0_x_path24                 all    29      17298
+18: own_x_chit        own24v0_x_path24      same_direction     7      17298
+19: own_x_chit        own24v0_x_path24   same_direction_up     2      17298
+20: own_x_chit        own24v0_x_path24 same_direction_down     5      17298
+21: own_x_chit         own6v0_x_mock12                 all   798      21465
+22: own_x_chit         own6v0_x_mock12      same_direction   555      21465
+23: own_x_chit         own6v0_x_mock12   same_direction_up   153      21465
+24: own_x_chit         own6v0_x_mock12 same_direction_down   402      21465
+25: own_x_chit        own24v0_x_mock24                 all   277      21636
+26: own_x_chit        own24v0_x_mock24      same_direction   199      21636
+27: own_x_chit        own24v0_x_mock24   same_direction_up    49      21636
+28: own_x_chit        own24v0_x_mock24 same_direction_down   150      21636
+        family                     set           direction n_set n_universe
+        <char>                  <char>              <char> <int>      <int>
+markers without a Vitis gene (closest-homolog map): CCA1, RVE2, RVE4, PRR9, PRR3, CDF1, CHE, BOA, LOX4, AOC1, AOC2, AOC3, JAZ2, JAZ5, JAZ6, JAZ7, JAZ9, VSP2, ZAT12, RAP2.6, ERF104, TCH2_CML24, TCH3_CML12, PEPR2, PROPEP1, PROPEP2, PROPEP3, DORN1, DIN2, DIN11, bZIP1, bZIP11, TPS8, SAG13, ORE1, SUS1, HRE1, PCO1, AlaAT1, PR5, BIK1, CBP60g, ICS1, PBS3, FRK1, CYP81F2, MYB51, PDF1.2 
+Key: <panel>
+                panel chit_inoc12v12 chit_inoc24v24 chit_mock12v0 chit_mock24v0
+               <char>          <num>          <num>         <num>         <num>
+1:            CHS_STS              0          -0.11         -0.35          0.24
+2:       DAMP_related              0           0.01         -0.58         -0.11
+3:      basal_defence              0           0.00         -0.28         -0.02
+4:              clock              0           0.02          0.09          0.12
+5:      hypoxia_water              0           0.00          0.52          0.03
+6:         senescence              0           0.05          0.44          0.20
+7:    starvation_dark              0           0.01          0.52          0.14
+8: touch_rapid_stress              0           0.01         -1.20         -1.45
+9:           wound_JA              0          -0.05         -0.10         -0.02
+   own_Rpv12_24v0 own_Rpv12_6v0
+            <num>         <num>
+1:          -0.09         -0.86
+2:          -0.35         -0.47
+3:          -0.26         -0.62
+4:           0.07          0.49
+5:          -0.16         -0.25
+6:          -0.01          0.55
+7:           0.06          0.04
+8:           0.02          0.15
+9:          -0.15         -0.18
+                 panel            own          chit n_genes_moving same_sign
+                <char>         <char>        <char>          <int>     <int>
+ 1:      basal_defence  own_Rpv12_6v0 chit_mock12v0             52        37
+ 2:      basal_defence own_Rpv12_24v0 chit_mock24v0             37        19
+ 3:            CHS_STS  own_Rpv12_6v0 chit_mock12v0             10         9
+ 4:            CHS_STS own_Rpv12_24v0 chit_mock24v0              5         0
+ 5:              clock  own_Rpv12_6v0 chit_mock12v0             18        14
+ 6:              clock own_Rpv12_24v0 chit_mock24v0              9         1
+ 7:       DAMP_related  own_Rpv12_6v0 chit_mock12v0             27        21
+ 8:       DAMP_related own_Rpv12_24v0 chit_mock24v0             16        12
+ 9:      hypoxia_water  own_Rpv12_6v0 chit_mock12v0             16         7
+10:      hypoxia_water own_Rpv12_24v0 chit_mock24v0              9         4
+11:         senescence  own_Rpv12_6v0 chit_mock12v0              7         5
+12:         senescence own_Rpv12_24v0 chit_mock24v0              3         3
+13:    starvation_dark  own_Rpv12_6v0 chit_mock12v0              8         4
+14:    starvation_dark own_Rpv12_24v0 chit_mock24v0              7         5
+15: touch_rapid_stress  own_Rpv12_6v0 chit_mock12v0             25         8
+16: touch_rapid_stress own_Rpv12_24v0 chit_mock24v0             26         8
+17:           wound_JA  own_Rpv12_6v0 chit_mock12v0             33        18
+18:           wound_JA own_Rpv12_24v0 chit_mock24v0             20        12
+    spearman_all
+           <num>
+ 1:         0.17
+ 2:         0.12
+ 3:         0.26
+ 4:        -0.47
+ 5:         0.48
+ 6:        -0.41
+ 7:         0.12
+ 8:         0.37
+ 9:         0.14
+10:         0.17
+11:         0.50
+12:         0.86
+13:        -0.10
+14:         0.13
+15:        -0.13
+16:        -0.20
+17:        -0.04
+18:         0.09

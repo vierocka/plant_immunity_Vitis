@@ -1,0 +1,212 @@
+# Local pipeline: count matrix to QC, DESeq2, expression distance, network, ontologies.
+# snakemake -s workflow/local_analysis/Snakefile --configfile config/local_analysis.yaml -j 4
+configfile: "config/local_analysis.yaml"
+
+CNT = config["counts"]
+MD = config["metadata"]
+
+
+rule all:
+    input:
+        "01_QC_and_Filtering/Batch_effects/Batch_test_combined.pdf",
+        "01_QC_and_Filtering/Batch_effects/results/heteroscedasticity_summary_protected.csv",
+        "01_QC_and_Filtering/mapping_rate_by_genotype/mapping_rate_by_genotype.log",
+        "01_QC_and_Filtering/low_count_filter_check/low_count_filter_check.log",
+        "02_Normalization_and_DGEA/DESeq2_classic/results/DE_deseq2_NB_BE_model_9459genes.csv",
+        "02_Normalization_and_DGEA/DESeq2_classic/figures/Figure_2_PanelD_volcano_grid.pdf",
+        "02_Normalization_and_DGEA/DESeq2_classic/figures/Figure_2_PanelB_PC1_PC2_PC3_PC4_PROTECTED.pdf",
+        "02_Normalization_and_DGEA/DESeq2_classic/results/DGEA_reanalysis/reference_time_retention_summary.csv",
+        "03_AED/analysis/combat_protected/tables/AED_gene_concentration_extended_combined.csv",
+        "05_transcriptional_dynamics/canonical_DESeq2/scripts/DEGs_counts_global_tests_current_data.log",
+        "06_PCNWA/combat_protected/results/hub_genes_top1pct_6600modules_r0.8077_FDR.csv",
+        "06_PCNWA/string-db/results/network_robustness_summary.csv",
+        "06_PCNWA/combat_protected/figures/Figure_4_rebuild.pdf",
+        "06_PCNWA/combat_protected/figures/Figure_5_zscore_composite.pdf",
+        "08_GO_enrichment/results/figure_GSEA_dotplot/source_data.csv",
+
+
+# Read retention and mapping statistics against sequencing batch (Figure S1)
+rule batch_tests:
+    input:
+        overview="01_QC_and_Filtering/Batch_effects/reads_overview.csv",
+    output:
+        "01_QC_and_Filtering/Batch_effects/Batch_test_combined.pdf",
+    shell:
+        "Rscript 01_QC_and_Filtering/Batch_effects/read_checks.R && "
+        "Rscript 01_QC_and_Filtering/Batch_effects/Batch_test_combined_v2.R"
+
+
+# Seven normalization/correction combinations and their mean-variance relation
+rule normalization_comparison:
+    input:
+        counts=CNT,
+        metadata=MD,
+    output:
+        "01_QC_and_Filtering/Batch_effects/results/heteroscedasticity_summary_protected.csv",
+    shell:
+        "Rscript 02_Normalization_and_DGEA/DESeq2_classic/scripts/Heteroscedasticity_check.R"
+
+
+# R1.6: quasibinomial GLM of mapping efficiency by genotype
+rule mapping_rate_by_genotype:
+    input:
+        "01_QC_and_Filtering/counts/mapping_statistics.tsv",
+    output:
+        "01_QC_and_Filtering/mapping_rate_by_genotype/mapping_rate_by_genotype.log",
+    shell:
+        "Rscript 01_QC_and_Filtering/mapping_rate_by_genotype/mapping_rate_by_genotype.R > {output} 2>&1"
+
+
+# Sensitivity of the DE results to the low-count filter
+rule low_count_filter_check:
+    input:
+        counts=CNT,
+    output:
+        "01_QC_and_Filtering/low_count_filter_check/low_count_filter_check.log",
+    shell:
+        "Rscript 01_QC_and_Filtering/low_count_filter_check/low_count_filter_check.R > {output} 2>&1"
+
+
+# DESeq2 ~ batch + condition, Wald, BH, apeglm-shrunken log2FC
+rule deseq2:
+    input:
+        counts=CNT,
+        metadata=MD,
+    output:
+        "02_Normalization_and_DGEA/DESeq2_classic/results/DE_deseq2_NB_BE_model_9459genes.csv",
+    params:
+        alpha=config["alpha"],
+        lfc=config["lfc_threshold"],
+    threads: config["threads"]
+    shell:
+        "Rscript 02_Normalization_and_DGEA/DESeq2_classic/scripts/DGEA_check_mod.R"
+
+
+# Figure 2: nine volcano panels against the control, same time point
+rule volcano_figure:
+    input:
+        rules.deseq2.output,
+    output:
+        "02_Normalization_and_DGEA/DESeq2_classic/figures/Figure_2_PanelD_volcano_grid.pdf",
+    shell:
+        "Rscript 02_Normalization_and_DGEA/DESeq2_classic/scripts/Figure_2_PanelD_volcano_grid.R"
+
+
+# PCA of the protected rlog matrix, contributions and their enrichment
+rule pca_protected:
+    input:
+        counts=CNT,
+        metadata=MD,
+    output:
+        "02_Normalization_and_DGEA/DESeq2_classic/figures/Figure_2_PanelB_PC1_PC2_PC3_PC4_PROTECTED.pdf",
+    shell:
+        "Rscript 02_Normalization_and_DGEA/DESeq2_classic/scripts/PCA_protected_ComBat.R && "
+        "Rscript 02_Normalization_and_DGEA/DESeq2_classic/scripts/PCA_revision_contributions_associations.R"
+
+
+# Resistant-genotype pairs and later reference time points
+rule pairwise_and_reference_time:
+    input:
+        rules.deseq2.output,
+    output:
+        "02_Normalization_and_DGEA/DESeq2_classic/results/DGEA_reanalysis/reference_time_retention_summary.csv",
+    shell:
+        "Rscript 02_Normalization_and_DGEA/DESeq2_classic/scripts/DGEA_resistant_pairwise.R && "
+        "Rscript 02_Normalization_and_DGEA/DESeq2_classic/scripts/reference_time_retention.R"
+
+
+# Genome-wide expression distance, noise control, gene concentration
+rule expression_distance:
+    input:
+        counts=CNT,
+        metadata=MD,
+    output:
+        "03_AED/analysis/combat_protected/tables/AED_gene_concentration_extended_combined.csv",
+    shell:
+        "Rscript 03_AED/analysis/combat_protected/scripts/AED_recompute_protected_null.R && "
+        "Rscript 03_AED/analysis/combat_protected/scripts/AED_gene_concentration_extended_cross_genotype.R"
+
+
+# DEG-count models A-F and temporal classification of DE genes
+rule temporal_patterns:
+    input:
+        rules.deseq2.output,
+    output:
+        "05_transcriptional_dynamics/canonical_DESeq2/scripts/DEGs_counts_global_tests_current_data.log",
+    shell:
+        "Rscript 05_transcriptional_dynamics/canonical_DESeq2/scripts/recompute_from_canonical_DESeq2.R && "
+        "Rscript 05_transcriptional_dynamics/canonical_DESeq2/scripts/DEGs_counts_global_tests_current_data.R "
+        "> {output} 2>&1"
+
+
+# Correlation network at the data-driven threshold, modules, hub genes
+rule network:
+    input:
+        counts=CNT,
+        de=rules.deseq2.output,
+    output:
+        hubs="06_PCNWA/combat_protected/results/hub_genes_top1pct_6600modules_r0.8077_FDR.csv",
+    params:
+        r=config["r_cutoff"],
+    threads: config["threads"]
+    shell:
+        "Rscript 06_PCNWA/combat_protected/scripts/GCNA_rebuild_9459panel_FDR_datadriven_rcutoff.R && "
+        "Rscript 06_PCNWA/combat_protected/scripts/hub_genes_6600_r0.8077_FDR.R && "
+        "Rscript 06_PCNWA/combat_protected/scripts/network_density_recompute_r0.8077.R"
+
+
+# Threshold robustness, STRING support, classical WGCNA comparison
+rule network_robustness:
+    input:
+        rules.network.output.hubs,
+    output:
+        "06_PCNWA/string-db/results/network_robustness_summary.csv",
+    params:
+        power=config["wgcna_power"],
+    shell:
+        "Rscript 06_PCNWA/string-db/scripts/SF6_network_robustness_rebuild.R && "
+        "Rscript 06_PCNWA/WGCNA/scripts/WGCNA_classical_comparison_protected.R && "
+        "Rscript 06_PCNWA/WGCNA/scripts/WGCNA_hubs_traits_coherence.R && "
+        "Rscript 06_PCNWA/WGCNA/scripts/WGCNA_pattern_agreement.R"
+
+
+# Figure 3 structural panel and Figure 5 of the 18 genes
+rule figures_3_and_5:
+    input:
+        rules.network.output.hubs,
+    output:
+        fig3="06_PCNWA/combat_protected/figures/Figure_4_rebuild.pdf",
+        fig5="06_PCNWA/combat_protected/figures/Figure_5_zscore_composite.pdf",
+    shell:
+        "Rscript 06_PCNWA/combat_protected/scripts/Figure_4_rebuild.R && "
+        "Rscript 06_PCNWA/combat_protected/scripts/Figure_5A_zscore_heatmap.R && "
+        "Rscript 06_PCNWA/combat_protected/scripts/Figure_5_zscore_composite.R"
+
+
+# GO annotation from Arabidopsis homologs and from STRING
+rule go_annotations:
+    input:
+        homologs=config["homologs"],
+    output:
+        "08_GO_enrichment/results/annotations/gene2GO_BP_STRING_Vitis.tsv",
+    shell:
+        "Rscript 08_GO_enrichment/scripts/01_build_GO_annotations.R"
+
+
+# topGO, fgsea, KEGG, STRING, with robustness and batch checks
+rule enrichment:
+    input:
+        rules.go_annotations.output,
+        rules.deseq2.output,
+    output:
+        "08_GO_enrichment/results/figure_GSEA_dotplot/source_data.csv",
+    threads: config["threads"]
+    shell:
+        "Rscript 08_GO_enrichment/scripts/02_topGO_enrichment.R && "
+        "Rscript 08_GO_enrichment/scripts/03_paralog_collapse_sensitivity.R && "
+        "Rscript 08_GO_enrichment/scripts/04_STRING_API_enrichment.R && "
+        "Rscript 08_GO_enrichment/scripts/05_KEGG_enrichment.R && "
+        "Rscript 08_GO_enrichment/scripts/06_GSEA_fgsea.R && "
+        "Rscript 08_GO_enrichment/scripts/07_term_robustness_few_genes.R && "
+        "Rscript 08_GO_enrichment/scripts/12b_batch_check_plotted_terms.R && "
+        "Rscript 08_GO_enrichment/scripts/12_figure_GSEA_dotplot.R"

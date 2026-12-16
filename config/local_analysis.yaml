@@ -1,0 +1,10 @@
+# Local pipeline: count matrix -> QC and batch assessment, DESeq2, expression distance, network, enrichment.
+counts: "data_files/RawCounts.csv"                 # 26,169 genes x 36 libraries (server pipeline output)
+metadata: "data_files/sample_metadata.csv"         # sample_id, genotype, time, batch
+homologs: "data_files/26169genes_with_AthalHomologs_allIDs_exprPatterns_TAIR10ids.csv"
+alpha: 0.05              # Benjamini-Hochberg level for the DE rule
+lfc_threshold: 1         # |apeglm-shrunken log2FC| used together with alpha to select DEGs (a selection rule,
+                         # not a formal test of the fold change; a formal test needs lfcThreshold / s-values)
+r_cutoff: 0.8077         # data-driven Pearson threshold of the co-transcriptional network (FDR-based)
+wgcna_power: 8           # soft-thresholding power of the classical WGCNA comparison
+threads: 10

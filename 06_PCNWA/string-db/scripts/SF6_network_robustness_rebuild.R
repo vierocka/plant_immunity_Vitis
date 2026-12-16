@@ -64,7 +64,7 @@ panelA <- ggplot(bin_df30, aes(x = mid, y = count)) +
   geom_col(width = coarse_width * 0.95, fill = "grey55", color = NA) +
   geom_vline(xintercept = r_cutoff, color = "#D55E00", linewidth = 1, linetype = "dashed") +
   annotate("text", x = r_cutoff - 0.05, y = max(bin_df30$count) * 0.85,
-           label = "Pearson corr. coef.\n> 0.8077", hjust = 1, size = 3.6,
+           label = "Pearson corr. coef.\n\u2265 0.8077", hjust = 1, size = 3.6,
            fontface = "bold", color = "#D55E00") +
   annotate("segment", x = r_cutoff - 0.05, xend = r_cutoff - 0.01,
            y = max(bin_df30$count) * 0.7, yend = max(bin_df30$count) * 0.7,
@@ -90,7 +90,7 @@ panelB <- ggplot(sizeB, aes(x = module_size, color = r, fill = r)) +
   scale_x_log10(breaks = 10^(0:4), labels = log10_exp_labels) +
   scale_color_manual(values = pal_thr, labels = n_lab, name = "Threshold") +
   scale_fill_manual(values = pal_thr, labels = n_lab, name = "Threshold") +
-  labs(x = "log10(Module size, genes)", y = "Number of modules") +
+  labs(x = expression(log[10] * "(Module size, genes)"), y = "Number of modules") +
   theme_bw(base_size = 13) +
   theme(legend.position = c(0.25, 0.86), legend.background = element_rect(fill = alpha("white", 0.7)))
 
@@ -126,7 +126,7 @@ biggest <- sort(tab_real, decreasing = TRUE)[1:3]
 panelD <- ggplot(sizesD, aes(x = size)) +
   geom_histogram(bins = 25, fill = "#6a51a3", color = "white") +
   scale_x_log10(breaks = 10^(0:4), labels = log10_exp_labels) +
-  labs(x = "log10(WGCNA module size, genes)", y = "Number of modules") +
+  labs(x = expression(log[10] * "(WGCNA module size, genes)"), y = "Number of modules") +
   theme_bw(base_size = 13)
 
 message("Panel D for the record (moved out of the plot, into the caption): ",
@@ -137,6 +137,7 @@ message("Panel D for the record (moved out of the plot, into the caption): ",
 combined <- (panelA | panelB) / (panelC | panelD) +
   plot_annotation(tag_levels = "A") &
   theme(plot.tag = element_text(face = "bold", size = 14))
-ggsave(file.path(outdir, "Additional_file_15_FigureS7.png"), combined, width = 34, height = 28, units = "cm", dpi = 300)
-ggsave(file.path(outdir, "Additional_file_15_FigureS7.pdf"), combined, width = 34, height = 28, units = "cm")
+# 2026-12-11: Cairo devices (Nimbus Sans in PNG and PDF alike; unicode \u2265 rendered); ">" -> "\u2265" (networks use r >= cutoff); log10 subscript
+ggsave(file.path(outdir, "Additional_file_15_FigureS7.png"), combined, width = 34, height = 28, units = "cm", dpi = 300, device = grDevices::png, type = "cairo")
+ggsave(file.path(outdir, "Additional_file_15_FigureS7.pdf"), combined, width = 34, height = 28, units = "cm", device = cairo_pdf)
 message("Done.")

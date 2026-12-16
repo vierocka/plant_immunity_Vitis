@@ -515,11 +515,14 @@ sf5 <- function() {
     fc  <- if (r == 1) "grey75" else if (r == 2) fill1[j] else "white"
     grid.rect(x[j], y[r + 1], w[j] / sum(w), h[r], just = c("left", "bottom"), gp = gpar(fill = fc, lwd = 1.5))
     left <- r > 1 && j > 1
-    grid.text(lab, if (left) x[j] + 0.008 else x[j] + w[j] / sum(w) / 2, y[r + 1] + h[r] / 2, just = if (left) "left" else "centre",
-              gp = gpar(fontsize = if (r == 1) 12.5 else if (j == 1 || r == 3) 9.5 else 12, fontface = if (r == 1) "bold" else "plain", lineheight = 1.05))
+    # 2026-12-11: genotype names italic (gridtext markdown); the rest of each label unchanged
+    lab_md <- gsub("\n", "<br>", gsub("(Rpv12(\\+1)?(\\+3)?)", "*\\1*", lab))
+    grid.draw(gridtext::richtext_grob(lab_md, x = if (left) x[j] + 0.008 else x[j] + w[j] / sum(w) / 2, y = y[r + 1] + h[r] / 2,
+              hjust = if (left) 0 else 0.5, vjust = 0.5, halign = if (left) 0 else 0.5,
+              gp = gpar(fontsize = if (r == 1) 12.5 else if (j == 1 || r == 3) 9.5 else 12, fontface = if (r == 1) "bold" else "plain", lineheight = 1.05)))
   }
   grid.lines(c(0, 1), y[2], gp = gpar(lwd = 3)) }
-ragg::agg_png(file.path(sf5_dir, "Additional_file_11_FigureS5.png"), width = 3100, height = 1050, res = 300); sf5(); invisible(dev.off())
+png(file.path(sf5_dir, "Additional_file_11_FigureS5.png"), width = 3100, height = 1050, res = 300, type = "cairo"); sf5(); invisible(dev.off())   # 2026-12-11: Cairo, Nimbus Sans as the PDF
 cairo_pdf(file.path(sf5_dir, "Additional_file_11_FigureS5.pdf"), width = 3100 / 300, height = 1050 / 300); sf5(); invisible(dev.off())
 
 # 2026-10-16: BMC file names = Additional files (old Supplementary numbering mapped in BMC_PlantBiology/citation_changes.txt)

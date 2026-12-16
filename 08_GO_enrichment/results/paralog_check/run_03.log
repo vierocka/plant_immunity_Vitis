@@ -1,0 +1,465 @@
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+        gene_set       source genes units genes_per_unit_mean
+          <char>       <char> <int> <int>               <num>
+1: all_expressed     TAIR_GAF 16215  9383               1.728
+2:          DEGs     TAIR_GAF  5853  3534               1.656
+3: all_expressed STRING_Athal 17304 10091               1.715
+4:          DEGs STRING_Athal  6315  3828               1.650
+5: all_expressed STRING_Vitis 20819 17340               1.201
+6:          DEGs STRING_Vitis  7526  6475               1.162
+   units_with_2plus_genes genes_in_shared_units max_genes_per_unit
+                    <int>                 <int>              <int>
+1:                   3109                  9941                206
+2:                    973                  3292                147
+3:                   3325                 10538                206
+4:                   1054                  3541                147
+5:                   2329                  5808                 17
+6:                    696                  1747                 13
+189 unit-level runs on 6 cores
+Key: <source, family, set, direction>
+           source family                        set    direction n_FDR05_gene
+           <char> <char>                     <char>       <char>        <int>
+  1: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi          all          142
+  2: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi  up_in_first          182
+  3: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi up_in_second           21
+  4: STRING_Athal   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi          all           30
+  5: STRING_Athal   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi  up_in_first           28
+  6: STRING_Athal   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi up_in_second           27
+  7: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi          all           29
+  8: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi  up_in_first           39
+  9: STRING_Athal   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi up_in_second           20
+ 10: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_0hpi          all          181
+ 11: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_0hpi  up_in_first          167
+ 12: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_0hpi up_in_second           63
+ 13: STRING_Athal   RvsR   Rpv12_vs_Rpv12+1+3_24hpi          all           55
+ 14: STRING_Athal   RvsR   Rpv12_vs_Rpv12+1+3_24hpi  up_in_first           62
+ 15: STRING_Athal   RvsR   Rpv12_vs_Rpv12+1+3_24hpi up_in_second           83
+ 16: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_6hpi          all           44
+ 17: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_6hpi  up_in_first           53
+ 18: STRING_Athal   RvsR    Rpv12_vs_Rpv12+1+3_6hpi up_in_second           12
+ 19: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_0hpi          all           91
+ 20: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_0hpi  up_in_first           41
+ 21: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_0hpi up_in_second           90
+ 22: STRING_Athal   RvsR     Rpv12_vs_Rpv12+1_24hpi          all           46
+ 23: STRING_Athal   RvsR     Rpv12_vs_Rpv12+1_24hpi  up_in_first           28
+ 24: STRING_Athal   RvsR     Rpv12_vs_Rpv12+1_24hpi up_in_second           44
+ 25: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_6hpi          all           21
+ 26: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_6hpi  up_in_first           24
+ 27: STRING_Athal   RvsR      Rpv12_vs_Rpv12+1_6hpi up_in_second            9
+ 28: STRING_Athal  allDE              all_9459_DEGs          all          225
+ 29: STRING_Athal  group                    Group_I          all           21
+ 30: STRING_Athal  group                   Group_II          all           11
+ 31: STRING_Athal  group                  Group_III          all            0
+ 32: STRING_Athal  group                   Group_IV          all           31
+ 33: STRING_Athal  group                   Group_VI          all          160
+ 34: STRING_Athal  group                   Group_Va          all            1
+ 35: STRING_Athal  group                   Group_Vb          all           34
+ 36: STRING_Athal  group                   Group_Vc          all            3
+ 37: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_0hpi          all           78
+ 38: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_0hpi         down           56
+ 39: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_0hpi           up           42
+ 40: STRING_Athal vsSusc    Rpv12+1+3_vs_Susc_24hpi          all          119
+ 41: STRING_Athal vsSusc    Rpv12+1+3_vs_Susc_24hpi         down          105
+ 42: STRING_Athal vsSusc    Rpv12+1+3_vs_Susc_24hpi           up           19
+ 43: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_6hpi          all          101
+ 44: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_6hpi         down           85
+ 45: STRING_Athal vsSusc     Rpv12+1+3_vs_Susc_6hpi           up           41
+ 46: STRING_Athal vsSusc       Rpv12+1_vs_Susc_0hpi          all           87
+ 47: STRING_Athal vsSusc       Rpv12+1_vs_Susc_0hpi         down            8
+ 48: STRING_Athal vsSusc       Rpv12+1_vs_Susc_0hpi           up          124
+ 49: STRING_Athal vsSusc      Rpv12+1_vs_Susc_24hpi          all          124
+ 50: STRING_Athal vsSusc      Rpv12+1_vs_Susc_24hpi         down          106
+ 51: STRING_Athal vsSusc      Rpv12+1_vs_Susc_24hpi           up           37
+ 52: STRING_Athal vsSusc       Rpv12+1_vs_Susc_6hpi          all           39
+ 53: STRING_Athal vsSusc       Rpv12+1_vs_Susc_6hpi         down            9
+ 54: STRING_Athal vsSusc       Rpv12+1_vs_Susc_6hpi           up           47
+ 55: STRING_Athal vsSusc         Rpv12_vs_Susc_0hpi          all          126
+ 56: STRING_Athal vsSusc         Rpv12_vs_Susc_0hpi         down           44
+ 57: STRING_Athal vsSusc         Rpv12_vs_Susc_0hpi           up          120
+ 58: STRING_Athal vsSusc        Rpv12_vs_Susc_24hpi          all          142
+ 59: STRING_Athal vsSusc        Rpv12_vs_Susc_24hpi         down          142
+ 60: STRING_Athal vsSusc        Rpv12_vs_Susc_24hpi           up           12
+ 61: STRING_Athal vsSusc         Rpv12_vs_Susc_6hpi          all           24
+ 62: STRING_Athal vsSusc         Rpv12_vs_Susc_6hpi         down           24
+ 63: STRING_Athal vsSusc         Rpv12_vs_Susc_6hpi           up           28
+ 64: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi          all           95
+ 65: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi  up_in_first           95
+ 66: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi up_in_second           34
+ 67: STRING_Vitis   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi          all           28
+ 68: STRING_Vitis   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi  up_in_first           17
+ 69: STRING_Vitis   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi up_in_second           24
+ 70: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi          all           29
+ 71: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi  up_in_first           21
+ 72: STRING_Vitis   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi up_in_second            7
+ 73: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_0hpi          all          127
+ 74: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_0hpi  up_in_first          111
+ 75: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_0hpi up_in_second           54
+ 76: STRING_Vitis   RvsR   Rpv12_vs_Rpv12+1+3_24hpi          all           42
+ 77: STRING_Vitis   RvsR   Rpv12_vs_Rpv12+1+3_24hpi  up_in_first           42
+ 78: STRING_Vitis   RvsR   Rpv12_vs_Rpv12+1+3_24hpi up_in_second           32
+ 79: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_6hpi          all           15
+ 80: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_6hpi  up_in_first           16
+ 81: STRING_Vitis   RvsR    Rpv12_vs_Rpv12+1+3_6hpi up_in_second            0
+ 82: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_0hpi          all           80
+ 83: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_0hpi  up_in_first           47
+ 84: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_0hpi up_in_second           61
+ 85: STRING_Vitis   RvsR     Rpv12_vs_Rpv12+1_24hpi          all           54
+ 86: STRING_Vitis   RvsR     Rpv12_vs_Rpv12+1_24hpi  up_in_first           32
+ 87: STRING_Vitis   RvsR     Rpv12_vs_Rpv12+1_24hpi up_in_second           48
+ 88: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_6hpi          all           24
+ 89: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_6hpi  up_in_first           10
+ 90: STRING_Vitis   RvsR      Rpv12_vs_Rpv12+1_6hpi up_in_second           11
+ 91: STRING_Vitis  allDE              all_9459_DEGs          all          182
+ 92: STRING_Vitis  group                    Group_I          all            4
+ 93: STRING_Vitis  group                   Group_II          all            4
+ 94: STRING_Vitis  group                  Group_III          all            0
+ 95: STRING_Vitis  group                   Group_IV          all           29
+ 96: STRING_Vitis  group                   Group_VI          all          107
+ 97: STRING_Vitis  group                   Group_Va          all            3
+ 98: STRING_Vitis  group                   Group_Vb          all            1
+ 99: STRING_Vitis  group                   Group_Vc          all            1
+100: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_0hpi          all           68
+101: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_0hpi         down           58
+102: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_0hpi           up           38
+103: STRING_Vitis vsSusc    Rpv12+1+3_vs_Susc_24hpi          all           87
+104: STRING_Vitis vsSusc    Rpv12+1+3_vs_Susc_24hpi         down           87
+105: STRING_Vitis vsSusc    Rpv12+1+3_vs_Susc_24hpi           up           10
+106: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_6hpi          all           81
+107: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_6hpi         down           66
+108: STRING_Vitis vsSusc     Rpv12+1+3_vs_Susc_6hpi           up           32
+109: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_0hpi          all           74
+110: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_0hpi         down            0
+111: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_0hpi           up           86
+112: STRING_Vitis vsSusc      Rpv12+1_vs_Susc_24hpi          all           78
+113: STRING_Vitis vsSusc      Rpv12+1_vs_Susc_24hpi         down           64
+114: STRING_Vitis vsSusc      Rpv12+1_vs_Susc_24hpi           up            9
+115: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_6hpi          all           29
+116: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_6hpi         down            5
+117: STRING_Vitis vsSusc       Rpv12+1_vs_Susc_6hpi           up           18
+118: STRING_Vitis vsSusc         Rpv12_vs_Susc_0hpi          all          113
+119: STRING_Vitis vsSusc         Rpv12_vs_Susc_0hpi         down           55
+120: STRING_Vitis vsSusc         Rpv12_vs_Susc_0hpi           up          101
+121: STRING_Vitis vsSusc        Rpv12_vs_Susc_24hpi          all           99
+122: STRING_Vitis vsSusc        Rpv12_vs_Susc_24hpi         down           83
+123: STRING_Vitis vsSusc        Rpv12_vs_Susc_24hpi           up           29
+124: STRING_Vitis vsSusc         Rpv12_vs_Susc_6hpi          all           25
+125: STRING_Vitis vsSusc         Rpv12_vs_Susc_6hpi         down           31
+126: STRING_Vitis vsSusc         Rpv12_vs_Susc_6hpi           up           18
+127:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi          all          172
+128:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi  up_in_first          220
+129:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi up_in_second           27
+130:     TAIR_GAF   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi          all           30
+131:     TAIR_GAF   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi  up_in_first           26
+132:     TAIR_GAF   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi up_in_second           58
+133:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi          all           22
+134:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi  up_in_first           30
+135:     TAIR_GAF   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi up_in_second           17
+136:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_0hpi          all          204
+137:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_0hpi  up_in_first          215
+138:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_0hpi up_in_second           45
+139:     TAIR_GAF   RvsR   Rpv12_vs_Rpv12+1+3_24hpi          all           63
+140:     TAIR_GAF   RvsR   Rpv12_vs_Rpv12+1+3_24hpi  up_in_first           68
+141:     TAIR_GAF   RvsR   Rpv12_vs_Rpv12+1+3_24hpi up_in_second           82
+142:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_6hpi          all           60
+143:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_6hpi  up_in_first           65
+144:     TAIR_GAF   RvsR    Rpv12_vs_Rpv12+1+3_6hpi up_in_second           21
+145:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_0hpi          all          127
+146:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_0hpi  up_in_first           75
+147:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_0hpi up_in_second           97
+148:     TAIR_GAF   RvsR     Rpv12_vs_Rpv12+1_24hpi          all           38
+149:     TAIR_GAF   RvsR     Rpv12_vs_Rpv12+1_24hpi  up_in_first           23
+150:     TAIR_GAF   RvsR     Rpv12_vs_Rpv12+1_24hpi up_in_second           44
+151:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_6hpi          all           61
+152:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_6hpi  up_in_first           41
+153:     TAIR_GAF   RvsR      Rpv12_vs_Rpv12+1_6hpi up_in_second           37
+154:     TAIR_GAF  allDE              all_9459_DEGs          all          285
+155:     TAIR_GAF  group                    Group_I          all           18
+156:     TAIR_GAF  group                   Group_II          all           22
+157:     TAIR_GAF  group                  Group_III          all            0
+158:     TAIR_GAF  group                   Group_IV          all           27
+159:     TAIR_GAF  group                   Group_VI          all          182
+160:     TAIR_GAF  group                   Group_Va          all            4
+161:     TAIR_GAF  group                   Group_Vb          all           46
+162:     TAIR_GAF  group                   Group_Vc          all            1
+163:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_0hpi          all           86
+164:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_0hpi         down           74
+165:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_0hpi           up           65
+166:     TAIR_GAF vsSusc    Rpv12+1+3_vs_Susc_24hpi          all          139
+167:     TAIR_GAF vsSusc    Rpv12+1+3_vs_Susc_24hpi         down          102
+168:     TAIR_GAF vsSusc    Rpv12+1+3_vs_Susc_24hpi           up           20
+169:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_6hpi          all          114
+170:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_6hpi         down           98
+171:     TAIR_GAF vsSusc     Rpv12+1+3_vs_Susc_6hpi           up           54
+172:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_0hpi          all          134
+173:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_0hpi         down           13
+174:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_0hpi           up          168
+175:     TAIR_GAF vsSusc      Rpv12+1_vs_Susc_24hpi          all          158
+176:     TAIR_GAF vsSusc      Rpv12+1_vs_Susc_24hpi         down          141
+177:     TAIR_GAF vsSusc      Rpv12+1_vs_Susc_24hpi           up           31
+178:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_6hpi          all           34
+179:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_6hpi         down           12
+180:     TAIR_GAF vsSusc       Rpv12+1_vs_Susc_6hpi           up           49
+181:     TAIR_GAF vsSusc         Rpv12_vs_Susc_0hpi          all          163
+182:     TAIR_GAF vsSusc         Rpv12_vs_Susc_0hpi         down           52
+183:     TAIR_GAF vsSusc         Rpv12_vs_Susc_0hpi           up          152
+184:     TAIR_GAF vsSusc        Rpv12_vs_Susc_24hpi          all          177
+185:     TAIR_GAF vsSusc        Rpv12_vs_Susc_24hpi         down          160
+186:     TAIR_GAF vsSusc        Rpv12_vs_Susc_24hpi           up           28
+187:     TAIR_GAF vsSusc         Rpv12_vs_Susc_6hpi          all           45
+188:     TAIR_GAF vsSusc         Rpv12_vs_Susc_6hpi         down           28
+189:     TAIR_GAF vsSusc         Rpv12_vs_Susc_6hpi           up           42
+           source family                        set    direction n_FDR05_gene
+           <char> <char>                     <char>       <char>        <int>
+     n_FDR05_unit pct_terms_retained
+            <int>              <num>
+  1:          140               74.6
+  2:          158               71.4
+  3:           19               19.0
+  4:           47               83.3
+  5:           30               89.3
+  6:           35               59.3
+  7:           50               69.0
+  8:           46               48.7
+  9:            3               10.0
+ 10:          112               52.5
+ 11:          106               50.9
+ 12:           47               61.9
+ 13:           91               87.3
+ 14:           46               61.3
+ 15:           86               83.1
+ 16:           22               36.4
+ 17:           19               26.4
+ 18:           10               50.0
+ 19:          104               73.6
+ 20:           45               58.5
+ 21:          102               84.4
+ 22:           43               71.7
+ 23:           23               42.9
+ 24:           59               90.9
+ 25:           30               52.4
+ 26:           14               41.7
+ 27:           28              100.0
+ 28:          155               57.3
+ 29:           14               61.9
+ 30:           15              100.0
+ 31:            0                 NA
+ 32:            9               29.0
+ 33:          128               63.8
+ 34:           13              100.0
+ 35:           43               85.3
+ 36:            5               66.7
+ 37:           95               76.9
+ 38:           70               75.0
+ 39:           56               73.8
+ 40:          114               72.3
+ 41:          109               78.1
+ 42:           30               89.5
+ 43:          108               68.3
+ 44:           78               64.7
+ 45:           49               73.2
+ 46:           70               57.5
+ 47:           15              100.0
+ 48:           84               56.5
+ 49:           73               50.0
+ 50:           64               47.2
+ 51:           37               81.1
+ 52:           35               66.7
+ 53:            9               55.6
+ 54:           47               68.1
+ 55:           90               56.3
+ 56:           40               56.8
+ 57:           78               54.2
+ 58:           88               54.9
+ 59:           97               54.9
+ 60:           26              100.0
+ 61:           37               62.5
+ 62:           36               91.7
+ 63:           18               42.9
+ 64:           88               85.3
+ 65:           92               90.5
+ 66:           12               35.3
+ 67:           17               60.7
+ 68:           17               94.1
+ 69:           16               54.2
+ 70:           25               82.8
+ 71:           17               81.0
+ 72:            1               14.3
+ 73:          114               85.8
+ 74:           90               77.5
+ 75:           52               81.5
+ 76:           43               90.5
+ 77:           37               85.7
+ 78:           48               87.5
+ 79:           15               86.7
+ 80:           15               93.8
+ 81:            0                 NA
+ 82:           59               68.8
+ 83:           27               51.1
+ 84:           64               96.7
+ 85:           37               66.7
+ 86:           11               31.2
+ 87:           42               85.4
+ 88:            9               37.5
+ 89:            2               20.0
+ 90:            9               72.7
+ 91:          158               75.8
+ 92:            0                0.0
+ 93:            5               75.0
+ 94:            0                 NA
+ 95:           31               86.2
+ 96:           95               86.0
+ 97:            1               33.3
+ 98:            4              100.0
+ 99:            0                0.0
+100:           50               73.5
+101:           51               82.8
+102:           22               57.9
+103:           66               67.8
+104:           66               73.6
+105:            5               40.0
+106:           67               79.0
+107:           49               74.2
+108:           25               78.1
+109:           79               95.9
+110:            0                 NA
+111:           82               86.0
+112:           75               80.8
+113:           67               95.3
+114:            7               55.6
+115:           11               37.9
+116:            0                0.0
+117:           18               83.3
+118:           95               80.5
+119:           35               63.6
+120:           96               91.1
+121:           71               70.7
+122:           71               79.5
+123:           13               44.8
+124:           14               56.0
+125:           18               58.1
+126:           12               66.7
+127:          167               65.1
+128:          195               69.5
+129:           14               29.6
+130:           63              100.0
+131:           26               88.5
+132:           49               55.2
+133:           47               90.9
+134:           44               70.0
+135:           21               70.6
+136:          131               51.5
+137:          146               52.1
+138:           38               57.8
+139:           91               85.7
+140:           67               72.1
+141:           95               81.7
+142:           33               30.0
+143:           33               30.8
+144:           12               52.4
+145:          117               65.4
+146:           53               46.7
+147:          103               82.5
+148:           43               84.2
+149:           25               56.5
+150:           49               86.4
+151:           52               45.9
+152:           27               41.5
+153:           30               59.5
+154:          189               52.3
+155:           17               94.4
+156:           34               86.4
+157:            0                 NA
+158:           29               81.5
+159:          130               54.9
+160:           33              100.0
+161:           57               93.5
+162:            0                0.0
+163:           99               79.1
+164:           83               73.0
+165:           61               78.5
+166:          104               64.7
+167:           94               80.4
+168:           52               85.0
+169:          132               71.9
+170:          119               70.4
+171:           64               70.4
+172:           88               55.2
+173:           18              100.0
+174:          109               58.3
+175:           86               44.9
+176:           69               42.6
+177:           35               87.1
+178:           35               76.5
+179:           15               66.7
+180:           49               77.6
+181:           97               49.7
+182:           55               67.3
+183:           77               45.4
+184:          100               50.3
+185:          106               52.5
+186:           32               78.6
+187:           53               75.6
+188:           41               89.3
+189:           25               42.9
+     n_FDR05_unit pct_terms_retained
+            <int>              <num>
+
+Overall share of gene-level FDR<0.05 terms retained at unit level, by source:
+         source terms retained   pct
+         <char> <int>    <int> <num>
+1: STRING_Athal  4007     2518  62.8
+2: STRING_Vitis  2931     2236  76.3
+3:     TAIR_GAF  4892     2998  61.3
+
+Retention of key terms (n runs with gene-level FDR<0.05 / retained):
+                                                 Term       source  runs
+                                               <char>       <char> <int>
+ 1:                                   DNA replication STRING_Athal     4
+ 2:                                   DNA replication STRING_Vitis     4
+ 3:                                   DNA replication     TAIR_GAF     4
+ 4:                    carbohydrate metabolic process STRING_Athal    22
+ 5:                    carbohydrate metabolic process STRING_Vitis    22
+ 6:                    carbohydrate metabolic process     TAIR_GAF    26
+ 7:                                        cell cycle STRING_Athal     4
+ 8:                                        cell cycle STRING_Vitis     3
+ 9:                                        cell cycle     TAIR_GAF     4
+10:                            cell wall organization STRING_Athal    23
+11:                            cell wall organization STRING_Vitis    22
+12:                            cell wall organization     TAIR_GAF    20
+13:                                  defense response STRING_Athal    56
+14:                                  defense response STRING_Vitis    47
+15:                                  defense response     TAIR_GAF    56
+16: photosynthesis, light harvesting in photosystem I STRING_Athal    16
+17: photosynthesis, light harvesting in photosystem I STRING_Vitis    16
+18: photosynthesis, light harvesting in photosystem I     TAIR_GAF    16
+19:                        response to other organism STRING_Athal    57
+20:                        response to other organism STRING_Vitis    37
+21:                        response to other organism     TAIR_GAF    58
+                                                 Term       source  runs
+                                               <char>       <char> <int>
+    retained
+       <int>
+ 1:        4
+ 2:        3
+ 3:        4
+ 4:       22
+ 5:       22
+ 6:       26
+ 7:        3
+ 8:        3
+ 9:        4
+10:       22
+11:       22
+12:       20
+13:       56
+14:       45
+15:       56
+16:       12
+17:       16
+18:       12
+19:       54
+20:       34
+21:       58
+    retained
+       <int>

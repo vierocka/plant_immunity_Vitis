@@ -1,0 +1,165 @@
+collection sizes (sets of size 15-500 in the vsSusc Rpv12 0 hpi universe):
+          GO_TAIR   GO_STRING_Athal   GO_STRING_Vitis          KEGG_vvi 
+             1756              1867              1604               128 
+         KEGG_ath Pfam_STRING_Vitis 
+              132               209 
+[  1/108] vsSusc|Rpv12_vs_Susc_0hpi                     GO_TAIR            sets 1756  padj<0.05: 113
+[  2/108] vsSusc|Rpv12_vs_Susc_0hpi                     GO_STRING_Athal    sets 1867  padj<0.05: 104
+[  3/108] vsSusc|Rpv12_vs_Susc_0hpi                     GO_STRING_Vitis    sets 1604  padj<0.05: 126
+[  4/108] vsSusc|Rpv12_vs_Susc_0hpi                     KEGG_vvi           sets  128  padj<0.05: 6
+[  5/108] vsSusc|Rpv12_vs_Susc_0hpi                     KEGG_ath           sets  132  padj<0.05: 11
+[  6/108] vsSusc|Rpv12_vs_Susc_0hpi                     Pfam_STRING_Vitis  sets  209  padj<0.05: 10
+[  7/108] vsSusc|Rpv12_vs_Susc_6hpi                     GO_TAIR            sets 1744  padj<0.05: 4
+[  8/108] vsSusc|Rpv12_vs_Susc_6hpi                     GO_STRING_Athal    sets 1847  padj<0.05: 4
+[  9/108] vsSusc|Rpv12_vs_Susc_6hpi                     GO_STRING_Vitis    sets 1579  padj<0.05: 5
+[ 10/108] vsSusc|Rpv12_vs_Susc_6hpi                     KEGG_vvi           sets  128  padj<0.05: 0
+[ 11/108] vsSusc|Rpv12_vs_Susc_6hpi                     KEGG_ath           sets  132  padj<0.05: 0
+[ 12/108] vsSusc|Rpv12_vs_Susc_6hpi                     Pfam_STRING_Vitis  sets  207  padj<0.05: 0
+[ 13/108] vsSusc|Rpv12_vs_Susc_24hpi                    GO_TAIR            sets 1756  padj<0.05: 74
+[ 14/108] vsSusc|Rpv12_vs_Susc_24hpi                    GO_STRING_Athal    sets 1867  padj<0.05: 83
+[ 15/108] vsSusc|Rpv12_vs_Susc_24hpi                    GO_STRING_Vitis    sets 1604  padj<0.05: 60
+[ 16/108] vsSusc|Rpv12_vs_Susc_24hpi                    KEGG_vvi           sets  128  padj<0.05: 13
+[ 17/108] vsSusc|Rpv12_vs_Susc_24hpi                    KEGG_ath           sets  132  padj<0.05: 9
+[ 18/108] vsSusc|Rpv12_vs_Susc_24hpi                    Pfam_STRING_Vitis  sets  209  padj<0.05: 5
+[ 19/108] vsSusc|Rpv12+1_vs_Susc_0hpi                   GO_TAIR            sets 1775  padj<0.05: 51
+[ 20/108] vsSusc|Rpv12+1_vs_Susc_0hpi                   GO_STRING_Athal    sets 1879  padj<0.05: 56
+[ 21/108] vsSusc|Rpv12+1_vs_Susc_0hpi                   GO_STRING_Vitis    sets 1618  padj<0.05: 63
+[ 22/108] vsSusc|Rpv12+1_vs_Susc_0hpi                   KEGG_vvi           sets  129  padj<0.05: 3
+[ 23/108] vsSusc|Rpv12+1_vs_Susc_0hpi                   KEGG_ath           sets  132  padj<0.05: 2
+[ 24/108] vsSusc|Rpv12+1_vs_Susc_0hpi                   Pfam_STRING_Vitis  sets  213  padj<0.05: 5
+[ 25/108] vsSusc|Rpv12+1_vs_Susc_6hpi                   GO_TAIR            sets 1756  padj<0.05: 0
+[ 26/108] vsSusc|Rpv12+1_vs_Susc_6hpi                   GO_STRING_Athal    sets 1867  padj<0.05: 1
+[ 27/108] vsSusc|Rpv12+1_vs_Susc_6hpi                   GO_STRING_Vitis    sets 1604  padj<0.05: 0
+[ 28/108] vsSusc|Rpv12+1_vs_Susc_6hpi                   KEGG_vvi           sets  128  padj<0.05: 0
+[ 29/108] vsSusc|Rpv12+1_vs_Susc_6hpi                   KEGG_ath           sets  132  padj<0.05: 0
+[ 30/108] vsSusc|Rpv12+1_vs_Susc_6hpi                   Pfam_STRING_Vitis  sets  209  padj<0.05: 0
+[ 31/108] vsSusc|Rpv12+1_vs_Susc_24hpi                  GO_TAIR            sets 1775  padj<0.05: 10
+[ 32/108] vsSusc|Rpv12+1_vs_Susc_24hpi                  GO_STRING_Athal    sets 1879  padj<0.05: 17
+[ 33/108] vsSusc|Rpv12+1_vs_Susc_24hpi                  GO_STRING_Vitis    sets 1618  padj<0.05: 45
+[ 34/108] vsSusc|Rpv12+1_vs_Susc_24hpi                  KEGG_vvi           sets  129  padj<0.05: 0
+[ 35/108] vsSusc|Rpv12+1_vs_Susc_24hpi                  KEGG_ath           sets  132  padj<0.05: 0
+[ 36/108] vsSusc|Rpv12+1_vs_Susc_24hpi                  Pfam_STRING_Vitis  sets  213  padj<0.05: 1
+[ 37/108] vsSusc|Rpv12+1+3_vs_Susc_0hpi                 GO_TAIR            sets 1744  padj<0.05: 14
+[ 38/108] vsSusc|Rpv12+1+3_vs_Susc_0hpi                 GO_STRING_Athal    sets 1847  padj<0.05: 10
+[ 39/108] vsSusc|Rpv12+1+3_vs_Susc_0hpi                 GO_STRING_Vitis    sets 1579  padj<0.05: 13
+[ 40/108] vsSusc|Rpv12+1+3_vs_Susc_0hpi                 KEGG_vvi           sets  128  padj<0.05: 1
+[ 41/108] vsSusc|Rpv12+1+3_vs_Susc_0hpi                 KEGG_ath           sets  132  padj<0.05: 4
+[ 42/108] vsSusc|Rpv12+1+3_vs_Susc_0hpi                 Pfam_STRING_Vitis  sets  207  padj<0.05: 5
+[ 43/108] vsSusc|Rpv12+1+3_vs_Susc_6hpi                 GO_TAIR            sets 1756  padj<0.05: 38
+[ 44/108] vsSusc|Rpv12+1+3_vs_Susc_6hpi                 GO_STRING_Athal    sets 1867  padj<0.05: 39
+[ 45/108] vsSusc|Rpv12+1+3_vs_Susc_6hpi                 GO_STRING_Vitis    sets 1604  padj<0.05: 44
+[ 46/108] vsSusc|Rpv12+1+3_vs_Susc_6hpi                 KEGG_vvi           sets  128  padj<0.05: 1
+[ 47/108] vsSusc|Rpv12+1+3_vs_Susc_6hpi                 KEGG_ath           sets  132  padj<0.05: 3
+[ 48/108] vsSusc|Rpv12+1+3_vs_Susc_6hpi                 Pfam_STRING_Vitis  sets  209  padj<0.05: 25
+[ 49/108] vsSusc|Rpv12+1+3_vs_Susc_24hpi                GO_TAIR            sets 1775  padj<0.05: 23
+[ 50/108] vsSusc|Rpv12+1+3_vs_Susc_24hpi                GO_STRING_Athal    sets 1879  padj<0.05: 20
+[ 51/108] vsSusc|Rpv12+1+3_vs_Susc_24hpi                GO_STRING_Vitis    sets 1618  padj<0.05: 28
+[ 52/108] vsSusc|Rpv12+1+3_vs_Susc_24hpi                KEGG_vvi           sets  129  padj<0.05: 10
+[ 53/108] vsSusc|Rpv12+1+3_vs_Susc_24hpi                KEGG_ath           sets  132  padj<0.05: 7
+[ 54/108] vsSusc|Rpv12+1+3_vs_Susc_24hpi                Pfam_STRING_Vitis  sets  213  padj<0.05: 0
+[ 55/108] RvsR|Rpv12_vs_Rpv12+1_0hpi                    GO_TAIR            sets 1763  padj<0.05: 18
+[ 56/108] RvsR|Rpv12_vs_Rpv12+1_0hpi                    GO_STRING_Athal    sets 1877  padj<0.05: 17
+[ 57/108] RvsR|Rpv12_vs_Rpv12+1_0hpi                    GO_STRING_Vitis    sets 1610  padj<0.05: 9
+[ 58/108] RvsR|Rpv12_vs_Rpv12+1_0hpi                    KEGG_vvi           sets  129  padj<0.05: 3
+[ 59/108] RvsR|Rpv12_vs_Rpv12+1_0hpi                    KEGG_ath           sets  132  padj<0.05: 2
+[ 60/108] RvsR|Rpv12_vs_Rpv12+1_0hpi                    Pfam_STRING_Vitis  sets  212  padj<0.05: 6
+[ 61/108] RvsR|Rpv12_vs_Rpv12+1_6hpi                    GO_TAIR            sets 1752  padj<0.05: 1
+[ 62/108] RvsR|Rpv12_vs_Rpv12+1_6hpi                    GO_STRING_Athal    sets 1863  padj<0.05: 6
+[ 63/108] RvsR|Rpv12_vs_Rpv12+1_6hpi                    GO_STRING_Vitis    sets 1600  padj<0.05: 0
+[ 64/108] RvsR|Rpv12_vs_Rpv12+1_6hpi                    KEGG_vvi           sets  128  padj<0.05: 0
+[ 65/108] RvsR|Rpv12_vs_Rpv12+1_6hpi                    KEGG_ath           sets  132  padj<0.05: 0
+[ 66/108] RvsR|Rpv12_vs_Rpv12+1_6hpi                    Pfam_STRING_Vitis  sets  209  padj<0.05: 2
+[ 67/108] RvsR|Rpv12_vs_Rpv12+1_24hpi                   GO_TAIR            sets 1755  padj<0.05: 15
+[ 68/108] RvsR|Rpv12_vs_Rpv12+1_24hpi                   GO_STRING_Athal    sets 1866  padj<0.05: 13
+[ 69/108] RvsR|Rpv12_vs_Rpv12+1_24hpi                   GO_STRING_Vitis    sets 1604  padj<0.05: 5
+[ 70/108] RvsR|Rpv12_vs_Rpv12+1_24hpi                   KEGG_vvi           sets  128  padj<0.05: 1
+[ 71/108] RvsR|Rpv12_vs_Rpv12+1_24hpi                   KEGG_ath           sets  132  padj<0.05: 2
+[ 72/108] RvsR|Rpv12_vs_Rpv12+1_24hpi                   Pfam_STRING_Vitis  sets  209  padj<0.05: 2
+[ 73/108] RvsR|Rpv12_vs_Rpv12+1+3_0hpi                  GO_TAIR            sets 1747  padj<0.05: 324
+[ 74/108] RvsR|Rpv12_vs_Rpv12+1+3_0hpi                  GO_STRING_Athal    sets 1858  padj<0.05: 315
+[ 75/108] RvsR|Rpv12_vs_Rpv12+1+3_0hpi                  GO_STRING_Vitis    sets 1586  padj<0.05: 284
+[ 76/108] RvsR|Rpv12_vs_Rpv12+1+3_0hpi                  KEGG_vvi           sets  128  padj<0.05: 26
+[ 77/108] RvsR|Rpv12_vs_Rpv12+1+3_0hpi                  KEGG_ath           sets  132  padj<0.05: 24
+[ 78/108] RvsR|Rpv12_vs_Rpv12+1+3_0hpi                  Pfam_STRING_Vitis  sets  208  padj<0.05: 56
+[ 79/108] RvsR|Rpv12_vs_Rpv12+1+3_6hpi                  GO_TAIR            sets 1739  padj<0.05: 24
+[ 80/108] RvsR|Rpv12_vs_Rpv12+1+3_6hpi                  GO_STRING_Athal    sets 1842  padj<0.05: 9
+[ 81/108] RvsR|Rpv12_vs_Rpv12+1+3_6hpi                  GO_STRING_Vitis    sets 1574  padj<0.05: 18
+[ 82/108] RvsR|Rpv12_vs_Rpv12+1+3_6hpi                  KEGG_vvi           sets  128  padj<0.05: 7
+[ 83/108] RvsR|Rpv12_vs_Rpv12+1+3_6hpi                  KEGG_ath           sets  132  padj<0.05: 4
+[ 84/108] RvsR|Rpv12_vs_Rpv12+1+3_6hpi                  Pfam_STRING_Vitis  sets  207  padj<0.05: 23
+[ 85/108] RvsR|Rpv12_vs_Rpv12+1+3_24hpi                 GO_TAIR            sets 1768  padj<0.05: 79
+[ 86/108] RvsR|Rpv12_vs_Rpv12+1+3_24hpi                 GO_STRING_Athal    sets 1878  padj<0.05: 80
+[ 87/108] RvsR|Rpv12_vs_Rpv12+1+3_24hpi                 GO_STRING_Vitis    sets 1616  padj<0.05: 47
+[ 88/108] RvsR|Rpv12_vs_Rpv12+1+3_24hpi                 KEGG_vvi           sets  129  padj<0.05: 10
+[ 89/108] RvsR|Rpv12_vs_Rpv12+1+3_24hpi                 KEGG_ath           sets  132  padj<0.05: 8
+[ 90/108] RvsR|Rpv12_vs_Rpv12+1+3_24hpi                 Pfam_STRING_Vitis  sets  212  padj<0.05: 12
+[ 91/108] RvsR|Rpv12+1_vs_Rpv12+1+3_0hpi                GO_TAIR            sets 1766  padj<0.05: 245
+[ 92/108] RvsR|Rpv12+1_vs_Rpv12+1+3_0hpi                GO_STRING_Athal    sets 1875  padj<0.05: 245
+[ 93/108] RvsR|Rpv12+1_vs_Rpv12+1+3_0hpi                GO_STRING_Vitis    sets 1606  padj<0.05: 119
+[ 94/108] RvsR|Rpv12+1_vs_Rpv12+1+3_0hpi                KEGG_vvi           sets  129  padj<0.05: 26
+[ 95/108] RvsR|Rpv12+1_vs_Rpv12+1+3_0hpi                KEGG_ath           sets  132  padj<0.05: 30
+[ 96/108] RvsR|Rpv12+1_vs_Rpv12+1+3_0hpi                Pfam_STRING_Vitis  sets  210  padj<0.05: 50
+[ 97/108] RvsR|Rpv12+1_vs_Rpv12+1+3_6hpi                GO_TAIR            sets 1752  padj<0.05: 3
+[ 98/108] RvsR|Rpv12+1_vs_Rpv12+1+3_6hpi                GO_STRING_Athal    sets 1861  padj<0.05: 2
+[ 99/108] RvsR|Rpv12+1_vs_Rpv12+1+3_6hpi                GO_STRING_Vitis    sets 1597  padj<0.05: 0
+[100/108] RvsR|Rpv12+1_vs_Rpv12+1+3_6hpi                KEGG_vvi           sets  128  padj<0.05: 0
+[101/108] RvsR|Rpv12+1_vs_Rpv12+1+3_6hpi                KEGG_ath           sets  132  padj<0.05: 1
+[102/108] RvsR|Rpv12+1_vs_Rpv12+1+3_6hpi                Pfam_STRING_Vitis  sets  209  padj<0.05: 2
+[103/108] RvsR|Rpv12+1_vs_Rpv12+1+3_24hpi               GO_TAIR            sets 1752  padj<0.05: 1
+[104/108] RvsR|Rpv12+1_vs_Rpv12+1+3_24hpi               GO_STRING_Athal    sets 1866  padj<0.05: 2
+[105/108] RvsR|Rpv12+1_vs_Rpv12+1+3_24hpi               GO_STRING_Vitis    sets 1599  padj<0.05: 2
+[106/108] RvsR|Rpv12+1_vs_Rpv12+1+3_24hpi               KEGG_vvi           sets  128  padj<0.05: 8
+[107/108] RvsR|Rpv12+1_vs_Rpv12+1+3_24hpi               KEGG_ath           sets  132  padj<0.05: 5
+[108/108] RvsR|Rpv12+1_vs_Rpv12+1+3_24hpi               Pfam_STRING_Vitis  sets  209  padj<0.05: 5
+Key: <collection>
+        collection GSEA_not_significant GSEA_opposite_direction
+            <char>                <int>                   <int>
+1: GO_STRING_Athal                 1036                       6
+2: GO_STRING_Vitis                  718                       2
+3:         GO_TAIR                 1257                       9
+   GSEA_same_direction not_tested_in_GSEA(size<15_or>500)
+                 <int>                              <int>
+1:                 364                                636
+2:                 239                                493
+3:                 418                                796
+Key: <family, contrast>
+    family                   contrast GO_STRING_Athal GO_STRING_Vitis GO_TAIR
+    <char>                     <char>           <int>           <int>   <int>
+ 1:   RvsR  Rpv12+1_vs_Rpv12+1+3_0hpi             245             119     245
+ 2:   RvsR Rpv12+1_vs_Rpv12+1+3_24hpi               2               2       1
+ 3:   RvsR  Rpv12+1_vs_Rpv12+1+3_6hpi               2               0       3
+ 4:   RvsR    Rpv12_vs_Rpv12+1+3_0hpi             315             284     324
+ 5:   RvsR   Rpv12_vs_Rpv12+1+3_24hpi              80              47      79
+ 6:   RvsR    Rpv12_vs_Rpv12+1+3_6hpi               9              18      24
+ 7:   RvsR      Rpv12_vs_Rpv12+1_0hpi              17               9      18
+ 8:   RvsR     Rpv12_vs_Rpv12+1_24hpi              13               5      15
+ 9:   RvsR      Rpv12_vs_Rpv12+1_6hpi               6               0       1
+10: vsSusc     Rpv12+1+3_vs_Susc_0hpi              10              13      14
+11: vsSusc    Rpv12+1+3_vs_Susc_24hpi              20              28      23
+12: vsSusc     Rpv12+1+3_vs_Susc_6hpi              39              44      38
+13: vsSusc       Rpv12+1_vs_Susc_0hpi              56              63      51
+14: vsSusc      Rpv12+1_vs_Susc_24hpi              17              45      10
+15: vsSusc       Rpv12+1_vs_Susc_6hpi               1               0       0
+16: vsSusc         Rpv12_vs_Susc_0hpi             104             126     113
+17: vsSusc        Rpv12_vs_Susc_24hpi              83              60      74
+18: vsSusc         Rpv12_vs_Susc_6hpi               4               5       4
+    KEGG_ath KEGG_vvi Pfam_STRING_Vitis
+       <int>    <int>             <int>
+ 1:       30       26                50
+ 2:        5        8                 5
+ 3:        1        0                 2
+ 4:       24       26                56
+ 5:        8       10                12
+ 6:        4        7                23
+ 7:        2        3                 6
+ 8:        2        1                 2
+ 9:        0        0                 2
+10:        4        1                 5
+11:        7       10                 0
+12:        3        1                25
+13:        2        3                 5
+14:        0        0                 1
+15:        0        0                 0
+16:       11        6                10
+17:        9       13                 5
+18:        0        0                 0

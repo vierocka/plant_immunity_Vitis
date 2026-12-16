@@ -1,0 +1,20 @@
+Key: <contrast>
+                           contrast DE_without_clock DE_with_clock shared r_wald
+                             <char>            <int>         <int>  <int>  <num>
+ 1:        Rpv12.0_vs_Susceptible.0             4122          2389   2251  0.953
+ 2:      Rpv12.1.0_vs_Susceptible.0             3160          2089   1892  0.955
+ 3:         Rpv12.1.24_vs_Rpv12.1.0             1244           544    485  0.938
+ 4:    Rpv12.1.24_vs_Susceptible.24             2392          2113   1935  0.963
+ 5:    Rpv12.1.3.0_vs_Susceptible.0             2946          2974   2761  0.980
+ 6:     Rpv12.1.3.24_vs_Rpv12.1.3.0              125           115     94  0.943
+ 7:  Rpv12.1.3.24_vs_Susceptible.24             3456          2600   2493  0.979
+ 8:      Rpv12.1.3.6_vs_Rpv12.1.3.0                4             2      1  0.876
+ 9:    Rpv12.1.3.6_vs_Susceptible.6             3863          3826   3633  0.986
+10:          Rpv12.1.6_vs_Rpv12.1.0             3539           455    388  0.857
+11:      Rpv12.1.6_vs_Susceptible.6             1529          1484   1418  0.986
+12:             Rpv12.24_vs_Rpv12.0             2568          2562   2467  0.984
+13:      Rpv12.24_vs_Susceptible.24             2694          2740   2605  0.988
+14:              Rpv12.6_vs_Rpv12.0             5203          1785   1725  0.940
+15:        Rpv12.6_vs_Susceptible.6             1500          1806   1439  0.978
+16: Susceptible.24_vs_Susceptible.0              943           726    620  0.925
+17:  Susceptible.6_vs_Susceptible.0                3             2      2  0.874

@@ -1,0 +1,118 @@
+# Server pipeline on a GPU node: AlphaFold2-Multimer screen and its checks.
+# snakemake -s workflow/server_structures/Snakefile --configfile config/server_structures.yaml -j 1
+import csv, os
+
+configfile: "config/server_structures.yaml"
+
+W = config["work_dir"]
+PAIRS = [f'{r["gene_a"]}__{r["gene_b"]}' for r in csv.DictReader(open(config["pairs"]), delimiter="\t")] \
+    if os.path.exists(config["pairs"]) else []
+
+
+rule all:
+    input:
+        "PPIs/results/af2_scores_all_pairs.tsv",
+        "PPIs/results/af2_high_confidence_pairs.tsv",
+        "PPIs/results/domain_architecture.tsv",
+        "PPIs/results/interface_domain_map.tsv",
+        "PPIs/stickiness_stats/stickiness_panel_stats.tsv",
+        "PPIs/results/Supplementary_Table_8.xlsx",
+
+
+# One FASTA per pair from the v4 proteome
+rule protein_fasta:
+    input:
+        proteome=config["proteome"],
+        pairs=config["pairs"],
+    output:
+        directory(W + "/fasta"),
+    shell:
+        "python3 PPIs/scripts/extract_pair_fastas.py --proteome {input.proteome} --pairs {input.pairs} "
+        "--outdir {output}"
+
+
+# ColabFold AlphaFold2-Multimer: MSA, five models, scores, PDB
+rule af2_predict:
+    input:
+        fasta=W + "/fasta/{pair}.fa",
+        colabfold=config["colabfold_dir"],
+    output:
+        done=W + "/models/{pair}/.done",
+    params:
+        outdir=W + "/models/{pair}",
+        n=config["af2"]["num_models"],
+        recycle=config["af2"]["num_recycle"],
+        msa=config["af2"]["msa_mode"],
+    threads: config["threads"]
+    shell:
+        "{input.colabfold}/colabfold-conda/bin/colabfold_batch --num-models {params.n} "
+        "--num-recycle {params.recycle} --msa-mode {params.msa} --model-type alphafold2_multimer_v3 "
+        "{input.fasta} {params.outdir} && touch {output.done}"
+
+
+# Per model: ipTM, pTM, pLDDT, contacts, contact-filtered PAE
+rule score_pairs:
+    input:
+        expand(W + "/models/{pair}/.done", pair=PAIRS),
+    output:
+        "PPIs/results/af2_scores_all_pairs.tsv",
+    shell:
+        "VITIS_BASE=$(dirname $PWD)/ python3 PPIs/gene_models/af2_rerun_scores.py > {output}"
+
+
+# Single-model and strict pass rules of the screen
+rule high_confidence_set:
+    input:
+        rules.score_pairs.output,
+    output:
+        "PPIs/results/af2_high_confidence_pairs.tsv",
+    shell:
+        "python3 PPIs/scripts/st10_edge_categories.py > {output}"
+
+
+# Pfam-A domains (hmmscan) of every gene that passed
+rule domains:
+    input:
+        rules.high_confidence_set.output,
+        pfam=config["pfam"],
+    output:
+        "PPIs/results/domain_architecture.tsv",
+    threads: config["threads"]
+    shell:
+        "bash PPIs/scripts/hmmscan_domain_prediction.sh > {output}"
+
+
+# Which domains carry the predicted interface
+rule interface_domains:
+    input:
+        scores=rules.score_pairs.output,
+        domains=rules.domains.output,
+    output:
+        "PPIs/results/interface_domain_map.tsv",
+    shell:
+        "python3 PPIs/scripts/interface_domain_map.py A B PPIs/full_example/*.pdb > {output}"
+
+
+# Stickiness check: does a gene pass with unrelated partners?
+rule promiscuity_panel:
+    input:
+        rules.score_pairs.output,
+    output:
+        "PPIs/stickiness_stats/stickiness_panel_stats.tsv",
+    shell:
+        "python3 PPIs/stickiness_stats/stickiness_panel_stats.py > {output}"
+
+
+# Additional file 18 (Table S11) workbook
+rule workbook:
+    input:
+        rules.high_confidence_set.output,
+        rules.domains.output,
+        rules.interface_domains.output,
+        rules.promiscuity_panel.output,
+    output:
+        "PPIs/results/Supplementary_Table_8.xlsx",
+    shell:
+        "python3 PPIs/gene_models/st10_gene_model_sheet.py && "
+        "python3 PPIs/gene_models/build_lrr_loci_workbook.py && "
+        "python3 PPIs/scripts/domain_filter_ST8.py {output}"

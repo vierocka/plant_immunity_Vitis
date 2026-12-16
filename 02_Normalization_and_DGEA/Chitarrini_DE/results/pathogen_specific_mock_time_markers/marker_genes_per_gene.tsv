@@ -1,0 +1,251 @@
+gene	AGI	panel	marker	symbol	homolog_desc	identity_pct	chit_mock12v0_lfc	chit_mock12v0_DE	chit_mock24v0_lfc	chit_mock24v0_DE	chit_inoc12v12_lfc	chit_inoc12v12_DE	chit_inoc24v24_lfc	chit_inoc24v24_DE	own_Rpv12_6v0_lfc	own_Rpv12_6v0_DE	own_Rpv12_24v0_lfc	own_Rpv12_24v0_DE
+Vitvi00g04407	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	69.626	-0.25	FALSE	-0.05	FALSE	0	FALSE	-0.02	FALSE	-0.02	FALSE	0.26	FALSE
+Vitvi05g01044	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	86.01	-0.69	FALSE	-0.27	FALSE	0	FALSE	-0.06	FALSE	-0.85	FALSE	0.17	FALSE
+Vitvi10g04623	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	74.035	-0.9	FALSE	0.15	FALSE	0	FALSE	-1.42	TRUE	-0.31	FALSE	-0.21	FALSE
+Vitvi14g01449	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	87.306	-2.07	TRUE	-0.83	FALSE	0	FALSE	-0.03	FALSE	-1.43	TRUE	0.05	FALSE
+Vitvi16g01485	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	74.807	-0.22	FALSE	0.36	FALSE	0	FALSE	-0.04	FALSE	-2.6	TRUE	-0.14	FALSE
+Vitvi16g04346	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	70.492	-0.77	FALSE	0.58	FALSE	0	FALSE	-0.9	FALSE	-0.97	FALSE	-0.31	FALSE
+Vitvi16g04347	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	73.896	-0.51	FALSE	0.12	FALSE	0.89	FALSE	-0.11	FALSE	-1.99	TRUE	-0.49	FALSE
+Vitvi16g04348	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	74.296	-0.25	FALSE	0.94	FALSE	0	FALSE	-0.06	FALSE	-0.83	FALSE	-0.04	FALSE
+Vitvi16g04349	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	72.401	-0.37	FALSE	0.09	FALSE	0	FALSE	-0.41	FALSE	-0.87	FALSE	0.24	FALSE
+Vitvi16g04350	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	58.571	-0.16	FALSE	0.34	FALSE	0	FALSE	-0.52	FALSE	-0.02	FALSE	0.1	FALSE
+Vitvi16g04351	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	72.872	0.05	FALSE	0.81	FALSE	0.95	FALSE	-0.28	FALSE	-0.6	FALSE	-0.13	FALSE
+Vitvi16g04353	AT5G13930	CHS_STS	TT4_CHS	TT4	Chalcone and stilbene synthase family protein	71.963	-0.33	FALSE	0.51	FALSE	0	FALSE	-0.1	FALSE	-1.92	TRUE	-0.17	FALSE
+Vitvi01g00027	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	50.501	-0.18	FALSE	0.04	FALSE	0	FALSE	0.04	FALSE	0.94	FALSE	0.8	FALSE
+Vitvi01g01751	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	55.06	-3.22	TRUE	-0.75	FALSE	0	FALSE	-0.02	FALSE	-0.03	FALSE	-0.01	FALSE
+Vitvi08g04140	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	72.311	-0.64	FALSE	0.12	FALSE	0	FALSE	-0.13	FALSE	-1.09	TRUE	-0.35	FALSE
+Vitvi14g01365	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	51.635	-1.11	TRUE	-0.47	FALSE	0	FALSE	0	FALSE	-0.47	FALSE	-0.53	FALSE
+Vitvi14g01367	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	48.952	-1.72	TRUE	-1.32	TRUE	0	FALSE	-0.35	FALSE	-0.85	FALSE	-0.55	FALSE
+Vitvi14g01368	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	38.641	-0.34	FALSE	-0.05	FALSE	0	FALSE	-0.1	FALSE	-0.4	FALSE	-0.48	FALSE
+Vitvi14g01373	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	54.444	-1.69	TRUE	-0.62	FALSE	0	FALSE	0.1	FALSE	-0.2	FALSE	-0.69	FALSE
+Vitvi14g01375	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	51.609	-0.52	FALSE	-0.23	FALSE	0	FALSE	-0.02	FALSE	-0.64	FALSE	-0.15	FALSE
+Vitvi14g01378	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	44.499	-1.14	TRUE	-0.57	FALSE	0.58	FALSE	0.11	FALSE	0.05	FALSE	0.01	FALSE
+Vitvi14g01379	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	43.432	-0.93	FALSE	-0.22	FALSE	0	FALSE	0.05	FALSE	0.21	FALSE	-0.35	FALSE
+Vitvi14g01380	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	53.491	-0.92	FALSE	-0.89	FALSE	0	FALSE	0.43	FALSE	-1.3	TRUE	-0.88	FALSE
+Vitvi14g02927	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	49.123	-0.63	FALSE	-0.37	FALSE	0	FALSE	0.04	FALSE	-0.9	FALSE	-0.75	FALSE
+Vitvi14g02928	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	53.378	-0.23	FALSE	-0.87	FALSE	0	FALSE	0.43	FALSE	-1.33	TRUE	-0.77	FALSE
+Vitvi14g04517	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	53.977	-0.05	FALSE	0.05	FALSE	0	FALSE	0	FALSE	-0.02	FALSE	0.12	FALSE
+Vitvi14g04518	AT3G51550	DAMP_related	FER	FER	Malectin/receptor-like protein kinase family protein	53.977	-0.03	FALSE	0	FALSE	0	FALSE	0.01	FALSE	-1.44	TRUE	-1.64	TRUE
+Vitvi09g01299	AT1G73080	DAMP_related	PEPR1	PEPR1	PEP1 receptor 1	53.073	-0.91	FALSE	-1.49	TRUE	0	FALSE	0	FALSE	0	FALSE	0.42	FALSE
+Vitvi16g01355	AT1G73080	DAMP_related	PEPR1	PEPR1	PEP1 receptor 1	39.263	-0.32	FALSE	-0.21	FALSE	0	FALSE	-0.03	FALSE	-1.31	TRUE	-0.51	FALSE
+Vitvi07g02647	AT5G54380	DAMP_related	THE1	THE1	protein kinase family protein	59.483	-0.14	FALSE	-0.11	FALSE	0	FALSE	0.04	FALSE	0.28	FALSE	0.36	FALSE
+Vitvi19g00280	AT5G54380	DAMP_related	THE1	THE1	protein kinase family protein	75.753	-1.43	TRUE	-0.21	FALSE	0	FALSE	-0.08	FALSE	-1.83	TRUE	-0.47	FALSE
+Vitvi10g00977	AT1G21250	DAMP_related	WAK1	WAK1	cell wall-associated kinase	29.224	0.07	FALSE	0.76	FALSE	0	FALSE	0.04	FALSE	1.14	TRUE	0.13	FALSE
+Vitvi18g00197	AT1G21250	DAMP_related	WAK1	WAK1	cell wall-associated kinase	48.837	-1.51	TRUE	-0.35	FALSE	0	FALSE	0.06	FALSE	-0.32	FALSE	-0.44	FALSE
+Vitvi10g00957	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	41.311	-0.25	FALSE	0.03	FALSE	0	FALSE	-0.01	FALSE	-1.07	FALSE	-0.24	FALSE
+Vitvi10g00961	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	40.678									-0.48	FALSE	-0.1	FALSE
+Vitvi10g00969	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	39.351	0.05	FALSE	-0.07	FALSE	0	FALSE	0	FALSE	-0.28	FALSE	-0.41	FALSE
+Vitvi10g00992	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	37.333	0.07	FALSE	0.25	FALSE	0	FALSE	0.03	FALSE	-1.38	TRUE	-0.37	FALSE
+Vitvi17g00175	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	50.419	0.04	FALSE	0.04	FALSE	0	FALSE	0.01	FALSE	1.75	TRUE	0.4	FALSE
+Vitvi17g04034	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	34.382	-0.05	FALSE	-0.03	FALSE	0	FALSE	0	FALSE	0.09	FALSE	0.2	FALSE
+Vitvi18g00200	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	49.855	-1.95	TRUE	-0.51	FALSE	0	FALSE	0.01	FALSE	-0.77	FALSE	-7.78	TRUE
+Vitvi18g00202	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	48.886	-0.78	FALSE	0.06	FALSE	1.25	TRUE	0.88	FALSE	-0.62	FALSE	-0.03	FALSE
+Vitvi18g00203	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	46.972	-1.43	TRUE	0.31	FALSE	0	FALSE	-0.06	FALSE	-0.05	FALSE	-0.12	FALSE
+Vitvi18g01937	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	47.773	-1.02	TRUE	-0.01	FALSE	0	FALSE	0.01	FALSE	-1.83	TRUE	-0.61	FALSE
+Vitvi18g02514	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	47.88	-0.03	FALSE	-0.11	FALSE	0	FALSE	-0.06	FALSE	-1.42	TRUE	0.05	FALSE
+Vitvi18g04004	AT1G21270	DAMP_related	WAK2	WAK2	wall-associated kinase 2	28.662	-0.15	FALSE	-0.09	FALSE	0	FALSE	0.01	FALSE	5.81	TRUE	6.67	TRUE
+Vitvi12g01610	AT2G13810	basal_defence	ALD1	ALD1	AGD2-like defense response protein 1	69.773	-2	TRUE	-0.22	FALSE	0	FALSE	-0.01	FALSE	0.01	FALSE	0.02	FALSE
+Vitvi18g00353	AT2G13810	basal_defence	ALD1	ALD1	AGD2-like defense response protein 1	71.535	-1.41	TRUE	-1.55	TRUE	0	FALSE	0.02	FALSE	-0.59	FALSE	0.26	FALSE
+Vitvi12g01199	AT4G33430	basal_defence	BAK1	BAK1	BRI1-associated receptor kinase	72.959	0.51	FALSE	0.58	FALSE	0	FALSE	0.1	FALSE	-0.15	FALSE	0.01	FALSE
+Vitvi12g01277	AT4G33430	basal_defence	BAK1	BAK1	BRI1-associated receptor kinase	74.227	0.51	FALSE	0.34	FALSE	0	FALSE	0.01	FALSE	-0.64	FALSE	-0.03	FALSE
+Vitvi12g01323	AT4G33430	basal_defence	BAK1	BAK1	BRI1-associated receptor kinase	77.495	0.66	FALSE	0.35	FALSE	0	FALSE	0.09	FALSE	0.15	FALSE	0.35	FALSE
+Vitvi12g01449	AT4G33430	basal_defence	BAK1	BAK1	BRI1-associated receptor kinase	81.789	0.52	FALSE	0.42	FALSE	0	FALSE	-0.02	FALSE	0.15	FALSE	0.01	FALSE
+Vitvi12g01467	AT4G33430	basal_defence	BAK1	BAK1	BRI1-associated receptor kinase	68.361	1.25	TRUE	1.16	TRUE	0	FALSE	-0.25	FALSE	-0.6	FALSE	-0.41	FALSE
+Vitvi18g04678	AT4G33430	basal_defence	BAK1	BAK1	BRI1-associated receptor kinase	64.444									0.08	FALSE	0.06	FALSE
+Vitvi10g00050	AT3G21630	basal_defence	CERK1	CERK1	chitin elicitor receptor kinase 1	59.054	0.31	FALSE	0.06	FALSE	0	FALSE	0.04	FALSE	-0.03	FALSE	-0.66	FALSE
+Vitvi10g01613	AT3G21630	basal_defence	CERK1	CERK1	chitin elicitor receptor kinase 1	55.836	-0.28	FALSE	0.27	FALSE	0	FALSE	0.15	FALSE	0.61	FALSE	0.67	FALSE
+Vitvi12g00415	AT3G21630	basal_defence	CERK1	CERK1	chitin elicitor receptor kinase 1	59.713	0.31	FALSE	0.16	FALSE	0	FALSE	0.12	FALSE	0.05	FALSE	-0.12	FALSE
+Vitvi17g01513	AT3G48090	basal_defence	EDS1	EDS1	alpha/beta-Hydrolases superfamily protein	38.915	-0.31	FALSE	-0.13	FALSE	0	FALSE	0.03	FALSE	-1.93	TRUE	-0.89	FALSE
+Vitvi17g01515	AT3G48090	basal_defence	EDS1	EDS1	alpha/beta-Hydrolases superfamily protein	40.605	-0.28	FALSE	0.02	FALSE	0	FALSE	0.01	FALSE	-2.27	TRUE	-0.63	FALSE
+Vitvi17g01520	AT3G48090	basal_defence	EDS1	EDS1	alpha/beta-Hydrolases superfamily protein	39.617	-0.42	FALSE	-0.36	FALSE	0	FALSE	-0.01	FALSE	-1.92	TRUE	-0.09	FALSE
+Vitvi17g01523	AT3G48090	basal_defence	EDS1	EDS1	alpha/beta-Hydrolases superfamily protein	43.316	0.37	FALSE	0.11	FALSE	0	FALSE	0.01	FALSE	-0.63	FALSE	-0.58	FALSE
+Vitvi17g04212	AT3G48090	basal_defence	EDS1	EDS1	alpha/beta-Hydrolases superfamily protein	40.794	-0.04	FALSE	-0.04	FALSE	0	FALSE	0.01	FALSE	-1.18	TRUE	-0.25	FALSE
+Vitvi17g04216	AT3G48090	basal_defence	EDS1	EDS1	alpha/beta-Hydrolases superfamily protein	40.449	-0.24	FALSE	-0.23	FALSE	0	FALSE	0.02	FALSE	-1.92	TRUE	-1.67	TRUE
+Vitvi04g01408	AT5G46330	basal_defence	FLS2	FLS2	Leucine-rich receptor-like protein kinase family protein	33.699	-0.22	FALSE	-0.5	FALSE	0	FALSE	0	FALSE	-1.96	TRUE	0.36	FALSE
+Vitvi10g00742	AT5G46330	basal_defence	FLS2	FLS2	Leucine-rich receptor-like protein kinase family protein	55.69	1.72	TRUE	1.55	TRUE	0	FALSE	-0.6	FALSE	0.86	FALSE	2.7	TRUE
+Vitvi10g04412	AT5G46330	basal_defence	FLS2	FLS2	Leucine-rich receptor-like protein kinase family protein	60.854	0.35	FALSE	0.02	FALSE	0	FALSE	-0.06	FALSE	-0.75	FALSE	-4.66	TRUE
+Vitvi10g04413	AT5G46330	basal_defence	FLS2	FLS2	Leucine-rich receptor-like protein kinase family protein	53.778	0.64	FALSE	-0.04	FALSE	0	FALSE	0	FALSE	-0.66	FALSE	-3	TRUE
+Vitvi03g01427	AT1G19250	basal_defence	FMO1	FMO1	flavin-dependent monooxygenase 1	42.61	0.05	FALSE	-0.02	FALSE	0	FALSE	0	FALSE	0.18	FALSE	0.03	FALSE
+Vitvi03g01428	AT1G19250	basal_defence	FMO1	FMO1	flavin-dependent monooxygenase 1	42.5	-0.14	FALSE	-0.28	FALSE	0	FALSE	0.02	FALSE	-0.13	FALSE	-0.04	FALSE
+Vitvi03g01429	AT1G19250	basal_defence	FMO1	FMO1	flavin-dependent monooxygenase 1	42.226	0.16	FALSE	0	FALSE	0	FALSE	0	FALSE	-0.19	FALSE	0.02	FALSE
+Vitvi03g01431	AT1G19250	basal_defence	FMO1	FMO1	flavin-dependent monooxygenase 1	42.115	-0.32	FALSE	-0.88	FALSE	0	FALSE	-0.01	FALSE	-0.08	FALSE	-0.31	FALSE
+Vitvi03g04079	AT1G19250	basal_defence	FMO1	FMO1	flavin-dependent monooxygenase 1	33.333	-0.06	FALSE	-0.21	FALSE	0	FALSE	-0.01	FALSE	1.6	TRUE	0.94	FALSE
+Vitvi04g00193	AT1G19250	basal_defence	FMO1	FMO1	flavin-dependent monooxygenase 1	62.906									-0.13	FALSE	-0.03	FALSE
+Vitvi11g00039	AT1G19250	basal_defence	FMO1	FMO1	flavin-dependent monooxygenase 1	64.762	-0.91	FALSE	-0.18	FALSE	2.24	TRUE	0.06	FALSE	-0.13	FALSE	-0.05	FALSE
+Vitvi18g00103	AT1G19250	basal_defence	FMO1	FMO1	flavin-dependent monooxygenase 1	38.654	-0.51	FALSE	0	FALSE	0	FALSE	0.01	FALSE	0.14	FALSE	0.07	FALSE
+Vitvi04g01214	AT2G33580	basal_defence	LYK5	LYK5	Protein kinase superfamily protein	29.085	-0.92	FALSE	0.01	FALSE	0	FALSE	-0.02	FALSE	1.21	FALSE	0.29	FALSE
+Vitvi18g00014	AT2G33580	basal_defence	LYK5	LYK5	Protein kinase superfamily protein	50.671	-1.36	TRUE	-0.76	FALSE	0	FALSE	0.06	FALSE	-0.41	FALSE	-0.67	FALSE
+Vitvi08g01377	AT2G35980	basal_defence	NHL10	YLS9	Late embryogenesis abundant (LEA) hydroxyproline-rich glycoprotein family	51.327	-0.56	FALSE	0.02	FALSE	0	FALSE	-0.02	FALSE	0.61	FALSE	0.07	FALSE
+Vitvi07g01908	AT3G52430	basal_defence	PAD4	PAD4	alpha/beta-Hydrolases superfamily protein	42.177	-1.02	TRUE	-0.59	FALSE	0	FALSE	-0.06	FALSE	-0.77	FALSE	-1.08	TRUE
+Vitvi06g04091	AT2G37040	basal_defence	PAL1	PAL1	PHE ammonia lyase 1	84.381	-0.79	FALSE	-0.94	FALSE	0	FALSE	-0.05	FALSE	-1.15	TRUE	0.12	FALSE
+Vitvi00g04609	AT3G53260	basal_defence	PAL2	PAL2	phenylalanine ammonia-lyase 2	84.74	-1.16	TRUE	-0.2	FALSE	0	FALSE	-0.01	FALSE	-0.5	FALSE	-0.18	FALSE
+Vitvi11g01361	AT3G53260	basal_defence	PAL2	PAL2	phenylalanine ammonia-lyase 2	52.907	-0.53	FALSE	-0.16	FALSE	0	FALSE	0	FALSE	-0.62	FALSE	-1.15	FALSE
+Vitvi11g04023	AT3G53260	basal_defence	PAL2	PAL2	phenylalanine ammonia-lyase 2	64.451	-1.68	TRUE	-0.44	FALSE	0	FALSE	0	FALSE	-2.03	TRUE	-1.31	TRUE
+Vitvi11g04024	AT3G53260	basal_defence	PAL2	PAL2	phenylalanine ammonia-lyase 2	49.457	-2.04	TRUE	-0.43	FALSE	0	FALSE	-0.01	FALSE	-1.74	TRUE	-0.34	FALSE
+Vitvi11g04036	AT3G53260	basal_defence	PAL2	PAL2	phenylalanine ammonia-lyase 2	66.582	-0.43	FALSE	-0.15	FALSE	0	FALSE	0	FALSE	-0.59	FALSE	-0.46	FALSE
+Vitvi13g00622	AT3G53260	basal_defence	PAL2	PAL2	phenylalanine ammonia-lyase 2	83.07	-0.33	FALSE	0.11	FALSE	0	FALSE	-0.08	FALSE	-2.69	TRUE	-1.21	TRUE
+Vitvi03g00752	AT2G14610	basal_defence	PR1	PR1	pathogenesis-related protein 1	64.706	-0.14	FALSE	0	FALSE	0	FALSE	1.26	TRUE	-1.65	TRUE	1.51	TRUE
+Vitvi03g00755	AT2G14610	basal_defence	PR1	PR1	pathogenesis-related protein 1	61.438	-0.04	FALSE	0.15	FALSE	0	FALSE	0.02	FALSE	-2.21	TRUE	-2.91	TRUE
+Vitvi08g02334	AT3G57260	basal_defence	PR2	BGL2	beta-1,3-glucanase 2	61.151	-0.21	FALSE	0.04	FALSE	0	FALSE	0.01	FALSE	0.04	FALSE	0.05	FALSE
+Vitvi01g01803	AT5G47910	basal_defence	RBOHD	RBOHD	respiratory burst oxidase homologue D	73.326	-0.54	FALSE	-0.13	FALSE	0	FALSE	-0.03	FALSE	-2.55	TRUE	-0.33	FALSE
+Vitvi14g00183	AT5G47910	basal_defence	RBOHD	RBOHD	respiratory burst oxidase homologue D	63.039	0.6	FALSE	0.51	FALSE	0	FALSE	-0.08	FALSE	0.92	FALSE	0.27	FALSE
+Vitvi19g00233	AT5G47910	basal_defence	RBOHD	RBOHD	respiratory burst oxidase homologue D	60.093	-0.34	FALSE	0.14	FALSE	0	FALSE	0.09	FALSE	-0.1	FALSE	0.43	FALSE
+Vitvi05g00062	AT5G14930	basal_defence	SAG101	SAG101	senescence-associated gene 101	34.746	-0.12	FALSE	0.51	FALSE	0	FALSE	0	FALSE	-1.14	TRUE	-1.13	TRUE
+Vitvi14g03030	AT5G14930	basal_defence	SAG101	SAG101	senescence-associated gene 101	37.542	-0.44	FALSE	-0.05	FALSE	0	FALSE	0.02	FALSE	-1.25	TRUE	-1.2	TRUE
+Vitvi14g03031	AT5G14930	basal_defence	SAG101	SAG101	senescence-associated gene 101	35.436	-0.25	FALSE	0.3	FALSE	0	FALSE	0.01	FALSE	-1.91	TRUE	-0.99	FALSE
+Vitvi14g03032	AT5G14930	basal_defence	SAG101	SAG101	senescence-associated gene 101	35.798	-0.35	FALSE	0.29	FALSE	0	FALSE	-0.14	FALSE	-2.28	TRUE	-2.55	TRUE
+Vitvi14g03033	AT5G14930	basal_defence	SAG101	SAG101	senescence-associated gene 101	37.184	-0.06	FALSE	0.52	FALSE	0	FALSE	0.02	FALSE	-3.39	TRUE	-3.64	TRUE
+Vitvi14g04641	AT5G14930	basal_defence	SAG101	SAG101	senescence-associated gene 101	36.735	-0.19	FALSE	-0.02	FALSE	0	FALSE	0	FALSE	-0.05	FALSE	0.01	FALSE
+Vitvi14g04642	AT5G14930	basal_defence	SAG101	SAG101	senescence-associated gene 101	36.823	-0.21	FALSE	0.89	FALSE	0	FALSE	-0.01	FALSE	-0.8	FALSE	-0.26	FALSE
+Vitvi14g04643	AT5G14930	basal_defence	SAG101	SAG101	senescence-associated gene 101	30.303	-0.67	FALSE	0.23	FALSE	0	FALSE	-0.01	FALSE	-0.42	FALSE	-0.21	FALSE
+Vitvi14g04644	AT5G14930	basal_defence	SAG101	SAG101	senescence-associated gene 101	38.462	-0.4	FALSE	0.01	FALSE	0	FALSE	-0.02	FALSE	-1.62	TRUE	-1.97	TRUE
+Vitvi17g00291	AT1G73805	basal_defence	SARD1	SARD1	Calmodulin binding protein-like protein	49.682	-1.22	TRUE	-0.51	FALSE	0	FALSE	0.01	FALSE	-0.96	FALSE	-1.41	TRUE
+Vitvi17g00292	AT1G73805	basal_defence	SARD1	SARD1	Calmodulin binding protein-like protein	50.233	-0.36	FALSE	-0.06	FALSE	0	FALSE	-0.31	FALSE	0.66	FALSE	1.08	TRUE
+Vitvi17g00293	AT1G73805	basal_defence	SARD1	SARD1	Calmodulin binding protein-like protein	53.96	-0.77	FALSE	-0.62	FALSE	0	FALSE	-0.03	FALSE	-1.33	TRUE	-2.27	TRUE
+Vitvi17g00964	AT2G31880	basal_defence	SOBIR1	SOBIR1	Leucine-rich repeat protein kinase family protein	63.78	-1.92	TRUE	-0.89	FALSE	0	FALSE	0.39	FALSE	-1.03	TRUE	-1.54	TRUE
+Vitvi06g00741	AT2G38470	basal_defence	WRKY33	WRKY33	WRKY DNA-binding protein 33	47.378	-1.18	TRUE	-1.02	TRUE	0	FALSE	-0.04	FALSE	0.3	FALSE	-0.35	FALSE
+Vitvi08g00793	AT2G38470	basal_defence	WRKY33	WRKY33	WRKY DNA-binding protein 33	44.876	-2.21	TRUE	-1.36	TRUE	0	FALSE	-0.1	FALSE	-1.03	TRUE	-1.53	TRUE
+Vitvi08g00868	AT3G56400	basal_defence	WRKY70	WRKY70	WRKY DNA-binding protein 70	41.143	0.12	FALSE	0.07	FALSE	0	FALSE	0.09	FALSE	-0.83	FALSE	-0.41	FALSE
+Vitvi13g01916	AT3G56400	basal_defence	WRKY70	WRKY70	WRKY DNA-binding protein 70	44.809	-0.18	FALSE	-0.19	FALSE	0	FALSE	0.01	FALSE	-1.69	TRUE	-0.64	FALSE
+Vitvi04g00052	AT2G25930	clock	ELF3	ELF3	hydroxyproline-rich glycoprotein family protein	40.387	1.93	TRUE	0.18	FALSE	0	FALSE	0.03	FALSE	0.23	FALSE	0.16	FALSE
+Vitvi09g00225	AT2G25930	clock	ELF3	ELF3	hydroxyproline-rich glycoprotein family protein	32.82	1.15	TRUE	-0.33	FALSE	0	FALSE	0.17	FALSE	0.9	FALSE	0.48	FALSE
+Vitvi06g00642	AT2G40080	clock	ELF4	ELF4	EARLY FLOWERING-like protein (DUF1313)	59.211	-0.18	FALSE	0.23	FALSE	0	FALSE	0	FALSE	0.14	FALSE	0.14	FALSE
+Vitvi13g01892	AT2G40080	clock	ELF4	ELF4	EARLY FLOWERING-like protein (DUF1313)	68.75	1.92	TRUE	0.38	FALSE	0	FALSE	0.03	FALSE	1.59	TRUE	0.25	FALSE
+Vitvi01g00499	AT1G68050	clock	FKF1	FKF1	flavin-binding, kelch repeat, f box 1	81.669	1.71	TRUE	0.97	FALSE	0	FALSE	-0.09	FALSE	2.85	TRUE	-0.18	FALSE
+Vitvi18g01553	AT1G22770	clock	GI	GI	gigantea protein (GI)	76.681	2.69	TRUE	1.32	TRUE	0	FALSE	-0.06	FALSE	0.7	FALSE	-0.23	FALSE
+Vitvi15g00870	AT1G01060	clock	LHY	LHY	Homeodomain-like superfamily protein	42.71	-4.07	TRUE	-0.67	FALSE	0	FALSE	-0.04	FALSE	-0.46	FALSE	0.13	FALSE
+Vitvi12g00825	AT5G64170	clock	LNK1	""	dentin sialophosphoprotein-like protein	37.691	-0.63	FALSE	0.71	FALSE	0	FALSE	-0.02	FALSE	0.26	FALSE	-0.36	FALSE
+Vitvi13g01492	AT3G54500	clock	LNK2	""	agglutinin-like protein	40.122	-0.28	FALSE	0.06	FALSE	0	FALSE	-0.08	FALSE	0.07	FALSE	-0.7	FALSE
+Vitvi06g00505	AT3G46640	clock	LUX	PCL1	Homeodomain-like superfamily protein	52.87	3.56	TRUE	0.4	FALSE	0	FALSE	0.02	FALSE	2.02	TRUE	0.17	FALSE
+Vitvi15g00879	AT5G24470	clock	PRR5	PRR5	two-component response regulator-like protein	58	-0.3	FALSE	0.12	FALSE	0	FALSE	0.26	FALSE	0.9	FALSE	-0.49	FALSE
+Vitvi16g01340	AT5G24470	clock	PRR5	PRR5	two-component response regulator-like protein	70.312	0.97	FALSE	0.17	FALSE	0	FALSE	0.04	FALSE	1.21	TRUE	-0.15	FALSE
+Vitvi06g00368	AT5G02810	clock	PRR7	PRR7	pseudo-response regulator 7	47.51	1.39	TRUE	0.77	FALSE	0	FALSE	-0.06	FALSE	0.34	FALSE	-0.69	FALSE
+Vitvi08g01139	AT5G02810	clock	PRR7	PRR7	pseudo-response regulator 7	70.149									-0.05	FALSE	0.02	FALSE
+Vitvi13g00203	AT5G02810	clock	PRR7	PRR7	pseudo-response regulator 7	47.497	2.03	TRUE	1.04	TRUE	0	FALSE	-0.02	FALSE	0.43	FALSE	0.02	FALSE
+Vitvi04g00845	AT5G17300	clock	RVE1	RVE1	Homeodomain-like superfamily protein	44.626	-0.79	FALSE	-0.81	FALSE	0	FALSE	0.2	FALSE	0.58	FALSE	0.95	FALSE
+Vitvi15g01097	AT5G52660	clock	RVE6	""	Homeodomain-like superfamily protein	57.538	0.3	FALSE	0.12	FALSE	0	FALSE	0.09	FALSE	0.23	FALSE	0.1	FALSE
+Vitvi16g01106	AT5G52660	clock	RVE6	""	Homeodomain-like superfamily protein	60.843	-0.38	FALSE	-0.27	FALSE	0	FALSE	0.27	FALSE	0.84	FALSE	0.36	FALSE
+Vitvi08g01149	AT3G09600	clock	RVE8	RVE8	Homeodomain-like superfamily protein	64.73	-2.38	TRUE	-0.57	FALSE	0	FALSE	0.04	FALSE	-0.03	FALSE	0.07	FALSE
+Vitvi17g00636	AT5G61380	clock	TOC1	TOC1	CCT motif -containing response regulator protein	56.349	0.08	FALSE	0	FALSE	0	FALSE	0.01	FALSE	-0.08	FALSE	-0.06	FALSE
+Vitvi17g00640	AT5G61380	clock	TOC1	TOC1	CCT motif -containing response regulator protein	51.118	0.09	FALSE	0.34	FALSE	0	FALSE	0.06	FALSE	1.05	TRUE	0.19	FALSE
+Vitvi17g04175	AT5G61380	clock	TOC1	TOC1	CCT motif -containing response regulator protein	35.762	0.61	FALSE	0.07	FALSE	0	FALSE	0	FALSE	0.55	FALSE	0.2	FALSE
+Vitvi04g00214	AT5G57360	clock	ZTL	ZTL	Galactose oxidase/kelch repeat superfamily protein	82.496	-0.05	FALSE	-0.04	FALSE	0	FALSE	0.02	FALSE	0.27	FALSE	0.05	FALSE
+Vitvi11g01220	AT5G57360	clock	ZTL	ZTL	Galactose oxidase/kelch repeat superfamily protein	82.82	0.06	FALSE	0.09	FALSE	0	FALSE	-0.13	FALSE	0.74	FALSE	0.07	FALSE
+Vitvi04g01670	AT1G77120	hypoxia_water	ADH1	ADH1	alcohol dehydrogenase 1	85.979	2.79	TRUE	0.45	FALSE	0	FALSE	0	FALSE	-0.19	FALSE	-0.67	FALSE
+Vitvi04g01671	AT1G77120	hypoxia_water	ADH1	ADH1	alcohol dehydrogenase 1	85.676	4.02	TRUE	1.36	TRUE	0	FALSE	0	FALSE	-0.28	FALSE	-0.13	FALSE
+Vitvi18g01223	AT1G77120	hypoxia_water	ADH1	ADH1	alcohol dehydrogenase 1	83.2	-0.01	FALSE	-0.15	FALSE	0	FALSE	-0.01	FALSE	-0.35	FALSE	-0.16	FALSE
+Vitvi18g01226	AT1G77120	hypoxia_water	ADH1	ADH1	alcohol dehydrogenase 1	81.842	0.2	FALSE	-0.12	FALSE	0	FALSE	0	FALSE	0.91	FALSE	-0.03	FALSE
+Vitvi03g00379	AT2G16060	hypoxia_water	HB1	HB1	hemoglobin 1	79.054	0.21	FALSE	0.06	FALSE	0	FALSE	0.06	FALSE	0.51	FALSE	-0.04	FALSE
+Vitvi03g01517	AT2G16060	hypoxia_water	HB1	HB1	hemoglobin 1	74.051	1.23	TRUE	0.17	FALSE	0	FALSE	0.01	FALSE	-0.3	FALSE	-0.29	FALSE
+Vitvi14g02926	AT2G16060	hypoxia_water	HB1	HB1	hemoglobin 1	65.414	0.04	FALSE	0.02	FALSE	0	FALSE	0	FALSE	-1.21	FALSE	-1.23	FALSE
+Vitvi07g00357	AT2G47520	hypoxia_water	HRE2	ERF71	Integrase-type DNA-binding superfamily protein	56.818	0.62	FALSE	-0.02	FALSE	0	FALSE	-0.11	FALSE	-0.22	FALSE	0.58	FALSE
+Vitvi01g00291	AT3G02550	hypoxia_water	LBD41	LBD41	LOB domain-containing protein 41	54.365	-0.92	FALSE	-2.2	TRUE	0	FALSE	0.02	FALSE	-1.13	FALSE	-0.18	FALSE
+Vitvi14g01193	AT3G02550	hypoxia_water	LBD41	LBD41	LOB domain-containing protein 41	53.401	2.56	TRUE	0.24	FALSE	0	FALSE	0	FALSE	-0.18	FALSE	0.15	FALSE
+Vitvi17g00325	AT3G02550	hypoxia_water	LBD41	LBD41	LOB domain-containing protein 41	52.92	2.09	TRUE	0.42	FALSE	0	FALSE	0	FALSE	0.14	FALSE	-0.24	FALSE
+Vitvi08g00117	AT5G39890	hypoxia_water	PCO2	""	2-aminoethanethiol dioxygenase, putative (DUF1637)	47.273	3.46	TRUE	0.66	FALSE	0	FALSE	0.01	FALSE	-1.78	TRUE	-0.14	FALSE
+Vitvi14g01906	AT5G39890	hypoxia_water	PCO2	""	2-aminoethanethiol dioxygenase, putative (DUF1637)	58.537	1.78	TRUE	0.3	FALSE	0	FALSE	0.4	FALSE	0.12	FALSE	-0.16	FALSE
+Vitvi17g00554	AT5G39890	hypoxia_water	PCO2	""	2-aminoethanethiol dioxygenase, putative (DUF1637)	58.333	0.42	FALSE	-0.05	FALSE	0	FALSE	0	FALSE	-1.66	TRUE	-0.74	FALSE
+Vitvi12g04334	AT4G33070	hypoxia_water	PDC1	""	Thiamine pyrophosphate dependent pyruvate decarboxylase family protein	55.474	-0.01	FALSE	0.04	FALSE	0	FALSE	0	FALSE	0.18	FALSE	0.01	FALSE
+Vitvi12g04341	AT4G33070	hypoxia_water	PDC1	""	Thiamine pyrophosphate dependent pyruvate decarboxylase family protein	55.474	0.03	FALSE	0	FALSE	0	FALSE	0	FALSE	-0.34	FALSE	-0.32	FALSE
+Vitvi07g02519	AT5G54960	hypoxia_water	PDC2	PDC2	pyruvate decarboxylase-2	75.573	0.04	FALSE	-0.02	FALSE	0	FALSE	0	FALSE	0.19	FALSE	0.05	FALSE
+Vitvi08g00690	AT5G54960	hypoxia_water	PDC2	PDC2	pyruvate decarboxylase-2	83.031	2.6	TRUE	-0.03	FALSE	0	FALSE	-0.02	FALSE	-0.33	FALSE	-0.93	FALSE
+Vitvi10g00553	AT5G54960	hypoxia_water	PDC2	PDC2	pyruvate decarboxylase-2	81.961	1.39	TRUE	0.08	FALSE	0	FALSE	0.02	FALSE	0.43	FALSE	-0.09	FALSE
+Vitvi11g00030	AT3G43190	hypoxia_water	SUS4	SUS4	sucrose synthase 4	81.615	-0.19	FALSE	-0.4	FALSE	0	FALSE	-0.05	FALSE	-2.41	TRUE	-2.24	TRUE
+Vitvi01g01038	AT1G69490	senescence	NAP	NAP	NAC-like, activated by AP3/PI	67.544	2.06	TRUE	0.42	FALSE	0	FALSE	0.01	FALSE	3.72	TRUE	0.22	FALSE
+Vitvi04g00592	AT1G69490	senescence	NAP	NAP	NAC-like, activated by AP3/PI	47.701									-0.02	FALSE	-0.01	FALSE
+Vitvi11g00333	AT4G13250	senescence	NYC1	NYC1	NAD(P)-binding Rossmann-fold superfamily protein	68.979	0.36	FALSE	0.37	FALSE	0	FALSE	0.06	FALSE	1.02	TRUE	-0.19	FALSE
+Vitvi06g01354	AT3G44880	senescence	PAO	ACD1	Pheophorbide a oxygenase family protein with Rieske 2Fe-2S domain-containing protein	74.566	0.44	FALSE	0.16	FALSE	0	FALSE	0.15	FALSE	1.36	TRUE	0.1	FALSE
+Vitvi10g00567	AT5G45890	senescence	SAG12	SAG12	senescence-associated gene 12	57.759	-0.18	FALSE	-0.67	FALSE	0	FALSE	0	FALSE	-2.57	TRUE	-5.82	TRUE
+Vitvi12g00196	AT5G45890	senescence	SAG12	SAG12	senescence-associated gene 12	59.119	0.54	FALSE	0.2	FALSE	0	FALSE	0	FALSE	-0.02	FALSE	-0.01	FALSE
+Vitvi02g00429	AT4G22920	senescence	SGR1	NYE1	non-yellowing 1	65.314	0.45	FALSE	0.83	FALSE	0	FALSE	0.14	FALSE	4.91	TRUE	0.63	FALSE
+Vitvi16g01213	AT4G23810	senescence	WRKY53	WRKY53	WRKY family transcription factor	42.14	-1.53	TRUE	-0.23	FALSE	0.67	FALSE	0.05	FALSE	0.08	FALSE	-1.12	TRUE
+Vitvi18g02625	AT1G10070	starvation_dark	BCAT2	BCAT-2	branched-chain amino acid transaminase 2	67.819	2.13	TRUE	1.11	TRUE	0	FALSE	-0.08	FALSE	0.58	FALSE	0.16	FALSE
+Vitvi18g02627	AT1G10070	starvation_dark	BCAT2	BCAT-2	branched-chain amino acid transaminase 2	66.321	0.52	FALSE	0.14	FALSE	0	FALSE	-0.02	FALSE	0.04	FALSE	0.06	FALSE
+Vitvi11g00513	AT5G20250	starvation_dark	DIN10	DIN10	Raffinose synthase family protein	67.232	0.04	FALSE	-0.03	FALSE	0	FALSE	0.01	FALSE	-0.08	FALSE	-0.92	FALSE
+Vitvi04g01540	AT4G35770	starvation_dark	DIN1_SEN1	SEN1	Rhodanese/Cell cycle control phosphatase superfamily protein	66.923	-0.71	FALSE	-0.06	FALSE	0	FALSE	0.04	FALSE	0.83	FALSE	-0.37	FALSE
+Vitvi06g00666	AT3G47340	starvation_dark	DIN6_ASN1	ASN1	glutamine-dependent asparagine synthase 1	86.851	1.09	TRUE	2.37	TRUE	0	FALSE	0.62	FALSE	-0.31	FALSE	-0.26	FALSE
+Vitvi10g00485	AT1G28330	starvation_dark	DRM1	DYL1	dormancy-associated protein-like 1	67.857	-0.36	FALSE	-0.78	FALSE	0	FALSE	0.29	FALSE	1.23	TRUE	-0.17	FALSE
+Vitvi05g00108	AT3G62420	starvation_dark	bZIP53	BZIP53	basic region/leucine zipper motif 53	37.179	0.91	FALSE	0.16	FALSE	0	FALSE	0.58	FALSE	2.8	TRUE	1.7	TRUE
+Vitvi07g00413	AT3G62420	starvation_dark	bZIP53	BZIP53	basic region/leucine zipper motif 53	53.061	0.9	FALSE	0.52	FALSE	0	FALSE	-0.28	FALSE	-0.65	FALSE	0.61	FALSE
+Vitvi14g00094	AT3G62420	starvation_dark	bZIP53	BZIP53	basic region/leucine zipper motif 53	52.083	-0.71	FALSE	-0.39	FALSE	0	FALSE	0	FALSE	-0.2	FALSE	0.65	FALSE
+Vitvi01g01584	AT1G76650	touch_rapid_stress	CML38	CML38	calmodulin-like 38	53.03	-0.09	FALSE	0.14	FALSE	0	FALSE	-0.04	FALSE	0.05	FALSE	0.05	FALSE
+Vitvi01g01585	AT1G76650	touch_rapid_stress	CML38	CML38	calmodulin-like 38	51.515	-0.45	FALSE	-0.15	FALSE	0	FALSE	-0.08	FALSE	-0.13	FALSE	0.02	FALSE
+Vitvi01g01586	AT1G76650	touch_rapid_stress	CML38	CML38	calmodulin-like 38	50.758	-0.29	FALSE	0.35	FALSE	0	FALSE	-0.09	FALSE	-0.22	FALSE	-0.09	FALSE
+Vitvi01g02228	AT1G76650	touch_rapid_stress	CML38	CML38	calmodulin-like 38	51.515	-2.91	TRUE	-1.63	TRUE	0	FALSE	-0.03	FALSE	-7.4	TRUE	-0.25	FALSE
+Vitvi01g02232	AT1G76650	touch_rapid_stress	CML38	CML38	calmodulin-like 38	53.03	-0.68	FALSE	-0.24	FALSE	0	FALSE	-0.01	FALSE	-0.23	FALSE	-0.11	FALSE
+Vitvi01g04404	AT1G76650	touch_rapid_stress	CML38	CML38	calmodulin-like 38	57.576	-0.01	FALSE	0.27	FALSE	0	FALSE	-0.03	FALSE	-0.01	FALSE	-0.02	FALSE
+Vitvi16g00350	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	50.505	0.36	FALSE	-0.93	FALSE	0	FALSE	0.05	FALSE	0.03	FALSE	0.17	FALSE
+Vitvi16g00362	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	39.711	-1.38	TRUE	-2.11	TRUE	0	FALSE	0.04	FALSE	0.11	FALSE	-0.01	FALSE
+Vitvi16g00363	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	39.711	-1.93	TRUE	-2.04	TRUE	0	FALSE	0.01	FALSE	0.13	FALSE	-0.02	FALSE
+Vitvi16g00370	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	40.364	-0.73	FALSE	-1.45	TRUE	0	FALSE	0.02	FALSE	0.42	FALSE	0.14	FALSE
+Vitvi16g00380	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	44.715	0.15	FALSE	-0.07	FALSE	0	FALSE	-0.05	FALSE	3.26	TRUE	1.17	FALSE
+Vitvi16g01423	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	40.146	-0.65	FALSE	-1.03	TRUE	0.63	FALSE	0.13	FALSE	1.09	FALSE	0.49	FALSE
+Vitvi16g01424	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	39.711	-1.22	TRUE	-1.92	TRUE	0	FALSE	0.1	FALSE	0.14	FALSE	0.02	FALSE
+Vitvi16g01429	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	49.239	-0.61	FALSE	-1.46	TRUE	0	FALSE	0.05	FALSE	0.58	FALSE	0.13	FALSE
+Vitvi16g01430	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	49.744	-0.38	FALSE	-1.47	TRUE	0	FALSE	0.04	FALSE	0.35	FALSE	0.06	FALSE
+Vitvi16g01432	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	42.164	0.01	FALSE	-0.69	FALSE	0	FALSE	0.64	FALSE	1.19	TRUE	0.45	FALSE
+Vitvi16g01434	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	40.288	-2.91	TRUE	-1.66	TRUE	0	FALSE	0.03	FALSE	1.46	TRUE	0	FALSE
+Vitvi16g01435	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	39.785	-2.95	TRUE	-2.24	TRUE	0	FALSE	0.04	FALSE	0.79	FALSE	-0.01	FALSE
+Vitvi16g01437	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	48.309	-3.34	TRUE	-2.73	TRUE	0	FALSE	0.04	FALSE	1.06	FALSE	0.68	FALSE
+Vitvi16g01442	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	40.93	-1.91	TRUE	-2.29	TRUE	0	FALSE	0.01	FALSE	0.34	FALSE	0.24	FALSE
+Vitvi16g01443	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	50.538	-2.75	TRUE	-2.62	TRUE	0	FALSE	0.03	FALSE	1.3	TRUE	0.06	FALSE
+Vitvi16g01444	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	40.214	-0.92	FALSE	-1.36	TRUE	0	FALSE	0.28	FALSE	2.15	TRUE	1.31	TRUE
+Vitvi16g04131	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	40.146	-1.48	TRUE	-2.1	TRUE	0	FALSE	0.06	FALSE	0.21	FALSE	0.07	FALSE
+Vitvi16g04134	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	39.35	-0.04	FALSE	-0.08	FALSE	0	FALSE	0	FALSE	0.33	FALSE	0.35	FALSE
+Vitvi16g04136	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	45.876	-0.26	FALSE	-0.12	FALSE	0	FALSE	0	FALSE	-0.03	FALSE	0.01	FALSE
+Vitvi16g04137	AT5G51190	touch_rapid_stress	ERF105	""	Integrase-type DNA-binding superfamily protein	49.738	-3.83	TRUE	-2.68	TRUE	0	FALSE	0.02	FALSE	0.58	FALSE	0.1	FALSE
+Vitvi11g01684	AT5G57560	touch_rapid_stress	TCH4_XTH22	TCH4	Xyloglucan endotransglucosylase/hydrolase family protein	62.007	-1.36	TRUE	-2	TRUE	0	FALSE	0	FALSE	-0.04	FALSE	-0.04	FALSE
+Vitvi11g04357	AT5G57560	touch_rapid_stress	TCH4_XTH22	TCH4	Xyloglucan endotransglucosylase/hydrolase family protein	76.744	-1.2	TRUE	-0.63	FALSE	0	FALSE	-0.01	FALSE	-2.21	TRUE	-2.46	TRUE
+Vitvi11g04358	AT5G57560	touch_rapid_stress	TCH4_XTH22	TCH4	Xyloglucan endotransglucosylase/hydrolase family protein	74.775	-3.52	TRUE	-2.57	TRUE	0	FALSE	-0.02	FALSE	-0.04	FALSE	0.01	FALSE
+Vitvi04g00511	AT1G80840	touch_rapid_stress	WRKY40	WRKY40	WRKY DNA-binding protein 40	51.601	-1.21	TRUE	-0.54	FALSE	0	FALSE	-0.04	FALSE	-1.45	TRUE	-1.65	TRUE
+Vitvi09g01122	AT1G80840	touch_rapid_stress	WRKY40	WRKY40	WRKY DNA-binding protein 40	55.034	0.05	FALSE	0.54	FALSE	0	FALSE	-0.55	FALSE	-0.89	FALSE	-1.69	TRUE
+Vitvi03g00630	AT1G27730	touch_rapid_stress	ZAT10	STZ	salt tolerance zinc finger	49.796	-1.32	TRUE	-0.86	FALSE	0	FALSE	-0.06	FALSE	0.15	FALSE	-0.21	FALSE
+Vitvi18g00675	AT1G27730	touch_rapid_stress	ZAT10	STZ	salt tolerance zinc finger	51.055	-1.36	TRUE	-1.48	TRUE	0	FALSE	-0.02	FALSE	0.44	FALSE	0.25	FALSE
+Vitvi01g00246	AT1G13280	wound_JA	AOC4	AOC4	allene oxide cyclase 4	59.664	4.32	TRUE	1.65	TRUE	-0.88	FALSE	-1.92	TRUE	0.01	FALSE	0.32	FALSE
+Vitvi14g01246	AT1G13280	wound_JA	AOC4	AOC4	allene oxide cyclase 4	63.594	0.02	FALSE	-0.24	FALSE	0	FALSE	-0.88	FALSE	-0.84	FALSE	-0.19	FALSE
+Vitvi03g00391	AT5G42650	wound_JA	AOS	AOS	allene oxide synthase	54.262	-0.03	FALSE	-0.02	FALSE	0	FALSE	0	FALSE	-0.05	FALSE	0.01	FALSE
+Vitvi03g00394	AT5G42650	wound_JA	AOS	AOS	allene oxide synthase	54.115	-0.17	FALSE	0.12	FALSE	0	FALSE	0	FALSE	-0.08	FALSE	-0.04	FALSE
+Vitvi03g00395	AT5G42650	wound_JA	AOS	AOS	allene oxide synthase	54.713	-0.24	FALSE	0.13	FALSE	0	FALSE	-0.02	FALSE	-0.03	FALSE	0.05	FALSE
+Vitvi18g00886	AT5G42650	wound_JA	AOS	AOS	allene oxide synthase	65.643	1.95	TRUE	0.89	FALSE	0	FALSE	-0.66	FALSE	-0.31	FALSE	-0.49	FALSE
+Vitvi14g01552	AT3G48520	wound_JA	CYP94B3	CYP94B3	cytochrome P450, family 94, subfamily B, polypeptide 3	58.333	0.41	FALSE	0.52	FALSE	0	FALSE	0	FALSE	1.7	TRUE	0.35	FALSE
+Vitvi17g00119	AT3G48520	wound_JA	CYP94B3	CYP94B3	cytochrome P450, family 94, subfamily B, polypeptide 3	63.563	-1.16	TRUE	-3.48	TRUE	0	FALSE	-0.03	FALSE	-0.11	FALSE	0.03	FALSE
+Vitvi01g04267	AT2G27690	wound_JA	CYP94C1	CYP94C1	cytochrome P450, family 94, subfamily C, polypeptide 1	61.603	0.05	FALSE		FALSE	0	FALSE		FALSE	-2.29	TRUE	-0.15	FALSE
+Vitvi06g01454	AT2G27690	wound_JA	CYP94C1	CYP94C1	cytochrome P450, family 94, subfamily C, polypeptide 1	64.059	-0.03	FALSE	0.04	FALSE	0	FALSE	-0.83	FALSE	-0.48	FALSE	-0.42	FALSE
+Vitvi08g01487	AT2G27690	wound_JA	CYP94C1	CYP94C1	cytochrome P450, family 94, subfamily C, polypeptide 1	61.426	-1.16	TRUE	-0.15	FALSE	0	FALSE	-0.03	FALSE	-0.75	FALSE	-0.3	FALSE
+Vitvi18g00262	AT1G44350	wound_JA	ILL6	ILL6	IAA-amino acid hydrolase ILR1-like 6	72.208	1.1	TRUE	0.45	FALSE	0	FALSE	-1.05	TRUE	0.04	FALSE	-0.01	FALSE
+Vitvi15g01014	AT2G46370	wound_JA	JAR1	JAR1	Auxin-responsive GH3 family protein	63.761	0.37	FALSE	-0.49	FALSE	0	FALSE	-0.01	FALSE	0.66	FALSE	0.09	FALSE
+Vitvi09g00064	AT1G19180	wound_JA	JAZ1	JAZ1	jasmonate-zim-domain protein 1	42.857	0.9	FALSE	0.88	FALSE	0	FALSE	-0.89	FALSE	-0.95	FALSE	-1.29	TRUE
+Vitvi11g00050	AT1G19180	wound_JA	JAZ1	JAZ1	jasmonate-zim-domain protein 1	47.917	-0.35	FALSE	-0.04	FALSE	0	FALSE	-0.43	FALSE	-0.35	FALSE	-0.99	FALSE
+Vitvi01g02293	AT5G13220	wound_JA	JAZ10	JAZ10	jasmonate-zim-domain protein 10	47.264	0.97	FALSE	0.8	FALSE	0	FALSE	-1.09	TRUE	-1.16	TRUE	-0.27	FALSE
+Vitvi12g02718	AT5G20900	wound_JA	JAZ12	JAZ12	jasmonate-zim-domain protein 12	40	-0.15	FALSE	-0.16	FALSE	0	FALSE	-0.01	FALSE	-2.66	TRUE	-3.16	TRUE
+Vitvi01g00473	AT3G17860	wound_JA	JAZ3	JAZ3	jasmonate-zim-domain protein 3	40.055	0.14	FALSE	-0.24	FALSE	0	FALSE	-0.16	FALSE	-0.26	FALSE	-0.43	FALSE
+Vitvi17g00189	AT3G17860	wound_JA	JAZ3	JAZ3	jasmonate-zim-domain protein 3	39.583	0.45	FALSE	0.13	FALSE	0	FALSE	-0.17	FALSE	0.91	FALSE	-0.52	FALSE
+Vitvi04g04431	AT1G30135	wound_JA	JAZ8	JAZ8	jasmonate-zim-domain protein 8	48.837	-0.08	FALSE	-0.03	FALSE	0	FALSE	-0.73	FALSE	-0.04	FALSE	0.01	FALSE
+Vitvi10g00826	AT1G30135	wound_JA	JAZ8	JAZ8	jasmonate-zim-domain protein 8	49.606	-0.4	FALSE	-0.41	FALSE	0	FALSE	-0.1	FALSE	-0.53	FALSE	-2.41	TRUE
+Vitvi10g00827	AT1G30135	wound_JA	JAZ8	JAZ8	jasmonate-zim-domain protein 8	45.082	-0.38	FALSE	0.02	FALSE	0	FALSE	-0.13	FALSE	-0.28	FALSE	-0.05	FALSE
+Vitvi10g00828	AT1G30135	wound_JA	JAZ8	JAZ8	jasmonate-zim-domain protein 8	47.2	-2.01	TRUE	-1.81	TRUE	0	FALSE	-0.11	FALSE	0.2	FALSE	-0.06	FALSE
+Vitvi04g02169	AT1G19640	wound_JA	JMT	JMT	jasmonic acid carboxyl methyltransferase	46.486									-0.09	FALSE	-0.01	FALSE
+Vitvi18g02761	AT1G19640	wound_JA	JMT	JMT	jasmonic acid carboxyl methyltransferase	53.488	-1.57	TRUE	0.11	FALSE	0	FALSE	-1.88	TRUE	-0.71	FALSE	-3.29	TRUE
+Vitvi18g02763	AT1G19640	wound_JA	JMT	JMT	jasmonic acid carboxyl methyltransferase	56.701	-1.8	TRUE	0.01	FALSE	0	FALSE	-0.09	FALSE	-0.53	FALSE	-0.48	FALSE
+Vitvi06g00149	AT3G45140	wound_JA	LOX2	LOX2	lipoxygenase 2	55.488	-2.06	TRUE	-2.14	TRUE	0	FALSE	0	FALSE	-0.68	FALSE	-0.59	FALSE
+Vitvi06g00150	AT3G45140	wound_JA	LOX2	LOX2	lipoxygenase 2	53.846	0.1	FALSE	-0.12	FALSE	0	FALSE	-0.05	FALSE	-0.88	FALSE	-0.08	FALSE
+Vitvi06g00153	AT3G45140	wound_JA	LOX2	LOX2	lipoxygenase 2	56.622	-0.43	FALSE	-0.04	FALSE	0	FALSE	0.27	FALSE	-1.78	TRUE	-1.41	TRUE
+Vitvi06g00155	AT3G45140	wound_JA	LOX2	LOX2	lipoxygenase 2	60.468	-0.57	FALSE	-0.1	FALSE	0	FALSE	0.11	FALSE	2.73	TRUE	1.65	TRUE
+Vitvi06g00156	AT3G45140	wound_JA	LOX2	LOX2	lipoxygenase 2	61.568	-0.06	FALSE	0.53	FALSE	0	FALSE	0	FALSE	1.79	TRUE	0.1	FALSE
+Vitvi06g00158	AT3G45140	wound_JA	LOX2	LOX2	lipoxygenase 2	57.225	-2.09	TRUE	-4.75	TRUE	0	FALSE	-0.71	FALSE	-0.77	FALSE	-0.3	FALSE
+Vitvi13g01782	AT3G45140	wound_JA	LOX2	LOX2	lipoxygenase 2	70.694	-2.26	TRUE	-0.18	FALSE	0	FALSE	-0.08	FALSE	0.12	FALSE	0.1	FALSE
+Vitvi14g04489	AT3G45140	wound_JA	LOX2	LOX2	lipoxygenase 2	58.811	-1.84	TRUE	-0.04	FALSE	0	FALSE	-0.01	FALSE	-0.04	FALSE	-0.05	FALSE
+Vitvi14g04490	AT3G45140	wound_JA	LOX2	LOX2	lipoxygenase 2	37.5	-2.89	TRUE	-0.01	FALSE	0	FALSE	-0.02	FALSE	-0.03	FALSE	-0.01	FALSE
+Vitvi09g00085	AT1G17420	wound_JA	LOX3	LOX3	lipoxygenase 3	70.86	-0.37	FALSE	-0.31	FALSE	0	FALSE	-0.44	FALSE	-0.81	FALSE	-1.33	TRUE
+Vitvi10g00453	AT1G17420	wound_JA	LOX3	LOX3	lipoxygenase 3	63.951	-0.11	FALSE	-0.83	FALSE	0	FALSE	0.06	FALSE	0.4	FALSE	-0.15	FALSE
+Vitvi10g04323	AT1G17420	wound_JA	LOX3	LOX3	lipoxygenase 3	47.904	-0.33	FALSE	-0.19	FALSE	0	FALSE	0.09	FALSE	0.65	FALSE	0.05	FALSE
+Vitvi02g00698	AT1G32640	wound_JA	MYC2	MYC2	Basic helix-loop-helix (bHLH) DNA-binding family protein	56.871	-0.64	FALSE	-0.06	FALSE	0	FALSE	-0.7	FALSE	0.47	FALSE	-0.32	FALSE
+Vitvi18g00124	AT1G20510	wound_JA	OPCL1	OPCL1	OPC-8:0 CoA ligase1	69.686	0.15	FALSE	0.36	FALSE	0	FALSE	-0.29	FALSE	0.19	FALSE	-0.2	FALSE
+Vitvi11g00090	AT2G06050	wound_JA	OPR3	OPR3	oxophytodienoate-reductase 3	73.183	0.55	FALSE	0.05	FALSE	0	FALSE	-0.34	FALSE	-0.04	FALSE	-0.22	FALSE
+Vitvi02g01149	AT5G07010	wound_JA	ST2A	ST2A	sulfotransferase 2A	48.083	-0.3	FALSE	0	FALSE	0	FALSE	0	FALSE	-0.43	FALSE	-0.11	FALSE
+Vitvi13g00864	AT5G07010	wound_JA	ST2A	ST2A	sulfotransferase 2A	50.955	-0.04	FALSE	-0.02	FALSE	0	FALSE	0	FALSE	-0.01	FALSE	0	FALSE
+Vitvi13g01379	AT5G07010	wound_JA	ST2A	ST2A	sulfotransferase 2A	60.991	2.94	TRUE	0	FALSE	0	FALSE	0	FALSE	-2.32	TRUE	-4.3	TRUE
+Vitvi13g04453	AT5G07010	wound_JA	ST2A	ST2A	sulfotransferase 2A	54.167	0.41	FALSE	0.01	FALSE	0	FALSE	0	FALSE	-2.66	TRUE	-0.36	FALSE
+Vitvi13g04474	AT5G07010	wound_JA	ST2A	ST2A	sulfotransferase 2A	44.55	0.08	FALSE	0.03	FALSE	0	FALSE	0	FALSE	0.16	FALSE	0.17	FALSE
+Vitvi17g00461	AT5G07010	wound_JA	ST2A	ST2A	sulfotransferase 2A	44.164									-1.72	TRUE	-0.67	FALSE
+Vitvi17g04131	AT5G07010	wound_JA	ST2A	ST2A	sulfotransferase 2A	43.902	-0.01	FALSE	-0.01	FALSE	0	FALSE	0	FALSE	-1.05	FALSE	-0.09	FALSE

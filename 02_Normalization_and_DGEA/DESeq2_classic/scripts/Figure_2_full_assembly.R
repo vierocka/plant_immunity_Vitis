@@ -28,7 +28,9 @@ bottom_row <- p_pc12 + p_pc34 + plot_layout(guides = "collect", nrow = 1)
 final_fig2 <- top_row / bottom_row
 
 out_dir <- "../draft/Sections_by_VK/BMC_PlantBiology/Figures_main"  # 2026-10-15: BMC submission folder
-CairoPNG(file.path(out_dir, "Figure_2.png"), width = 4400, height = 4400, res = 300)
+# 2026-12-14: CairoPNG drew the dashed reference lines as dots (dash length not scaled with res); the cairo png device of
+# grDevices scales them as in the PDF
+grDevices::png(file.path(out_dir, "Figure_2.png"), width = 4400, height = 4400, res = 300, type = "cairo")
 print(final_fig2)
 dev.off()
 

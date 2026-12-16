@@ -1,0 +1,29 @@
+Recomputed Fisher p vs topGO classic: max |log10 diff| = 9.9e-14 (p > 1e-30)
+
+ORA significant terms (classic FDR < 0.05):
+Key: <source>
+         source terms n_DE_le2 units_le2 lost_jack1 lost_jack2 robust
+         <char> <int>    <int>     <int>      <int>      <int>  <int>
+1: STRING_Athal  4007        0       313        936       1460   2502
+2: STRING_Vitis  2931        0        15        707       1142   1789
+3:     TAIR_GAF  4892        0       397       1090       1778   3021
+   pct_robust
+        <num>
+1:       62.4
+2:       61.0
+3:       61.8
+collection sizes (sets of size 15-500 in the vsSusc Rpv12 0 hpi universe):
+          GO_TAIR   GO_STRING_Athal   GO_STRING_Vitis          KEGG_vvi 
+             1809              1918              1655               129 
+         KEGG_ath Pfam_STRING_Vitis 
+              134               227 
+
+GSEA sets with padj < 0.05:
+          collection  sets LE_le2 lost_drop1 lost_drop2 robust pct_robust
+              <char> <int>  <int>      <int>      <int>  <int>      <num>
+1:   GO_STRING_Athal  3919      4       1174       1823   2096       53.5
+2:   GO_STRING_Vitis  3148      2        975       1481   1667       53.0
+3:           GO_TAIR  3856      0       1062       1669   2187       56.7
+4:          KEGG_ath   438      0        142        221    217       49.5
+5:          KEGG_vvi   433      0        150        202    231       53.3
+6: Pfam_STRING_Vitis   715      0        241        380    335       46.9

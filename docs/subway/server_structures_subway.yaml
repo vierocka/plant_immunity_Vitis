@@ -1,0 +1,45 @@
+# slitherFlow spec, drafted from `snakemake --rulegraph`, edited by hand.
+#   slitherflow render docs/subway/server_structures_subway.yaml -o docs/subway/server_structures_subway.svg --png
+title: "Rpv pyramiding · structure pipeline"
+subtitle: "candidate protein pairs to high-confidence interactions  ·  ColabFold on a GPU node"
+input: {label: "Input", sublabel: "gene pairs + v4 proteome", file: "TSV"}
+
+trunk:
+  stations:
+    - {name: "Pair list", tool: "within-module, cross-module, controls"}
+    - {name: "AF2-Multimer", tool: "ColabFold · 5 models per pair"}
+  lines: [score, domains, sticky]
+
+lines:
+  score:
+    name: "Scoring and pass rules"
+    row: 0
+    to: "terminus"
+    stations:
+      - {name: "Model scores", tool: "ipTM · pTM · mean pLDDT"}
+      - {name: "Interface", tool: "CA-CA < 8 A, pLDDT >= 50 · contact PAE"}
+      - {name: "Pass rules", tool: "single ipTM >= 0.70 · strict 0.75 in all five", gap: 30}
+  domains:
+    name: "Domain architecture"
+    row: -1
+    to: "terminus"
+    stations:
+      - {name: "Pfam-A", tool: "HMMER hmmscan · best non-overlapping"}
+      - {name: "Interface map", tool: "which domains carry the contacts"}
+  sticky:
+    name: "Promiscuity control"
+    row: 1
+    to: "terminus"
+    stations:
+      - {name: "100-protein panel", tool: "does a gene pass with unrelated partners?"}
+  models:
+    name: "Gene-model dependence"
+    from: "input"
+    row: 2
+    optional: true
+    to: "terminus"
+    stations:
+      - {name: "Other annotations", tool: "see the gene-model map"}
+
+terminus: {name: "Interaction set", sublabel: "Figure 3 · Additional file 18 (Table S11)", row: 0, file: "TSV"}
+footnote: "Predictions are conditional on the gene models: the ten v4-based receptor interactions were not reproduced with the longer models of newer annotations."

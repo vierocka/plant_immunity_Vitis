@@ -1,0 +1,189 @@
+gene,total_reads,present_in,absent_in,reads_per_genotype,libs_detected_0_6_24hpi,called_DE,Chromosome,Start,Athal,AGI,homolog
+Vitvi07g04603,200,"Rpv12+1, Rpv12+1+3, Susceptible",Rpv12,0/42/130/28,0/0/0 | 3/3/1 | 2/2/1 | 0/3/3,FALSE,7,22476793,"",AT4G38070,NP_001320156.1 transcription factor bHLH131-like protein
+Vitvi15g01007,118,"Rpv12+1, Rpv12+1+3, Susceptible",Rpv12,0/21/62/35,0/0/0 | 1/3/2 | 3/3/2 | 2/3/3,FALSE,15,19982344,"",AT4G27250,NP_194455.2 NAD(P)-binding Rossmann-fold superfamily protein
+Vitvi06g04249,6224,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,1961/0/1821/2442,3/3/3 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,6,8715753,RNR2A,AT3G23580,NP_189000.1 ribonucleotide reductase 2A
+Vitvi04g01325,5164,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,734/0/2903/1527,3/3/0 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,4,18817799,GAMMANACA2,AT1G47260,NP_175159.1 gamma carbonic anhydrase 2
+Vitvi03g04450,4901,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,1642/0/1624/1635,3/3/3 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,3,18061334,ALATS,AT1G50200,NP_175439.2 Alanyl-tRNA synthetase
+Vitvi08g02397,3502,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,493/0/988/2021,3/3/0 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,8,21769036,"",AT3G14470,NP_188065.1 NB-ARC domain-containing disease resistance protein
+Vitvi08g01382,2727,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,1284/0/241/1202,3/3/3 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,8,16600697,"",AT3G52500,NP_566966.1 Eukaryotic aspartyl protease family protein
+Vitvi01g01355,2174,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,605/0/739/830,3/3/3 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,1,17811903,TLP3,AT2G47900,NP_850481.1 tubby like protein 3
+Vitvi13g02189,2008,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,795/0/881/332,3/3/3 | 0/0/0 | 3/3/3 | 2/3/0,TRUE,13,15153373,"","",a match not found in blastP with e-value<0.000001
+Vitvi04g02123,1512,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,971/0/84/457,3/3/0 | 0/0/0 | 2/1/2 | 2/3/2,FALSE,4,19024816,BSMT1,AT3G11480,NP_187755.2 S-adenosyl-L-methionine-dependent methyltransferases superfamily protein
+Vitvi13g01435,1204,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,575/0/415/214,3/3/3 | 0/0/0 | 3/3/3 | 2/3/0,TRUE,13,22293604,"",AT3G14470,NP_188065.1 NB-ARC domain-containing disease resistance protein
+Vitvi13g04329,1201,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,380/0/329/492,3/3/3 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,13,13819593,"","",a match not found in blastP with e-value<0.000001
+Vitvi14g04673,1138,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,403/0/477/258,3/3/3 | 0/0/0 | 3/3/3 | 2/3/0,TRUE,14,29587312,"",AT1G29740,NP_001320665.1 Leucine-rich repeat transmembrane protein kinase
+Vitvi09g04123,1076,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,560/0/310/206,3/3/3 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,9,4514649,"",AT1G52660,NP_001320574.1 P-loop containing nucleoside triphosphate hydrolases superfamily protein
+Vitvi04g04332,983,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,271/0/564/148,3/3/0 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,4,17885547,"","",a match not found in blastP with e-value<0.000001
+Vitvi14g04416,972,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,212/0/296/464,3/3/0 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,14,20057254,"",AT5G25800,"NP_197952.2 Polynucleotidyl transferase, ribonuclease H-like superfamily protein"
+Vitvi04g04218,876,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,596/0/189/91,3/3/3 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,4,10090685,"","",a match not found in blastP with e-value<0.000001
+Vitvi17g04034,840,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,156/0/175/509,3/3/3 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,17,2494971,WAK2,AT1G21270,NP_173549.1 wall-associated kinase 2
+Vitvi09g00394,817,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,285/0/236/296,3/2/3 | 0/0/0 | 3/3/3 | 2/3/3,TRUE,9,4268116,"",AT1G52360,"NP_001322820.1 Coatomer, beta' subunit"
+Vitvi00g04498,441,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,77/0/177/187,3/2/0 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,Un,7814410,"",AT1G61500,NP_564777.1 S-locus lectin protein kinase family protein
+Vitvi18g02846,428,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,174/0/178/76,3/3/3 | 0/0/0 | 3/3/3 | 2/3/0,TRUE,18,14078668,"","",a match not found in blastP with e-value<0.000001
+Vitvi09g00368,375,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,120/0/52/203,3/2/3 | 0/0/0 | 2/3/2 | 3/3/3,TRUE,9,4017684,RPS5,AT1G12220,NP_172686.1 Disease resistance protein (CC-NBS-LRR class) family
+Vitvi10g04344,369,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,120/0/95/154,3/3/1 | 0/0/0 | 2/3/3 | 3/3/3,TRUE,10,6801366,GLR2.6,AT5G11180,NP_196679.1 glutamate receptor 2.6
+Vitvi14g01033,369,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,211/0/110/48,3/3/3 | 0/0/0 | 3/3/3 | 2/3/0,TRUE,14,18620725,"",AT1G29740,NP_001320665.1 Leucine-rich repeat transmembrane protein kinase
+Vitvi11g00525,358,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,151/0/122/85,2/2/3 | 0/0/0 | 3/2/3 | 2/3/2,FALSE,11,5556301,"",AT5G20260,NP_197526.6 Exostosin family protein
+Vitvi02g00167,353,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,142/0/81/130,3/3/3 | 0/0/0 | 3/2/2 | 3/3/3,TRUE,2,1575523,CSLG3,AT4G23990,NP_194130.3 cellulose synthase like G3
+Vitvi00g00447,304,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,42/0/60/202,3/2/3 | 0/0/0 | 2/3/3 | 3/3/3,TRUE,Un,4644199,GAPC2,AT1G13440,NP_172801.1 glyceraldehyde-3-phosphate dehydrogenase C2
+Vitvi13g00796,302,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,165/0/60/77,3/3/3 | 0/0/0 | 3/2/2 | 2/3/2,FALSE,13,9351283,AHP5,AT1G03430,NP_563684.1 histidine-containing phosphotransfer factor 5
+Vitvi08g04001,295,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,65/0/122/108,3/3/0 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,8,16253,"","",a match not found in blastP with e-value<0.000001
+Vitvi11g01464,286,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,116/0/83/87,3/3/3 | 0/0/0 | 3/3/3 | 2/3/3,TRUE,11,6167070,"",AT5G52975,NP_568782.1 egg cell-secreted-like protein (DUF1278)
+Vitvi01g01537,282,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,65/0/87/130,3/1/3 | 0/0/0 | 3/2/3 | 3/3/3,TRUE,1,20730115,"",AT3G48140,NP_190397.1 B12D protein
+Vitvi16g00913,264,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,34/0/149/81,3/2/0 | 0/0/0 | 3/3/3 | 2/3/0,TRUE,16,15966768,"",AT3G46850,NP_566888.2 Subtilase family protein
+Vitvi13g00891,256,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,73/0/74/109,3/3/3 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,13,10917440,"",AT1G61670,NP_176360.2 Lung seven transmembrane receptor family protein
+Vitvi04g04291,247,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,61/0/112/74,3/3/2 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,4,15587247,"",AT3G13990,"NP_188015.2 dentin sialophosphoprotein, putative (DUF1296)"
+Vitvi05g04091,244,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,85/0/29/130,3/2/3 | 0/0/0 | 1/3/3 | 3/3/3,TRUE,5,3578598,"","",a match not found in blastP with e-value<0.000001
+Vitvi17g01374,231,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,75/0/51/105,3/3/3 | 0/0/0 | 3/2/3 | 2/3/3,TRUE,17,3352506,"",AT1G67850,NP_001320375.1 lysine ketoglutarate reductase trans-splicing protein (DUF707)
+Vitvi14g04414,227,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,51/0/70/106,3/2/0 | 0/0/0 | 2/3/3 | 3/3/2,TRUE,14,19977107,"",AT5G25800,"NP_197952.2 Polynucleotidyl transferase, ribonuclease H-like superfamily protein"
+Vitvi03g04389,226,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,62/0/92/72,3/3/2 | 0/0/0 | 3/3/3 | 3/3/3,TRUE,3,15732954,"","",a match not found in blastP with e-value<0.000001
+Vitvi03g01040,225,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,92/0/99/34,3/3/3 | 0/0/0 | 3/3/3 | 3/2/3,TRUE,3,15730974,RPN8A,AT5G05780,NP_196197.1 RP non-ATPase subunit 8A
+Vitvi07g04214,199,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,94/0/52/53,3/3/3 | 0/0/0 | 3/2/3 | 2/3/3,TRUE,7,10660186,"",AT5G19840,NP_001318604.1 2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein
+Vitvi11g04125,174,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,78/0/62/34,3/2/0 | 0/0/0 | 3/2/3 | 2/3/2,TRUE,11,5694998,RPP1,AT3G44480,NP_190034.2 Disease resistance protein (TIR-NBS-LRR class) family
+Vitvi04g04492,166,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,27/0/115/24,3/2/0 | 0/0/0 | 3/3/3 | 3/1/2,TRUE,4,22743889,CSLE1,AT1G55850,NP_175981.2 cellulose synthase like E1
+Vitvi07g04091,164,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,58/0/49/57,3/1/3 | 0/0/0 | 2/3/3 | 3/3/3,TRUE,7,4059112,"","",a match not found in blastP with e-value<0.000001
+Vitvi09g04124,155,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,69/0/31/55,2/3/3 | 0/0/0 | 1/3/3 | 3/3/3,TRUE,9,4517558,"","",a match not found in blastP with e-value<0.000001
+Vitvi07g01045,124,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,51/0/28/45,2/2/3 | 0/0/0 | 1/2/2 | 3/3/3,FALSE,7,14097597,"","",a match not found in blastP with e-value<0.000001
+Vitvi09g04341,86,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,19/0/34/33,1/3/2 | 0/0/0 | 1/3/3 | 2/2/3,FALSE,9,12670749,"",AT4G31880,NP_001190882.1 transcriptional regulator
+Vitvi01g04055,77,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,25/0/33/19,3/3/3 | 0/0/0 | 1/1/3 | 1/3/1,FALSE,1,2406845,"",AT3G01720,NP_566148.2 peptidyl serine alpha-galactosyltransferase
+Vitvi12g01760,73,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,36/0/23/14,3/2/3 | 0/0/0 | 2/1/2 | 1/3/1,FALSE,12,16753873,GHR1,AT4G20940,NP_001320016.1 Leucine-rich receptor-like protein kinase family protein
+Vitvi14g04070,63,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,37/0/12/14,3/3/3 | 0/0/0 | 2/2/2 | 2/3/2,FALSE,14,2080483,"",AT3G47200,"NP_190304.1 transmembrane protein, putative (DUF247)"
+Vitvi09g01798,61,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,21/0/20/20,2/2/2 | 0/0/0 | 1/1/3 | 1/2/2,FALSE,9,13411042,"",AT4G31880,NP_001190882.1 transcriptional regulator
+Vitvi10g01163,59,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,22/0/26/11,2/2/1 | 0/0/0 | 2/1/2 | 1/3/1,FALSE,10,16922659,MAN6,AT5G01930,NP_195813.1 Glycosyl hydrolase superfamily protein
+Vitvi05g04381,54,"Rpv12, Rpv12+1+3, Susceptible",Rpv12+1,21/0/18/15,1/2/3 | 0/0/0 | 1/2/2 | 1/2/3,FALSE,5,20565775,IREG1,AT2G38460,NP_001323540.1 iron regulated 1
+Vitvi16g04491,3179,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,1017/606/0/1556,0/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,16,21699889,"","",a match not found in blastP with e-value<0.000001
+Vitvi18g04004,2488,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,65/362/0/2061,0/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,18,328584,WAK2,AT1G21270,NP_173549.1 wall-associated kinase 2
+Vitvi19g04530,2309,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,401/1295/0/613,0/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,19,20810706,"","",a match not found in blastP with e-value<0.000001
+Vitvi19g04531,1745,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,343/976/0/426,0/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,19,20814385,"","",a match not found in blastP with e-value<0.000001
+Vitvi13g04521,1583,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,222/601/0/760,1/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,13,22807830,"","",a match not found in blastP with e-value<0.000001
+Vitvi04g00095,728,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,263/135/0/330,3/3/3 | 3/3/3 | 0/0/0 | 2/3/3,TRUE,4,941189,ATBFRUCT1,AT3G13790,NP_001189881.1 Glycosyl hydrolases family 32 protein
+Vitvi04g00646,706,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,98/341/0/267,0/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,4,7323758,"",AT5G10770,NP_196638.2 Eukaryotic aspartyl protease family protein
+Vitvi19g04455,704,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,36/644/0/24,2/2/3 | 3/2/2 | 0/0/0 | 1/3/1,TRUE,19,17902042,"",AT1G30260,NP_564352.1 galactosyltransferase family protein
+Vitvi12g04533,620,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,24/345/0/251,2/2/1 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,12,19919546,SAP130b,AT3G55220,NP_567016.1 Cleavage and polyadenylation specificity factor (CPSF) A subunit protein
+Vitvi14g00707,556,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,109/287/0/160,0/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,14,11767306,TPS9,AT1G23870,NP_173799.1 trehalose-phosphatase/synthase 9
+Vitvi18g00772,488,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,228/51/0/209,2/2/3 | 3/1/2 | 0/0/0 | 2/3/1,FALSE,18,8642877,"",AT5G67090,NP_569044.1 Subtilisin-like serine endopeptidase family protein
+Vitvi16g01552,483,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,149/106/0/228,3/3/3 | 3/1/1 | 0/0/0 | 2/3/3,TRUE,16,2844787,APA1,AT1G11910,NP_172655.1 aspartic proteinase A1
+Vitvi14g03012,438,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,139/242/0/57,0/2/3 | 3/3/3 | 0/0/0 | 2/3/0,TRUE,14,27777516,"","",a match not found in blastP with e-value<0.000001
+Vitvi04g01232,430,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,222/68/0/140,0/2/3 | 3/2/3 | 0/0/0 | 3/3/3,TRUE,4,17876196,"",AT3G18190,NP_188447.1 TCP-1/cpn60 chaperonin family protein
+Vitvi09g00107,376,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,56/98/0/222,2/1/3 | 3/2/2 | 0/0/0 | 3/3/2,TRUE,9,1134269,GRF5,AT3G13960,NP_188012.2 growth-regulating factor 5
+Vitvi04g01319,375,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,110/131/0/134,0/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,4,18781615,SYP112,AT2G18260,NP_179418.2 syntaxin of plants 112
+Vitvi04g04155,362,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,57/182/0/123,0/2/3 | 3/3/3 | 0/0/0 | 2/3/3,TRUE,4,7400020,"","",a match not found in blastP with e-value<0.000001
+Vitvi04g00817,332,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,106/141/0/85,0/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,4,10204586,"",AT5G07900,NP_568185.1 Mitochondrial transcription termination factor family protein
+Vitvi19g04581,321,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,138/91/0/92,0/2/3 | 3/3/3 | 0/0/0 | 3/3/2,TRUE,19,21881458,"",AT1G69550,NP_564971.2 disease resistance protein (TIR-NBS-LRR class)
+Vitvi16g04254,320,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,94/102/0/124,0/2/3 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,16,11231614,"",AT2G34930,NP_181039.1 disease resistance family protein / LRR family protein
+Vitvi14g01881,311,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,120/68/0/123,3/2/3 | 3/2/1 | 0/0/0 | 3/3/3,TRUE,14,29198128,"",AT3G28630,"NP_189504.2 actin cross-linking protein, putative (DUF569)"
+Vitvi10g04614,298,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,90/128/0/80,0/2/3 | 3/3/3 | 0/0/0 | 2/3/0,TRUE,10,19936991,RPN10,AT4G38630,NP_195575.1 regulatory particle non-ATPase 10
+Vitvi13g04576,220,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,37/28/0/155,2/1/3 | 2/1/3 | 0/0/0 | 2/3/3,TRUE,13,23981690,ANNAT4,AT2G38750,NP_001324877.1 annexin 4
+Vitvi14g00987,212,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,86/76/0/50,0/2/3 | 2/3/3 | 0/0/0 | 2/3/0,TRUE,14,17870629,IPP1,AT5G16440,NP_197148.3 isopentenyl diphosphate isomerase 1
+Vitvi10g01699,198,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,85/92/0/21,1/1/3 | 3/2/2 | 0/0/0 | 2/2/2,TRUE,10,2583540,HDR,AT4G34350,NP_567965.1 4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+Vitvi10g02306,196,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,63/111/0/22,0/3/3 | 3/3/3 | 0/0/0 | 2/2/2,TRUE,10,2631137,"",AT4G16380,NP_974559.5 Heavy metal transport/detoxification superfamily protein
+Vitvi07g04528,164,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,74/30/0/60,2/2/3 | 2/1/2 | 0/0/0 | 2/3/2,FALSE,7,20965258,"","",a match not found in blastP with e-value<0.000001
+Vitvi10g04106,156,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,87/49/0/20,1/3/3 | 3/2/2 | 0/0/0 | 2/3/2,TRUE,10,2546600,"","",a match not found in blastP with e-value<0.000001
+Vitvi08g01403,155,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,27/93/0/35,2/1/3 | 3/3/3 | 0/0/0 | 2/2/1,FALSE,8,16819576,ABA2,AT1G52340,NP_175644.1 NAD(P)-binding Rossmann-fold superfamily protein
+Vitvi12g01857,151,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,99/28/0/24,3/1/3 | 3/1/2 | 0/0/0 | 1/3/1,TRUE,12,18468092,"",AT3G14470,NP_188065.1 NB-ARC domain-containing disease resistance protein
+Vitvi13g04117,150,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,74/27/0/49,3/2/3 | 2/3/3 | 0/0/0 | 2/3/2,TRUE,13,3855727,"",AT5G59190,NP_568901.1 subtilase family protein
+Vitvi13g04118,144,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,23/96/0/25,0/2/3 | 3/3/3 | 0/0/0 | 1/3/2,FALSE,13,3858685,"","",a match not found in blastP with e-value<0.000001
+Vitvi16g04242,123,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,28/37/0/58,0/2/3 | 3/3/3 | 0/0/0 | 3/3/2,TRUE,16,11049454,RLP21,AT2G25470,NP_001325073.1 receptor like protein 21
+Vitvi09g04217,114,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,24/74/0/16,0/2/3 | 3/2/3 | 0/0/0 | 2/1/2,FALSE,9,8106029,"",AT2G03140,NP_001324743.1 alpha/beta-Hydrolases superfamily protein
+Vitvi16g04232,104,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,20/32/0/52,0/2/3 | 3/3/2 | 0/0/0 | 3/3/3,TRUE,16,10771184,RLP21,AT2G25470,NP_180117.4 receptor like protein 21
+Vitvi13g02340,99,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,14/42/0/43,0/2/3 | 3/3/2 | 0/0/0 | 3/3/3,TRUE,13,22802395,"",AT3G14470,NP_188065.1 NB-ARC domain-containing disease resistance protein
+Vitvi11g04058,96,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,46/12/0/38,2/1/3 | 2/2/1 | 0/0/0 | 3/2/0,FALSE,11,2175057,"",AT1G10340,NP_849631.1 Ankyrin repeat family protein
+Vitvi04g04484,95,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,21/36/0/38,0/2/3 | 3/2/2 | 0/0/0 | 3/2/3,FALSE,4,22486824,"",AT5G11240,NP_196685.2 transducin family protein / WD-40 repeat family protein
+Vitvi16g04251,90,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,22/30/0/38,0/2/3 | 3/2/3 | 0/0/0 | 3/3/3,TRUE,16,11216770,"","",a match not found in blastP with e-value<0.000001
+Vitvi01g01798,81,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,25/32/0/24,3/1/3 | 3/0/2 | 0/0/0 | 1/2/2,FALSE,1,23945495,"",AT5G47920,NP_199603.1 transcription elongation factor
+Vitvi02g04388,78,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,31/15/0/32,1/2/3 | 2/2/2 | 0/0/0 | 2/3/0,FALSE,2,17956064,"",AT5G17540,NP_197256.1 HXXXD-type acyl-transferase family protein
+Vitvi02g01237,71,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,21/22/0/28,2/0/3 | 3/1/1 | 0/0/0 | 2/3/0,FALSE,2,17965435,"",AT5G17540,NP_197256.1 HXXXD-type acyl-transferase family protein
+Vitvi10g04217,65,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,20/24/0/21,3/1/2 | 2/1/2 | 0/0/0 | 2/2/1,FALSE,10,3980927,TPS14,AT1G61680,NP_176361.2 terpene synthase 14
+Vitvi01g01916,64,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,16/24/0/24,3/1/1 | 2/2/2 | 0/0/0 | 1/3/2,FALSE,1,2374645,"","",a match not found in blastP with e-value<0.000001
+Vitvi06g01929,52,"Rpv12, Rpv12+1, Susceptible",Rpv12+1+3,21/17/0/14,2/2/3 | 1/2/3 | 0/0/0 | 2/2/2,FALSE,6,18086802,"",AT1G01800,NP_563635.1 NAD(P)-binding Rossmann-fold superfamily protein
+Vitvi05g04292,128,"Rpv12, Rpv12+1","Rpv12+1+3, Susceptible",37/91/0/0,0/2/3 | 3/2/3 | 0/0/0 | 0/0/0,FALSE,5,15734406,"","",a match not found in blastP with e-value<0.000001
+Vitvi06g01100,1762,"Rpv12, Susceptible","Rpv12+1, Rpv12+1+3",484/0/0/1278,0/2/3 | 0/0/0 | 0/0/0 | 3/3/3,TRUE,6,14167290,UGT78D2,AT5G17050,NP_197207.1 UDP-glucosyl transferase 78D2
+Vitvi15g04128,685,"Rpv12, Susceptible","Rpv12+1, Rpv12+1+3",208/0/0/477,0/2/3 | 0/0/0 | 0/0/0 | 3/3/3,TRUE,15,3826286,"","",a match not found in blastP with e-value<0.000001
+Vitvi15g04393,246,"Rpv12, Susceptible","Rpv12+1, Rpv12+1+3",162/0/0/84,0/2/3 | 0/0/0 | 0/0/0 | 3/3/3,FALSE,15,15429741,"","",a match not found in blastP with e-value<0.000001
+Vitvi06g00978,170,"Rpv12, Susceptible","Rpv12+1, Rpv12+1+3",31/0/0/139,0/2/3 | 0/0/0 | 0/0/0 | 3/3/3,TRUE,6,12058389,"",AT5G06120,NP_196230.2 ARM repeat superfamily protein
+Vitvi00g04509,161,"Rpv12, Susceptible","Rpv12+1, Rpv12+1+3",56/0/0/105,0/2/3 | 0/0/0 | 0/0/0 | 3/3/3,TRUE,Un,7877783,"",AT2G22590,NP_565540.4 UDP-Glycosyltransferase superfamily protein
+Vitvi13g02516,68,"Rpv12, Susceptible","Rpv12+1, Rpv12+1+3",28/0/0/40,2/3/0 | 0/0/0 | 0/0/0 | 1/3/1,FALSE,14,23349792,"",AT2G41905,NP_973662.1 transmembrane protein
+Vitvi14g04177,63,"Rpv12, Susceptible","Rpv12+1, Rpv12+1+3",25/0/0/38,3/2/0 | 0/0/0 | 0/0/0 | 3/3/2,FALSE,14,6652388,"","",a match not found in blastP with e-value<0.000001
+Vitvi12g02015,3875,Rpv12,"Rpv12+1, Rpv12+1+3, Susceptible",3875/0/0/0,0/2/3 | 0/0/0 | 0/0/0 | 0/0/0,FALSE,12,20991568,EMB2107,AT5G09900,"NP_974758.1 26S proteasome regulatory subunit, putative (RPN5)"
+Vitvi07g04276,1845,Rpv12,"Rpv12+1, Rpv12+1+3, Susceptible",1845/0/0/0,0/2/3 | 0/0/0 | 0/0/0 | 0/0/0,FALSE,7,13784591,"","",a match not found in blastP with e-value<0.000001
+Vitvi12g04440,451,"Rpv12, Rpv12+1+3","Rpv12+1, Susceptible",161/0/290/0,3/3/1 | 0/0/0 | 3/3/3 | 0/0/0,TRUE,12,18119494,"",AT1G73450,NP_177487.2 Protein kinase superfamily protein
+Vitvi10g04508,410,"Rpv12, Rpv12+1+3","Rpv12+1, Susceptible",382/0/28/0,3/3/1 | 0/0/0 | 2/1/2 | 0/0/0,TRUE,10,14670979,"","",a match not found in blastP with e-value<0.000001
+Vitvi09g04595,307,"Rpv12, Rpv12+1+3","Rpv12+1, Susceptible",146/0/161/0,3/3/3 | 0/0/0 | 3/3/3 | 0/0/0,TRUE,9,23861292,"","",a match not found in blastP with e-value<0.000001
+Vitvi05g01815,282,"Rpv12, Rpv12+1+3","Rpv12+1, Susceptible",169/0/113/0,3/3/3 | 0/0/0 | 2/3/3 | 0/0/0,TRUE,5,2408848,"",AT3G10720,NP_187683.2 Plant invertase/pectin methylesterase inhibitor superfamily
+Vitvi10g04118,198,"Rpv12, Rpv12+1+3","Rpv12+1, Susceptible",100/0/98/0,1/2/3 | 0/0/0 | 3/3/3 | 0/0/0,TRUE,10,2681913,"",AT1G21280,NP_173550.1 Copia-like polyprotein/retrotransposon
+Vitvi02g04080,86,"Rpv12, Rpv12+1+3","Rpv12+1, Susceptible",22/0/64/0,1/3/2 | 0/0/0 | 3/3/2 | 0/0/0,TRUE,2,3127337,mtLPD1,AT1G48030,NP_849782.1 mitochondrial lipoamide dehydrogenase 1
+Vitvi09g04145,51,"Rpv12, Rpv12+1+3","Rpv12+1, Susceptible",41/0/10/0,1/1/3 | 0/0/0 | 2/2/2 | 0/0/0,FALSE,9,5027213,"",AT1G21280,NP_173550.1 Copia-like polyprotein/retrotransposon
+Vitvi13g01638,5425,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/2652/0/2773,0/0/0 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,13,25833030,"",AT3G14470,NP_188065.1 NB-ARC domain-containing disease resistance protein
+Vitvi04g04009,4636,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/128/0/4508,0/0/0 | 3/3/2 | 0/0/0 | 3/3/3,TRUE,4,234606,"",AT5G25930,NP_197965.1 kinase family with leucine-rich repeat domain-containing protein
+Vitvi09g04292,645,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/360/0/285,0/0/0 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,9,11366872,"",AT3G14470,NP_188065.1 NB-ARC domain-containing disease resistance protein
+Vitvi09g04280,610,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/275/0/335,0/0/0 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,9,11149746,"",AT3G14460,NP_188064.1 LRR and NB-ARC domains-containing disease resistance protein
+Vitvi12g02039,389,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/82/0/307,0/0/0 | 3/3/2 | 0/0/0 | 2/3/2,FALSE,12,21421502,"",AT1G72060,NP_177351.1 serine-type endopeptidase inhibitor
+Vitvi08g01680,363,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/299/0/64,0/0/0 | 3/3/3 | 0/0/0 | 2/3/0,TRUE,8,19690945,HSP81-2,AT5G56030,NP_001190553.1 heat shock protein 81-2
+Vitvi05g04067,224,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/174/0/50,0/0/0 | 3/3/3 | 0/0/0 | 2/3/0,TRUE,5,2392616,"","",a match not found in blastP with e-value<0.000001
+Vitvi03g04245,141,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/76/0/65,0/0/0 | 3/3/3 | 0/0/0 | 3/3/3,TRUE,3,9133577,PRB1,AT2G14580,NP_179064.1 basic pathogenesis-related protein 1
+Vitvi19g04181,111,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/12/0/99,0/0/0 | 1/2/3 | 0/0/0 | 3/3/3,TRUE,19,4902944,"",AT4G27290,NP_001329181.1 S-locus lectin protein kinase family protein
+Vitvi19g01403,65,"Rpv12+1, Susceptible","Rpv12, Rpv12+1+3",0/38/0/27,0/0/0 | 2/3/1 | 0/0/0 | 2/3/2,FALSE,19,14674337,"",AT4G02660,NP_192175.3 Beige/BEACH and WD40 domain-containing protein
+Vitvi08g02275,685,Rpv12+1,"Rpv12, Rpv12+1+3, Susceptible",0/685/0/0,0/0/0 | 3/3/3 | 0/0/0 | 0/0/0,TRUE,8,18044018,"","",a match not found in blastP with e-value<0.000001
+Vitvi11g04123,624,Rpv12+1,"Rpv12, Rpv12+1+3, Susceptible",0/624/0/0,0/0/0 | 3/3/3 | 0/0/0 | 0/0/0,TRUE,11,5671880,"","",a match not found in blastP with e-value<0.000001
+Vitvi11g00962,146,Rpv12+1,"Rpv12, Rpv12+1+3, Susceptible",0/146/0/0,0/0/0 | 3/3/3 | 0/0/0 | 0/0/0,FALSE,11,13326022,"",AT5G61530,NP_001332246.1 small G protein family protein / RhoGAP family protein
+Vitvi14g04246,141,Rpv12+1,"Rpv12, Rpv12+1+3, Susceptible",0/141/0/0,0/0/0 | 3/3/3 | 0/0/0 | 0/0/0,FALSE,14,9388885,CYP89A6,AT1G64940,"NP_176674.1 cytochrome P450, family 87, subfamily A, polypeptide 6"
+Vitvi16g01546,2111,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/2111,0/0/0 | 0/0/0 | 0/0/0 | 3/3/3,FALSE,16,2477396,"",AT4G36550,NP_195373.6 ARM repeat superfamily protein
+Vitvi01g04343,302,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/302,0/0/0 | 0/0/0 | 0/0/0 | 2/3/0,FALSE,1,18264545,CHR5,AT2G13370,NP_178970.3 chromatin remodeling 5
+Vitvi14g04224,197,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/197,0/0/0 | 0/0/0 | 0/0/0 | 3/3/3,FALSE,14,8885439,"","",a match not found in blastP with e-value<0.000001
+Vitvi03g01799,178,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/178,0/0/0 | 0/0/0 | 0/0/0 | 2/3/3,FALSE,3,16884159,"",AT3G26040,NP_189233.1 HXXXD-type acyl-transferase family protein
+Vitvi14g04117,170,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/170,0/0/0 | 0/0/0 | 0/0/0 | 3/2/3,FALSE,14,4205514,"","",a match not found in blastP with e-value<0.000001
+Vitvi05g04377,157,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/157,0/0/0 | 0/0/0 | 0/0/0 | 3/3/3,FALSE,5,20474151,"",AT3G06240,NP_566277.2 F-box family protein
+Vitvi16g04273,142,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/142,0/0/0 | 0/0/0 | 0/0/0 | 2/3/1,FALSE,16,11805158,"","",a match not found in blastP with e-value<0.000001
+Vitvi01g02188,109,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/109,0/0/0 | 0/0/0 | 0/0/0 | 2/3/0,FALSE,1,18262887,AGO1,AT1G48410,NP_849784.1 Stabilizer of iron transporter SufD / Polynucleotidyl transferase
+Vitvi16g00329,97,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/97,0/0/0 | 0/0/0 | 0/0/0 | 3/3/3,FALSE,16,4950039,"",AT5G02930,NP_195913.1 F-box/RNI-like superfamily protein
+Vitvi10g04060,95,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/95,0/0/0 | 0/0/0 | 0/0/0 | 3/3/3,FALSE,10,1779977,"","",a match not found in blastP with e-value<0.000001
+Vitvi18g04498,90,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/90,0/0/0 | 0/0/0 | 0/0/0 | 2/3/3,FALSE,18,26801560,"","",a match not found in blastP with e-value<0.000001
+Vitvi01g04018,86,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/86,0/0/0 | 0/0/0 | 0/0/0 | 3/2/3,FALSE,1,917371,RPM1,AT3G07040,NP_187360.1 NB-ARC domain-containing disease resistance protein
+Vitvi15g04275,69,Susceptible,"Rpv12, Rpv12+1, Rpv12+1+3",0/0/0/69,0/0/0 | 0/0/0 | 0/0/0 | 1/2/3,FALSE,15,10755007,"",AT1G50180,NP_175437.1 NB-ARC domain-containing disease resistance protein
+Vitvi14g04689,248,"Rpv12+1, Rpv12+1+3","Rpv12, Susceptible",0/33/215/0,0/0/0 | 0/3/2 | 3/3/2 | 0/0/0,TRUE,14,30307718,"","",a match not found in blastP with e-value<0.000001
+Vitvi09g01214,52898,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,25031/15378/12489/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,9,19382968,"",AT3G47570,NP_566892.1 Leucine-rich repeat protein kinase family protein
+Vitvi10g00903,9608,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,153/3570/5885/0,3/2/1 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,10,12760747,EMS1,AT5G07280,NP_196345.1 Leucine-rich repeat transmembrane protein kinase
+Vitvi16g01733,8488,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,2491/3801/2196/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,16,10339081,XIF,AT2G31900,NP_001323601.1 myosin-like protein XIF
+Vitvi03g04196,5496,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,1630/1817/2049/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,3,6405947,ACR6,AT3G01990,NP_186848.1 ACT domain repeat 6
+Vitvi01g02072,3792,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,114/1104/2574/0,2/3/1 | 3/3/2 | 3/3/3 | 0/0/0,TRUE,1,8655650,"",AT1G10586,NP_001117258.1 basic helix-loop-helix (bHLH) DNA-binding superfamily protein
+Vitvi05g01159,2142,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,298/856/988/0,3/2/0 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,5,16552766,"",AT4G03020,NP_192211.2 transducin family protein / WD-40 repeat family protein
+Vitvi04g04232,1688,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,445/819/424/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,4,10730976,XIF,AT2G31900,NP_001323599.1 myosin-like protein XIF
+Vitvi14g04449,1646,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,519/541/586/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,14,22021903,"",AT1G18010,NP_564044.1 Major facilitator superfamily protein
+Vitvi06g04048,1251,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,483/378/390/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,6,1927741,GSTU8,AT3G09270,NP_187538.1 glutathione S-transferase TAU 8
+Vitvi12g01882,856,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,235/75/546/0,2/3/3 | 2/2/2 | 3/3/3 | 0/0/0,TRUE,12,18927406,"",AT1G07750,NP_172255.1 RmlC-like cupins superfamily protein
+Vitvi09g01646,797,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,59/440/298/0,3/3/3 | 2/3/3 | 3/3/3 | 0/0/0,TRUE,9,5972938,"",AT5G63020,NP_201107.2 Disease resistance protein (CC-NBS-LRR class) family
+Vitvi05g01412,636,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,102/330/204/0,3/2/0 | 2/3/2 | 3/2/3 | 0/0/0,TRUE,5,21341032,"",AT4G03490,NP_001328102.1 Ankyrin repeat family protein
+Vitvi13g02246,625,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,138/226/261/0,3/2/0 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,13,18277215,"",AT4G03490,NP_001328101.1 Ankyrin repeat family protein
+Vitvi01g04206,540,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,173/167/200/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,1,9473273,SUO,AT3G48050,NP_850669.2 protein SUO
+Vitvi14g00656,517,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,226/107/184/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,14,11009122,RHS17,AT4G38390,NP_195552.1 root hair specific 17
+Vitvi13g04585,503,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,46/157/300/0,3/3/3 | 3/3/2 | 3/3/3 | 0/0/0,TRUE,13,24138035,CBL2,AT5G55990,NP_200410.1 calcineurin B-like protein 2
+Vitvi12g04539,468,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,211/24/233/0,3/3/3 | 2/3/1 | 3/3/3 | 0/0/0,TRUE,12,19994473,"",AT3G61750,NP_001326254.1 Cytochrome b561/ferric reductase transmembrane with DOMON related domain-containing protein
+Vitvi14g04475,463,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,142/228/93/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,14,23121284,"","",a match not found in blastP with e-value<0.000001
+Vitvi18g04629,437,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,18/202/217/0,1/2/2 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,18,31049814,OPR2,AT1G76690,NP_177795.1 12-oxophytodienoate reductase 2
+Vitvi07g04392,421,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,141/147/133/0,3/3/3 | 3/3/3 | 2/3/3 | 0/0/0,TRUE,7,17560714,"",AT1G18010,NP_564044.1 Major facilitator superfamily protein
+Vitvi02g04256,416,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,148/165/103/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,2,11756012,"","",a match not found in blastP with e-value<0.000001
+Vitvi09g04211,391,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,116/122/153/0,3/3/3 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,9,7946729,"",AT4G21580,"NP_001078419.1 oxidoreductase, zinc-binding dehydrogenase family protein"
+Vitvi05g00110,332,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,70/43/219/0,3/3/0 | 3/2/1 | 3/3/3 | 0/0/0,TRUE,5,1039395,GAI,AT1G14920,NP_172945.1 GRAS family transcription factor family protein
+Vitvi09g00296,329,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,113/102/114/0,3/3/3 | 2/3/3 | 2/3/3 | 0/0/0,TRUE,9,3251196,ABCG29,AT3G16340,NP_001189911.1 pleiotropic drug resistance 1
+Vitvi11g04368,297,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,28/250/19/0,1/2/3 | 3/3/3 | 1/3/2 | 0/0/0,TRUE,11,19682978,"",AT1G79210,NP_178042.1 N-terminal nucleophile aminohydrolases (Ntn hydrolases) superfamily protein
+Vitvi15g04213,290,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,57/121/112/0,3/2/0 | 3/3/2 | 3/3/3 | 0/0/0,TRUE,15,7318617,"",AT1G58230,NP_001322631.1 binding protein
+Vitvi18g04748,258,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,71/83/104/0,3/3/2 | 3/3/3 | 2/3/3 | 0/0/0,TRUE,18,33691421,"",AT5G17680,NP_197270.1 disease resistance protein (TIR-NBS-LRR class)
+Vitvi12g04514,234,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,162/16/56/0,3/3/3 | 2/3/1 | 3/3/3 | 0/0/0,TRUE,12,19660408,"",AT3G14470,NP_188065.1 NB-ARC domain-containing disease resistance protein
+Vitvi00g04251,232,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,44/87/101/0,3/2/0 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,Un,4260203,"",AT1G58230,NP_001322631.1 binding protein
+Vitvi09g04270,205,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,72/92/41/0,3/3/2 | 2/3/2 | 3/2/3 | 0/0/0,TRUE,9,10432020,"","",a match not found in blastP with e-value<0.000001
+Vitvi01g01133,173,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,40/91/42/0,3/2/3 | 3/3/1 | 3/1/2 | 0/0/0,TRUE,1,14687485,FANCM,AT1G35530,NP_001320963.1 DEAD/DEAH box RNA helicase family protein
+Vitvi05g04471,159,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,41/63/55/0,3/2/0 | 2/3/3 | 3/2/3 | 0/0/0,TRUE,5,23096875,"","",a match not found in blastP with e-value<0.000001
+Vitvi13g04257,158,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,46/48/64/0,3/2/0 | 3/3/3 | 3/1/3 | 0/0/0,TRUE,13,9528821,"","",a match not found in blastP with e-value<0.000001
+Vitvi19g04564,139,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,40/37/62/0,2/3/2 | 2/3/3 | 2/3/3 | 0/0/0,FALSE,19,21423490,EMB2771,AT5G05560,NP_001318485.1 E3 ubiquitin ligase
+Vitvi12g04379,137,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,26/29/82/0,2/2/2 | 1/3/3 | 2/3/3 | 0/0/0,TRUE,12,15700282,"","",a match not found in blastP with e-value<0.000001
+Vitvi09g04077,123,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,50/26/47/0,2/2/3 | 1/2/3 | 2/2/3 | 0/0/0,FALSE,9,2989886,"","",a match not found in blastP with e-value<0.000001
+Vitvi17g04175,121,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,23/31/67/0,0/3/2 | 1/2/2 | 3/3/2 | 0/0/0,FALSE,17,7871268,TOC1,AT5G61380,NP_200946.1 CCT motif -containing response regulator protein
+Vitvi07g04640,117,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,27/48/42/0,3/2/0 | 3/2/2 | 2/2/2 | 0/0/0,TRUE,7,23305188,"","",a match not found in blastP with e-value<0.000001
+Vitvi01g02082,111,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,58/26/27/0,2/3/3 | 2/3/1 | 2/1/2 | 0/0/0,FALSE,1,9468698,"",AT3G52950,NP_190863.3 CBS / octicosapeptide/Phox/Bemp1 (PB1) domains-containing protein
+Vitvi13g04788,106,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,17/48/41/0,2/2/2 | 3/3/3 | 3/2/3 | 0/0/0,TRUE,13,27944761,"",AT3G14460,NP_188064.1 LRR and NB-ARC domains-containing disease resistance protein
+Vitvi19g01895,101,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,41/35/25/0,1/1/3 | 2/1/2 | 2/1/2 | 0/0/0,FALSE,19,3571070,"","",a match not found in blastP with e-value<0.000001
+Vitvi13g02554,95,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,29/33/33/0,3/2/0 | 3/3/3 | 3/3/3 | 0/0/0,TRUE,13,27947341,"",AT3G14470,NP_188065.1 NB-ARC domain-containing disease resistance protein
+Vitvi15g04212,85,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,25/22/38/0,2/2/2 | 0/3/2 | 2/3/2 | 0/0/0,FALSE,15,7316819,"","",a match not found in blastP with e-value<0.000001
+Vitvi09g04542,62,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,18/16/28/0,1/2/2 | 3/3/0 | 3/2/3 | 0/0/0,FALSE,9,21985912,"","",a match not found in blastP with e-value<0.000001
+Vitvi08g00749,61,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,17/22/22/0,1/1/3 | 1/2/2 | 2/1/2 | 0/0/0,FALSE,8,9220313,ACT11,AT3G12110,NP_187818.1 actin-11
+Vitvi12g02300,51,"Rpv12, Rpv12+1, Rpv12+1+3",Susceptible,9/24/18/0,1/2/2 | 2/2/2 | 3/2/0 | 0/0/0,FALSE,12,3979893,"",AT5G36160,NP_198465.3 Tyrosine transaminase family protein

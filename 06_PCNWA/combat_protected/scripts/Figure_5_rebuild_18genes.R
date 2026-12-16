@@ -26,6 +26,7 @@ library(igraph)
 library(ggraph)
 library(ggplot2)
 library(cowplot)
+library(ggtext)   # 2026-12-14: rich-text header in panel C
 library(grid)
 
 PT_ADD    <- 2                  # user-requested global text enlargement
@@ -314,8 +315,9 @@ Pc <- ggplot(pc_df) +
            hjust = 0, size = 2.6 + MM_ADD + EXTRA_MM, fontface = "bold") +
   annotate("text", x = col_x_group + 0.05, y = header_y, label = "Group",
            hjust = 0.5, size = 2.6 + MM_ADD + EXTRA_MM, fontface = "bold") +
-  annotate("text", x = col_x_l2fc, y = header_y, label = "Rpv12 0h log₂FC",
-           hjust = 0.5, size = 2.4 + MM_ADD + EXTRA_MM, fontface = "bold") +
+  annotate("richtext", x = col_x_l2fc, y = header_y, label = "<i>Rpv12</i> 0 hpi<br>log<sub>2</sub>FC",   # 2026-12-14 VK: italic genotype, "0 hpi"
+           hjust = 0.5, size = 2.4 + MM_ADD + EXTRA_MM, fontface = "bold", fill = NA, label.colour = NA,
+           label.padding = grid::unit(0, "pt")) +
   annotate("text", x = col_x_conn, y = header_y, label = "STRING\nconnected",
            hjust = 0.5, size = 2.2 + MM_ADD + EXTRA_MM, fontface = "bold") +
   geom_hline(yintercept = n_genes + 0.7, color = "grey30", linewidth = 0.5) +

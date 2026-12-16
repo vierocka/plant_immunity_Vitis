@@ -11,6 +11,7 @@
 suppressPackageStartupMessages({
   library(ggplot2)
   library(patchwork)
+  library(ggtext)   # 2026-12-11: italic genotype names in the legend
 })
 
 output_dir <- "02_Normalization_and_DGEA"
@@ -71,10 +72,10 @@ names(sort(cvals, decreasing = TRUE)[1:50])
 #   (3 genes), live STRING v12 re-query FDR = 0.0293 (the 0.005 above was an old value kept to match the text; now replaced).
 ############################ FIGURE 2 PANEL B (PC1/PC2, PC3/PC4) ################
 # GO-term axis labels, from the enrichment check above:
-go_pc1 <- "Signal peptide\n(FDR=3.35e-07)"
-go_pc2 <- "NB-ARC/APAF-1 helical (NLR)\n(FDR=6.95e-06)"
-go_pc3 <- "Hypersensitive response\n(keyword; FDR=0.0306)"
-go_pc4 <- "Mixed STRING cluster incl.\nSAR annotations\n(FDR=0.029)"
+go_pc1 <- "Signal peptide<br>(FDR = 3.35 \u00d7 10<sup>\u22127</sup>)"   # 2026-12-11: x 10^-n notation as in the text (rich text; the font lacks superscript minus)
+go_pc2 <- "NB-ARC/APAF-1 helical (NLR)<br>(FDR = 6.95 \u00d7 10<sup>\u22126</sup>)"
+go_pc3 <- "Hypersensitive response\n(keyword; FDR = 0.0306)"
+go_pc4 <- "Mixed STRING cluster incl.\nSAR annotations\n(FDR = 0.029)"
 
 # Crosshairs at (0,0), same convention as the original Figure 2B, plus the
 # GO-term label positioned along each axis (x-axis label sits just above the
@@ -88,13 +89,13 @@ p_pc12 <- ggplot(scores, aes(PC1, PC2, color = genotype, shape = timepoint)) +
   geom_point(size = 3) +
   # hjust=1 anchors the label's RIGHT edge at x, so it grows leftward and
   # can't run off the right border; vjust=-0.5 sits it just above the line.
-  annotate("text", x = max(scores$PC1) * 0.95, y = 0, label = go_pc1,
-           hjust = 1, vjust = -0.25, size = 3.75, color = "grey30") +
+  annotate("richtext", x = max(scores$PC1) * 0.95, y = 0, label = go_pc1, fill = NA, label.colour = NA, label.padding = grid::unit(0, "pt"),
+           hjust = 1, vjust = -0.25, size = 3.75, color = "grey30", halign = 0.5) +
   # angle=90 rotated text: hjust now controls the position ALONG the text's
   # own baseline (i.e. vertically) -- hjust=1 anchors its TOP at y, so it
   # grows downward and can't run off the top border.
-  annotate("text", x = 0, y = max(scores$PC2) * 0.85, label = go_pc2,
-           angle = 90, hjust = 1, vjust = -0.25, size = 3.75, color = "grey30") +
+  annotate("richtext", x = 0, y = max(scores$PC2) * 0.85, label = go_pc2, fill = NA, label.colour = NA, label.padding = grid::unit(0, "pt"),
+           angle = 90, hjust = 1, vjust = -0.25, size = 3.75, color = "grey30", halign = 0.5) +
   scale_color_manual(values = geno_colors) +
   scale_shape_manual(values = time_shapes) +
   scale_x_continuous(expand = expansion(mult = 0.08)) +
@@ -126,6 +127,11 @@ p_pc34 <- ggplot(scores, aes(PC3, PC4, color = genotype, shape = timepoint)) +
   theme(axis.text = element_text(size = 16), axis.title = element_text(size = 16))
 
 p_pc12 <- p_pc12 + labs(shape = "time point (hpi)"); p_pc34 <- p_pc34 + labs(shape = "time point (hpi)")   # 2026-10-22: "time point" wording
+# 2026-12-11: legend titles capitalized as in Figure 5, genotype names italic, panel letters bold like A/B
+geno_md <- c(Susceptible = "Susceptible", Rpv12 = "*Rpv12*", `Rpv12+1` = "*Rpv12+1*", `Rpv12+1+3` = "*Rpv12+1+3*")
+fmt_cd <- list(labs(shape = "Time (hpi)", color = "Genotype"), scale_color_manual(values = geno_colors, labels = geno_md),
+               theme(legend.text = element_markdown(), plot.title = element_text(face = "bold", size = 22)))
+p_pc12 <- p_pc12 + fmt_cd; p_pc34 <- p_pc34 + fmt_cd
 combined <- p_pc12 + p_pc34 + plot_layout(guides = "collect")
 combined
 ggsave(file.path(output_dir, "Figure_2_PanelB_PC1_PC2_PC3_PC4_PROTECTED.png"), combined, width = 11, height = 5, dpi = 300)
@@ -142,8 +148,8 @@ for (i in 1:4) {
   n <- length(cvals_sorted)
   thresh <- sort(cvals, decreasing = TRUE)[50]  # 50th-highest contribution value
   plot(seq_len(n), cvals_sorted, pch = 1,
-       xlab = paste0(format(n, big.mark = " "), " genes"), ylab = "contributions (%)",
-       main = sprintf("PC%d (%.2f %%)", i, var_pct[i]))
+       xlab = paste0(format(n, big.mark = ","), " genes"), ylab = "contributions (%)",
+       main = sprintf("PC%d (%.2f%%)", i, var_pct[i]))
   abline(h = thresh, col = "red", lty = 2)
   text(x = n * 0.35, y = thresh, labels = "50 most contributing genes", pos = 3, col = "red", cex = 0.8)
   top50_list[[paste0("PC", i)]] <- data.frame(
@@ -163,8 +169,8 @@ for (i in 1:4) {
   n <- length(cvals_sorted)
   thresh <- sort(cvals, decreasing = TRUE)[50]
   plot(seq_len(n), cvals_sorted, pch = 1,
-       xlab = paste0(format(n, big.mark = " "), " genes"), ylab = "contributions (%)",
-       main = sprintf("PC%d (%.2f %%)", i, var_pct[i]))
+       xlab = paste0(format(n, big.mark = ","), " genes"), ylab = "contributions (%)",
+       main = sprintf("PC%d (%.2f%%)", i, var_pct[i]))
   abline(h = thresh, col = "red", lty = 2)
   text(x = n * 0.35, y = thresh, labels = "50 most contributing genes", pos = 3, col = "red", cex = 0.8)
 }

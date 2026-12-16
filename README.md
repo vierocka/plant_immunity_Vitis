@@ -7,6 +7,61 @@ Interactive app: [Grapevine Guardians — Unraveling Rpv Pyramidization's Impact
 
 > **Note:** the bioRxiv preprint linked above carries an earlier title and draft text.
 
+> **Status:** submitted to BMC Plant Biology on 23 October 2026; major revision received 4 December 2026;
+> revised version and point-by-point response submitted on 16 December 2026.
+
+---
+
+## Find it fast
+
+| Looking for | Go to |
+|---|---|
+| which script made a figure or an Additional file of the paper | [TRACEABILITY_TABLE.md](TRACEABILITY_TABLE.md) |
+| the order the analysis runs in, and what each step needs | [workflow/](workflow/README.md) — four Snakemake pipelines |
+| the same four pipelines as a picture | [docs/subway/](docs/subway/README.md) |
+| why a quality check was done and what it found | [Quality checks](#quality-checks-what-was-tested-and-what-came-out) below |
+| a folder of this repository | [Repository](#repository) below |
+| the data | [Data availability](#data-availability) below |
+
+## Quality checks: what was tested and what came out
+
+Each row is a check that a reviewer or we ourselves asked for. The full reasoning of each is in the numbered
+sections further down, and the methods are in Additional file 22 of the paper.
+
+| Check | Question | Result | Script |
+|---|---|---|---|
+| Sequencing batch | do the read-retention metrics differ between the two batches? | three of four metrics differ; both mates retained for 88–97% of pairs in every library | [`read_checks.R`](01_QC_and_Filtering/Batch_effects/read_checks.R) |
+| Mapping efficiency | does mapping depend on genotype rather than batch? | genotype F = 2.10, p = 0.12; batch p = 2 × 10⁻⁴, time point p = 4 × 10⁻⁵ | [`read_checks.R`](01_QC_and_Filtering/Batch_effects/read_checks.R), [`mapping_rate_by_genotype.R`](01_QC_and_Filtering/mapping_rate_by_genotype/mapping_rate_by_genotype.R) |
+| Normalization | which normalization and correction suits which analysis? | rlog + ComBat for correlation work, size factors for DE | [`Heteroscedasticity_check.R`](02_Normalization_and_DGEA/DESeq2_classic/scripts/Heteroscedasticity_check.R) |
+| Mean–variance | is the correlation matrix homoscedastic? | rlog + ComBat ρ = −0.0368; size-factor + ComBat ρ = −0.6811 (variance falls as the mean rises) | [`Heteroscedasticity_check.R`](02_Normalization_and_DGEA/DESeq2_classic/scripts/Heteroscedasticity_check.R) |
+| Residual batch | is any batch signal left after correction? | 19 genes with FDR < 0.05, none with \|log₂FC\| > 1 | [`Heteroscedasticity_check.R`](02_Normalization_and_DGEA/DESeq2_classic/scripts/Heteroscedasticity_check.R) |
+| RNA integrity | is library quality uniform? | median TIN per library from coverage (RSeQC tin.py) | [`run_one_by_one.sh`](01_QC_and_Filtering/RNA_degradation/run_one_by_one.sh) |
+| Fragments vs reads | did the 2023 counts count reads instead of pairs? | re-counted with `--countReadPairs`; DE conclusions unchanged | [`recount_read_pairs.sh`](01_QC_and_Filtering/recount_read_pairs/recount_read_pairs.sh), [`DESeq2_reads_vs_pairs.R`](01_QC_and_Filtering/recount_read_pairs/DESeq2_reads_vs_pairs.R) |
+| Low-count filter | does the 15-read filter change the result? | checked across cutoffs | [`low_count_filter_check.R`](01_QC_and_Filtering/low_count_filter_check/low_count_filter_check.R) |
+| Replicates | do the three plants per condition agree? | within-condition median Pearson r = 0.9965 vs 0.9866 between conditions | `02_Normalization_and_DGEA/` |
+| Network threshold | does the network survive another correlation cutoff? | 8,485 / 7,299 / 4,252 modules at r ≥ 0.757 / 0.8077 / 0.8839; STRING enrichment holds at all three | [`SF6_network_robustness_rebuild.R`](06_PCNWA/string-db/scripts/SF6_network_robustness_rebuild.R) |
+| Enrichment robustness | do the enriched terms depend on paralogs, small gene sets or batch? | paralog-collapse, few-gene and batch-association checks | [`08_GO_enrichment/scripts/`](08_GO_enrichment/scripts) |
+| Promiscuity | does a protein pass with any partner? | SOBIR1 0/100, LRIP1 2/94 in the 100-protein panel; negative control 0 of 366 pairs | [`stickiness_panel_stats.py`](PPIs/stickiness_stats/stickiness_panel_stats.py) |
+| Gene models | do the predictions survive other annotations? | none of the ten receptor pairs passed with the longer models of newer annotations | [`gene_model_cross_annotation.py`](PPIs/gene_models/gene_model_cross_annotation.py) |
+
+## Repository
+
+| Folder | Content |
+|---|---|
+| [`01_QC_and_Filtering/`](01_QC_and_Filtering) | mapping, counting, batch tests, RNA integrity, filter and mapping-rate checks |
+| [`02_Normalization_and_DGEA/`](02_Normalization_and_DGEA) | DESeq2 (primary), the superseded t-test exploration, the Chitarrini cross-check |
+| [`03_AED/`](03_AED) | genome-wide expression distance, its noise control and the external reference datasets |
+| [`05_transcriptional_dynamics/`](05_transcriptional_dynamics) | DEG-count models, temporal categories, cross-genotype groups |
+| [`06_PCNWA/`](06_PCNWA) | correlation network, modules and hubs, WGCNA comparison, STRING support |
+| [`08_GO_enrichment/`](08_GO_enrichment) | topGO, fgsea, KEGG and STRING enrichment with their robustness checks |
+| [`PPIs/`](PPIs) | AlphaFold2-Multimer screen, domains, promiscuity panel, gene-model comparison |
+| [`Athaliana_homology/`](Athaliana_homology) | BLASTP homology to *Arabidopsis thaliana* |
+| [`Chitarrini2020/`](Chitarrini2020), [`Shi_2024/`](Shi_2024), [`Froussios_2019/`](Froussios_2019) | external datasets, reprocessed with the same pipeline |
+| [`data_files/`](data_files) | shared matrices and metadata used by several analyses |
+| [`workflow/`](workflow/README.md), [`config/`](config), [`docs/subway/`](docs/subway/README.md) | the four pipelines, their settings and their maps |
+| [`TRACEABILITY_TABLE.md`](TRACEABILITY_TABLE.md), [`ROADMAP.md`](ROADMAP.md) | paper item → script; project status and what is not tracked |
+| [`07_exploratory_Splicing_junctions/`](07_exploratory_Splicing_junctions), [`de_novo_assembly/`](de_novo_assembly), [`qPCR/`](qPCR) | exploratory, not part of the submission |
+
 ---
 
 ## Overview
@@ -23,7 +78,7 @@ All three resistant genotypes already differed from the susceptible control at i
 |---|---|
 | Raw RNA-seq | NCBI BioProject **PRJNA1358055** |
 | Processed data (DESeq2 results, AF2-Multimer PPIs, raw/ComBat-corrected counts, sample metadata) | Zenodo [10.5281/zenodo.21623285](https://doi.org/10.5281/zenodo.21623285) |
-| Reprocessed external datasets (Chitarrini 2020, Shi 2024, Froussios 2019 — size factors, normalized expression, DE results; Additional file 13: Table S8, Additional file 20: Table S12, Additional file 6: Table S3) | Zenodo [10.5281/zenodo.23579867](https://doi.org/10.5281/zenodo.23579867) (all supplementary tables) |
+| Reprocessed external datasets (Chitarrini 2020, Shi 2024, Froussios 2019 — size factors, normalized expression, DE results; Additional file 13: Table S9, Additional file 23: Table S14, Additional file 5: Table S3) | Zenodo [10.5281/zenodo.23579867](https://doi.org/10.5281/zenodo.23579867) (all supplementary tables) |
 | Interactive Shiny app | https://vierakovacova.shinyapps.io/playing_with_immunity/ |
 | All analysis scripts | This repository |
 
@@ -109,7 +164,7 @@ Before touching expression values, we tested whether the two sequencing batches 
 
 **Mapping efficiency (one model, `read_checks.R`, section 2026-10-19):** quasibinomial GLM of the uniquely mapped-read proportion with batch, time point and genotype; genotype F = 2.10, p = 0.12 (batch p = 2 × 10⁻⁴, time point p = 4 × 10⁻⁵). Median uniquely mapped reads: susceptible 90.4%, *Rpv12* 92.1%, *Rpv12+1* 93.2%, *Rpv12+1+3* 94.3%. This replaces an earlier Gaussian GLM with replicate labels as a factor and a separate unmapped-read model.
 
-**Interpretation:** Three of four metrics differed significantly between batches. Both mates were retained for 88–97% of read pairs in every library and dropped reads did not differ between batches, indicating comparable overall data quality, but the differing forward/reverse-only and paired survival rates point to RNA fragmentation or library-preparation differences between batches. (2026-10-23: the FDRs of dropped and paired reads were swapped in earlier versions; recomputed in `read_checks.R`.) This confirmed that batch correction was necessary before any biological analysis.
+**Interpretation:** Three of four metrics differed significantly between batches. Both mates were retained for 88–97% of read pairs in every library and dropped reads did not differ between batches, indicating high read-pair retention in both batches, but the differing forward/reverse-only and paired survival rates point to RNA fragmentation or library-preparation differences between batches. (2026-10-23: the FDRs of dropped and paired reads were swapped in earlier versions; recomputed in `read_checks.R`.) This confirmed that batch correction was necessary before any biological analysis.
 
 ---
 
@@ -117,7 +172,7 @@ Before touching expression values, we tested whether the two sequencing batches 
 
 **Script: `batch_effects.R`**
 
-Seven normalization/batch-correction combinations were compared (Additional file 3: Figure S2): raw counts; size-factor normalization; size-factor normalization + ComBat, with genotype x timepoint supplied as protected covariates or without protection; rlog transformation; and rlog + ComBat, again with or without condition-protection.
+Seven normalization/batch-correction combinations were compared (Additional file 1, Figure S2): raw counts; size-factor normalization; size-factor normalization + ComBat, with genotype x timepoint supplied as protected covariates or without protection; rlog transformation; and rlog + ComBat, again with or without condition-protection.
 
 Batch removal was quantified as the **Spearman correlation (ρ) between PC1 scores and batch assignment** — a high |ρ| means batch dominates the primary variance axis. Each PCA was run twice: colored by batch (to see technical structure) and by genotype × time (to see biological structure).
 
@@ -162,7 +217,7 @@ After choosing our normalization strategies, we verified (on the condition-prote
 
 ### 5. Aggregated Expression Divergence — AED (`03_AED/`)
 
-AED = mean squared gene-wise difference between two groups of samples (size-factor normalized, log₂, condition-protected ComBat). AED is reported **descriptively**, without p-values: with three libraries per group, the same plants sampled at all time points and ComBat fitted with the condition labels as protected covariates, permutation p-values would be neither informative nor calibrated (an earlier version used a 220-triplet null; withdrawn). Values for this study and for three reprocessed external datasets are in Additional file 5: Table S2.
+AED = mean squared gene-wise difference between two groups of samples (size-factor normalized, log₂, condition-protected ComBat). AED is reported **descriptively**, without p-values: with three libraries per group, the same plants sampled at all time points and ComBat fitted with the condition labels as protected covariates, permutation p-values would be neither informative nor calibrated (an earlier version used a 220-triplet null; withdrawn). Values for this study and for three reprocessed external datasets are in Additional file 3: Table S2.
 
 ComBat with protected covariates can overstate group separation in downstream analyses of the corrected matrix (Nygaard et al. 2016, *Biostatistics* 17:29–39); DESeq2 inference therefore uses raw counts with batch in the design (§7).
 
@@ -176,7 +231,7 @@ Script: `03_AED/analysis/combat_protected/scripts/SF3_rebuild.R` (panel C; panel
 
 ### 7. Differential Gene Expression Analysis — DGEA (`02_Normalization_and_DGEA/DESeq2_classic/`)
 
-Canonical DESeq2 negative-binomial model (`~ batch + condition`) on raw counts, apeglm-shrunken log2FC, zero-null Wald test with Benjamini–Hochberg FDR. DEGs defined as FDR < 0.05 and |apeglm log2FC| > 1. A total of **9,459 genes** were differentially expressed across all experimental conditions (Figure 3, Additional file 9: Table S5).
+Canonical DESeq2 negative-binomial model (`~ batch + condition`) on raw counts, apeglm-shrunken log2FC, zero-null Wald test with Benjamini–Hochberg FDR. DEGs defined as FDR < 0.05 and |apeglm log2FC| > 1. A total of **9,459 genes** were differentially expressed across all experimental conditions (Figure 2, Additional file 8: Table S5).
 
 | Comparison | 0 hpi Up / Down | 6 hpi Up / Down | 24 hpi Up / Down |
 |---|---|---|---|
@@ -190,7 +245,7 @@ and no longer used anywhere in the current analysis; preserved for
 comparison only, in `02_Normalization_and_DGEA/rlog_combat_ttest_exploration/`
 and `02_Normalization_and_DGEA/comparison_of_DESeq2_and_ttest/`.
 
-**Direct comparisons between the resistant genotypes** (`DESeq2_classic/scripts/DGEA_resistant_pairwise.R`; same fit, all 36 samples, `~ batch + condition`, reference level changed per contrast; results in `02_Normalization_and_DGEA/Rpv12_vs_Rpv12+1/`, `Rpv12_vs_Rpv12+1+3/`, `Rpv12+1_vs_Rpv12+1+3/`; workbook `DESeq2_classic/results/DGEA_reanalysis/resistant_pairwise_DESeq2.xlsx` = Additional file 19: Table S11, built by `resistant_pairwise_workbook.py`). DE = FDR < 0.05 and |apeglm log2FC| > 1:
+**Direct comparisons between the resistant genotypes** (`DESeq2_classic/scripts/DGEA_resistant_pairwise.R`; same fit, all 36 samples, `~ batch + condition`, reference level changed per contrast; results in `02_Normalization_and_DGEA/Rpv12_vs_Rpv12+1/`, `Rpv12_vs_Rpv12+1+3/`, `Rpv12+1_vs_Rpv12+1+3/`; workbook `DESeq2_classic/results/DGEA_reanalysis/resistant_pairwise_DESeq2.xlsx` = Additional file 19: Table S12, built by `resistant_pairwise_workbook.py`). DE = FDR < 0.05 and |apeglm log2FC| > 1:
 
 | Comparison | 0 hpi | 6 hpi | 24 hpi |
 |---|---|---|---|
@@ -202,7 +257,7 @@ Checks built into the script: exact reproduction of the canonical vs-susceptible
 
 ### 8. Gene categorization and transcriptional dynamics (`05_transcriptional_dynamics/`)
 
-Each DEG was assigned a temporal-response category (per genotype) and a cross-genotype group (identical pattern shared). DEG counts were summarized with negative binomial GLMs (Models A–E) and, for proportions of each group's gene pool, a quasibinomial GLM (Model F) (Additional file 10: Table S6; Additional file 12: Table S7). These are exploratory summaries: genes, not biological replicates, are the counted units, so the p-values do not reflect replicate-level uncertainty.
+Each DEG was assigned a temporal-response category (per genotype) and a cross-genotype group (identical pattern shared). DEG counts were summarized with negative binomial GLMs (Models A–E) and, for proportions of each group's gene pool, a quasibinomial GLM (Model F) (Additional file 9: Table S6; Additional file 10: Table S7). These are exploratory summaries: genes, not biological replicates, are the counted units, so the p-values do not reflect replicate-level uncertainty.
 
 **Temporal categories:**
 
@@ -234,11 +289,11 @@ Co-transcriptional networks were built from the full **9,459-gene canonical DESe
 
 **Key results** (see `06_PCNWA/network_robustness/README.md` for the full validation battery this summarizes):
 
-- Thresholds: with all 9,459 DE genes as anchors, r ≥ 0.757 / 0.8077 / 0.8839 (top 1% / 0.5% / 0.1%) give 8,485 / 7,299 / 4,252 modules (≥ 3 partners; no module-trait test). Network edges are enriched for STRING v12.0 support over random pairs at all thresholds, increasingly with stringency: all evidence 2.0 / 2.4 / 3.4-fold, experimental only 2.8 / 3.2 / 5.9-fold, without text-mining/database 2.6 / 3.1 / 4.9-fold (Additional file 15: Figure S7; `06_PCNWA/network_robustness/15_*`, `16_*`).
+- Thresholds: with all 9,459 DE genes as anchors, r ≥ 0.757 / 0.8077 / 0.8839 (top 1% / 0.5% / 0.1%) give 8,485 / 7,299 / 4,252 modules (≥ 3 partners; no module-trait test). Network edges are enriched for STRING v12.0 support over random pairs at all thresholds, increasingly with stringency: all evidence 2.0 / 2.4 / 3.4-fold, experimental only 2.8 / 3.2 / 5.9-fold, without text-mining/database 2.6 / 3.1 / 4.9-fold (Additional file 14: Figure S7; `06_PCNWA/network_robustness/15_*`, `16_*`).
 - Module PC1 explains 85% of within-module variance on average (genome-wide WGCNA modules: 61%); 13.7–17.5% of modules show elevated STRING scores in a size-matched permutation test (5% expected).
 - Noise perturbation, on the primary matrix (rlog, condition-protected ComBat, 9,459 DEGs, 938,485 edges at r ≥ 0.8077): edge recall 99.6% at 0.5% per-gene Gaussian noise and 95.3% at 5% (Jaccard 0.993 and 0.929; 200 replicates per level). On DESeq2 Pearson residuals: 99.4% and 93.1%.
 - Classical WGCNA (genome-wide) gives 53 modules, two of which hold 5,499 and 3,896 genes — too broad for the single-anchor neighborhoods used to select pairs for structural screening.
-- Network density: no association with locus dosage or time point (Additional file 17: Figure S8). Per-genotype density follows the same order as within-genotype temporal change (AED), as expected for nine-sample networks dominated by time-point means, so the two measures are not independent. A fixed r threshold has a different null exceedance rate at different n (r ≥ 0.8077: about 0.4% at n = 9, 0.07% at n = 12), so densities are compared only within one network type.
+- Network density: no association with locus dosage or time point (Additional file 15: Figure S8). Per-genotype density follows the same order as within-genotype temporal change (AED), as expected for nine-sample networks dominated by time-point means, so the two measures are not independent. A fixed r threshold has a different null exceedance rate at different n (r ≥ 0.8077: about 0.4% at n = 9, 0.07% at n = 12), so densities are compared only within one network type.
 
 Scripts: `06_PCNWA/combat_protected/`, `06_PCNWA/combat_unprotected/`, `06_PCNWA/network_robustness/`, `06_PCNWA/string-db/` (see `06_PCNWA/README.md` for the full subfolder map).
 
@@ -246,21 +301,21 @@ Scripts: `06_PCNWA/combat_protected/`, `06_PCNWA/combat_unprotected/`, `06_PCNWA
 
 Protein pairs selected from the co-transcriptional modules above were screened with AlphaFold2-Multimer via ColabFold (`colabfold_batch --model-type alphafold2_multimer_v3 --num-models 5 --num-recycle 3`). The five models are produced by the five AlphaFold2-Multimer parameter sets from a shared MSA. A pair passes the strict criterion if all five models have ipTM ≥ 0.75, ≥ 5 interface contacts, and the mean contact-filtered PAE across the five models is < 10 Å.
 
-**Results** (Additional file 18: Table S10; Figure 4):
+**Results** (Additional file 18: Table S11; Figure 3):
 
 - With the **PN40024 v4 gene models**, **10 pairs outside known complexes** passed, alongside 44 pairs within the known EDS1–SAG101–PAD4 family (positive controls), 10 pairs flagged and excluded as promiscuous, and 192 pairs with partial (not five-model) support.
 - **SOBIR1** (Vitvi17g00964): Vitvi09g04548 (LRR RLP), Vitvi09g01951 (RGI1) and **LRIP1** (Vitvi09g04475). SOBIR1–LRIP1: ipTM 0.77–0.81; mean contact-filtered PAE 7.80 Å (four models < 10 Å, one 18.7 Å).
 - **LRIP1**: RLP34 (Vitvi01g04419), Vitvi01g04416, MRH1 (Vitvi19g00098) and SOBIR1.
-- **EDS1** (Vitvi17g04216): SAG101-like paralogs and PAD4 (Figure 4C).
+- **EDS1** (Vitvi17g04216): SAG101-like paralogs and PAD4 (Figure 3C).
 - **Negative control** (pre-specified): 0 of 366 pairs (four TF hubs and their co-expression partners) passed.
 - **Promiscuity panel** (100 candidates: 80 receptor-family, 20 background): SOBIR1 0/100, LRIP1 2/94.
-- **Gene-model dependence** (Additional file 18: Table S10, sheets `gene_models_network`, `gene_models_43`, `AF2_rerun_gene_models`, `gene_models_loci`): seven of the nine network genes have v4 models shorter than their *Arabidopsis* homologs. Predicted again with the longest model of each locus from the GenBank/RefSeq annotations of the T2T assembly (GCA/GCF_030704535.1), none of the ten pairs passed (eight without a consistent interface; RGI1–SOBIR1 and Vitvi09g04548–SOBIR1 weakened). The longer models are themselves unverified (BLASTP identity to v4 55–87% at loci with near-identical genome sequence; the LRIP1 and BAK1 models are uncertain). EDS1–SAG101/PAD4 pairs with complete v4 models all passed. These four sheets are built by the scripts in `PPIs/gene_models/`.
+- **Gene-model dependence** (Additional file 18: Table S11, sheets `gene_models_network`, `gene_models_43`, `AF2_rerun_gene_models`, `gene_models_loci`): seven of the nine network genes have v4 models shorter than their *Arabidopsis* homologs. Predicted again with the longest model of each locus from the GenBank/RefSeq annotations of the T2T assembly (GCA/GCF_030704535.1), none of the ten pairs passed (eight without a consistent interface; RGI1–SOBIR1 and Vitvi09g04548–SOBIR1 weakened). The longer models are themselves unverified (BLASTP identity to v4 55–87% at loci with near-identical genome sequence; the LRIP1 and BAK1 models are uncertain). EDS1–SAG101/PAD4 pairs with complete v4 models all passed. These four sheets are built by the scripts in `PPIs/gene_models/`.
 
 **SOBIR1–LRIP1 interface by domain** (`PPIs/scripts/interface_domain_map.py`; output `PPIs/full_example/SOBIR1_LRIP1_interface_residues_by_domain.tsv`): in all five models the confident interface (contact PAE 2.3–3.8 Å) lies on the SOBIR1 extracellular LRR region (residues ~185–209); no contacts involve the transmembrane helix. Kinase-domain contacts occur in all models but with PAE 20–26 Å; they are low-confidence and topologically implausible for a membrane pair, and they account for the 18.7 Å model. The grapevine LRIP1 v4 model (410 aa, P001) lacks a signal peptide and corresponds to residues ~363–770 of *Arabidopsis* LRIP1, i.e. a fragment; this interface was not predicted with the 1,053-aa RefSeq model.
 
-Domain architecture (genome-wide HMMER v3.3.2 / Pfam-A; strict filter: independent E-value and best non-overlapping hit) is given for the genes in Figure 4A/C in Figure 4D and Additional file 18: Table S10.
+Domain architecture (genome-wide HMMER v3.3.2 / Pfam-A; strict filter: independent E-value and best non-overlapping hit) is given for the genes in Figure 3A/C in Figure 3D and Additional file 18: Table S11.
 
-The full ColabFold run was performed on an HPC cluster; per-model output for all pairs is not kept here (too large; available on request). `PPIs/` provides the curated results (`results/Supplementary_Table_8.xlsx` = Additional file 18: Table S10), a generic install-to-run script, and one worked example (SOBIR1 × LRIP1: input FASTAs and the interface-residue table; model files available on request) — see `PPIs/README.md`.
+The full ColabFold run was performed on an HPC cluster; per-model output for all pairs is not kept here (too large; available on request). `PPIs/` provides the curated results (`results/Supplementary_Table_8.xlsx` = Additional file 18: Table S11), a generic install-to-run script, and one worked example (SOBIR1 × LRIP1: input FASTAs and the interface-residue table; model files available on request) — see `PPIs/README.md`.
 
 ### 11. Arabidopsis homology (`Athaliana_homology/`)
 
@@ -282,42 +337,71 @@ Script: `VitisVinifera_shiny.R`
 
 ---
 
+## Analyses added for the December 2026 revision
+
+Each folder holds the script, its log and session info, and the summary table that entered the manuscript or an
+Additional file. Bulk per-library and per-run outputs are not tracked; the `.gitignore` names the script that
+regenerates each one.
+
+| Folder | Question it answers |
+|---|---|
+| `01_QC_and_Filtering/recount_read_pairs/` | fragment (read-pair) counts with `featureCounts --countReadPairs`, and whether DE results change against the 2023 read-level counts |
+| `01_QC_and_Filtering/RNA_degradation/` | RNA integrity per library from coverage (RSeQC `tin.py`, DegNorm coverage); median TIN per library |
+| `01_QC_and_Filtering/low_count_filter_check/` | sensitivity of the results to the low-count filter |
+| `01_QC_and_Filtering/mapping_rate_by_genotype/` | whether mapping efficiency differs by genotype (reference-bias check) |
+| `02_Normalization_and_DGEA/DESeq2_classic/results/DGEA_reanalysis/` | persistence of the 0 hpi differences against later susceptible-control references; overlap of susceptible 24 hpi with resistant 0 hpi |
+| `02_Normalization_and_DGEA/presence_absence/` | genes present in one genotype and absent in another |
+| `02_Normalization_and_DGEA/Chitarrini_DE/` (new runs) | inoculation effect separated from the time effect; pathogen-specific markers against mock time points |
+| `05_transcriptional_dynamics/within_genotype_time/` | within-genotype changes over time, and a circadian-clock covariate sensitivity check |
+| `05_transcriptional_dynamics/opposite_directions/` | genes changing in opposite directions between genotypes |
+| `06_PCNWA/WGCNA/` (new runs) | WGCNA modules and hub genes, agreement with the hub-anchored network, trait coherence |
+| `06_PCNWA/combat_protected/` (Figure 5) | z-score transcript-level panel of the 18 immunity-related genes |
+| `08_GO_enrichment/` | topGO ORA, fgsea GSEA, KEGG and STRING enrichment, paralog-collapse and term-robustness checks, batch association of the plotted terms |
+| `Froussios_2019/` (new runs) | reference magnitude from an isogenic pair: DE between two experiments of the same clone, with and without the outlier sample |
+
 ## Main figures
 
 | Figure | Content | Script |
 |---|---|---|
-| **Figure 1** | Experimental workflow: 4 genotypes × 3 time points × 3 biological replicates (36 libraries), inoculation, total RNA isolation, sequencing, analysis | — |
-| **Figure 2** | Aggregated expression divergence (AED, descriptive) and principal component structure | `03_AED/analysis/combat_protected/scripts/`, `02_Normalization_and_DGEA/DESeq2_classic/scripts/PCA_protected_ComBat.R` |
-| **Figure 3** | Volcano plots, 3 resistant genotypes × 3 time points vs. the susceptible control (FDR < 0.05, \|apeglm log2FC\| > 1) | `02_Normalization_and_DGEA/DESeq2_classic/scripts/Figure_2_PanelD_volcano_grid.R` |
-| **Figure 4** | AlphaFold2-Multimer predictions based on PN40024 v4 gene models: (A) nine-gene SOBIR1/LRIP1 network (not reproduced with longer gene models), (B) comparison with the tomato LeEIX1/LeEIX2–SlSOBIR1–BAK1 and *Arabidopsis* LRIP1–SOBIR1 systems, (C) EDS1 network, (D) Pfam domains, (E) promiscuity panel | `06_PCNWA/combat_protected/scripts/Figure_4_rebuild.R` |
-| **Figure 5** | 18 immunity-related genes: (A) log2FC heatmap, (B) STRING functional-association network, (C) summary table | `06_PCNWA/combat_protected/scripts/Figure_5_rebuild_18genes.R` |
+| **Figure 1** | Experimental workflow: 4 genotypes x 3 time points x 3 biological replicates (36 libraries), inoculation, RNA isolation, sequencing, analysis | - |
+| **Figure 2** | Volcano plots, 3 resistant genotypes x 3 time points against the susceptible control at the same time point (BH-adjusted P < 0.05 and \|apeglm-shrunken log2FC\| > 1) | `02_Normalization_and_DGEA/DESeq2_classic/scripts/Figure_2_PanelD_volcano_grid.R` |
+| **Figure 3** | AlphaFold2-Multimer predictions based on PN40024 v4 gene models: (A) nine-gene SOBIR1/LRIP1 network (not reproduced with longer gene models), (B) comparison with the tomato LeEIX1/LeEIX2-SlSOBIR1-BAK1 and *Arabidopsis* LRIP1-SOBIR1 systems, (C) EDS1 network, (D) Pfam domains, (E) promiscuity panel | `06_PCNWA/combat_protected/scripts/Figure_4_rebuild.R` |
+| **Figure 4** | Gene set enrichment analysis of GO biological processes in the resistant genotypes against the susceptible control | `08_GO_enrichment/scripts/06_GSEA_fgsea.R`, `08_GO_enrichment/scripts/*_dotplot*.R` |
+| **Figure 5** | 18 immunity-related genes: (A) transcript levels (z-scores), (B) STRING functional-association network, (C) summary table | `06_PCNWA/combat_protected/scripts/Figure_5_zscore_composite.R`, `Figure_5A_zscore_heatmap.R` |
 
-## Additional files (BMC Plant Biology)
+The October 2026 figure numbering differed (the expression-distance/PCA figure was then Figure 2); the figure files in
+this repository are named after the scripts that build them, not after the figure numbers.
 
-| Additional file | Label | Content | Source in this repository |
-|---|---|---|---|
-| 1 | Table S1 | Sequencing and read-mapping QC metrics, 36 libraries (+ three reprocessed external datasets) | `01_QC_and_Filtering/`, `data_files/` |
-| 2 | Figure S1 | Read-mapping quality metrics vs. sequencing batch | `01_QC_and_Filtering/Batch_effects/read_checks.R` |
-| 3 | Figure S2 | PCA under seven normalization / batch-correction combinations | `01_QC_and_Filtering/Batch_effects/` |
-| 4 | Figure S3 | Noise-injection check and between-replicate variance vs. locus dosage | `03_AED/analysis/combat_protected/scripts/SF3_rebuild.R` |
-| 5 | Table S2 | AED values (descriptive), noise-injection test, external-dataset values | `03_AED/` |
-| 6 | Table S3 | Froussios et al. 2019 reprocessed: size factors, normalized expression | `Froussios_2019/` |
-| 7 | Figure S4 | Gene contribution scores, PC1–PC4 | `02_Normalization_and_DGEA/DESeq2_classic/scripts/PCA_protected_ComBat.R` |
-| 8 | Table S4 | Top PC1–PC4-contributing genes + enrichment | `02_Normalization_and_DGEA/DESeq2_classic/`, `Athaliana_homology/` |
-| 9 | Table S5 | DESeq2 results for the 9,459 DEGs (9 contrasts vs. susceptible) | `02_Normalization_and_DGEA/DESeq2_classic/` |
-| 10 | Table S6 | DEG-count models A–F | `05_transcriptional_dynamics/canonical_DESeq2/` |
-| 11 | Figure S5 | Gene groups I–VI | `05_transcriptional_dynamics/canonical_DESeq2/scripts/DEGs_counts_global_tests_current_data.R` |
-| 12 | Table S7 | DEG counts by temporal category and genotype-sharing group | `05_transcriptional_dynamics/canonical_DESeq2/` |
-| 13 | Table S8 | Cross-study comparison with Chitarrini et al. 2020 | `02_Normalization_and_DGEA/Chitarrini_DE/` |
-| 14 | Figure S6 | Chitarrini et al. 2020 samples: correlation and clustering | `02_Normalization_and_DGEA/DESeq2_classic/scripts/DGEA_check_mod.R` |
-| 15 | Figure S7 | Network correlation-threshold robustness, STRING comparison, WGCNA | `06_PCNWA/string-db/scripts/SF6_network_robustness_rebuild.R` |
-| 16 | Table S9 | Network properties by genotype and time point; modules and STRING edge support at three thresholds | `06_PCNWA/combat_protected/` |
-| 17 | Figure S8 | Network density by genotype and by time point | `06_PCNWA/combat_protected/` |
-| 18 | Table S10 | AlphaFold2-Multimer screen (v4 gene models), promiscuity controls, domains, gene-model comparison and repeated predictions | `PPIs/results/Supplementary_Table_8.xlsx` |
-| 19 | Table S11 | Direct DESeq2 comparisons between the resistant genotypes (3 pairs × 3 time points) | `02_Normalization_and_DGEA/DESeq2_classic/scripts/DGEA_resistant_pairwise.R`, `resistant_pairwise_workbook.py` |
-| 20 | Table S12 | Shi et al. 2024 reprocessed: size factors, normalized expression | `Shi_2024/` |
+## Additional files (BMC Plant Biology, revision of 16 December 2026)
 
-All supplementary tables (Tables S1–S12; Additional files 13, 19 and 20 only there): Zenodo [10.5281/zenodo.23579867](https://doi.org/10.5281/zenodo.23579867).
+| Additional file | Label | Content |
+|---|---|---|
+| 1 | Quality checks | Quality checks of the RNA-seq data, further results on genome-wide expression distances, robustness of the co-transcriptional network, and checks of the structural… |
+| 2 | Table S1 | Summary of sequencing and read-mapping quality metrics for all 36 RNA-seq libraries. |
+| 3 | Table S2 | Genome-wide expression distance results, sheets 1–4 computed from condition-protected, batch-corrected, size-factor-normalized expression values of this study (the… |
+| 4 | Figure S3 | Genome-wide expression distances and principal component analysis of the four genotypes. |
+| 5 | Table S3 | Per-sample DESeq2 size factors and the resulting log2(size-factor-normalized counts + 1) expression values for the reprocessed Froussios et al. [40] dataset. |
+| 6 | Figure S5 | Gene contribution scores for the first four principal components of the rlog-transformed, condition-protected ComBat-corrected expression matrix (PC1 40.3%, PC2… |
+| 7 | Table S4 | Genes most strongly contributing to the first four principal components (PC1-PC4) of the rlog-transformed, batch-corrected (condition-protected ComBat) expression… |
+| 8 | Table S5 | Differential expression results for the 9,459 genes differentially expressed in at least one of the nine comparisons of a resistant genotype with the susceptible… |
+| 9 | Table S6 | Statistical models testing whether differentially expressed gene (DEG) counts vary by genotype, resistance-locus dosage, time point, temporal-response category,… |
+| 10 | Table S7 | Persistence of the differences at 0 hpi when the susceptible control at 6 or 24 hpi is the reference. |
+| 11 | Figure S6 | Overview of the gene groups defined by shared transcriptional patterns across genotypes. |
+| 12 | Table S8 | Overview of differentially expressed genes distributed across temporal transcriptional categories and genotype-sharing groups. |
+| 13 | Table S9 | Cross-study comparison of this study's Rpv12 transcriptional response with the independently generated Chitarrini et al. [28] dataset. |
+| 14 | Figure S7 | Chitarrini et al. [28] reprocessed samples. |
+| 15 | Figure S8 | Robustness of the co-transcriptional network's correlation-threshold choice. |
+| 16 | Figure S9 | Network density by genotype and by time point. |
+| 17 | Table S10 | Co-transcriptional network properties (rlog-transformed, condition-protected ComBat-corrected values; positive correlations only). |
+| 18 | Table S11 | Results of the AlphaFold2-Multimer protein–protein interaction screen based on PN40024 v4 gene models, promiscuity controls, domain architecture of predicted… |
+| 19 | Table S12 | Direct comparisons between the resistant genotypes. |
+| 20 | Table S13 | Gene set enrichment analysis (GO biological processes and KEGG pathways) of all contrasts. |
+| 21 | Field observations | Field observations and historical photographs of the four grapevine lines |
+| 22 | Extended methods | Methods of the quality checks reported in Additional file 1. |
+| 23 | Table S14 | Per-sample DESeq2 size factors and the resulting log2(size-factor-normalized counts + 1) expression values for the reprocessed Shi et al. [38] dataset. |
+
+Additional file 1 contains Figures S1, S2 and S4; Additional file 22 holds the methods behind it.
+All supplementary tables: Zenodo [10.5281/zenodo.23579867](https://doi.org/10.5281/zenodo.23579867).
 
 ---
 

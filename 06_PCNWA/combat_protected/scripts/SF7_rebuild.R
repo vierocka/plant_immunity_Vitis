@@ -38,7 +38,7 @@ sm_geno <- summary(fit_geno)
 sp_geno <- suppressWarnings(cor.test(dens_geno$loci_count, dens_geno$density, method = "spearman"))
 
 stat_label_A <- sprintf(
-  "Linear model: F(%d,%d) = %.2f, p = %.2f\nSpearman: rho = %.2f, p = %.2f\nNo significant effect of locus dosage",
+  "Linear model: F(%d,%d) = %.2f, p = %.2f\nSpearman: \u03c1 = %.2f, p = %.2f\nNo significant effect of locus dosage",
   sm_geno$fstatistic[["numdf"]], sm_geno$fstatistic[["dendf"]], sm_geno$fstatistic[["value"]],
   pf(sm_geno$fstatistic[["value"]], sm_geno$fstatistic[["numdf"]], sm_geno$fstatistic[["dendf"]], lower.tail = FALSE),
   sp_geno$estimate, sp_geno$p.value
@@ -49,7 +49,8 @@ stat_label_A <- sprintf(
 panelA <- ggplot(dens_geno, aes(x = loci_count, y = density, color = genotype)) +
   geom_smooth(aes(group = 1), method = "lm", se = FALSE, color = "grey60", linewidth = 0.6, linetype = "dashed") +
   geom_point(size = 4) +
-  scale_color_manual(values = geno_colors, name = NULL) +
+  scale_color_manual(values = geno_colors, name = NULL,   # 2026-12-11: italic genotype names
+                     labels = c(Susceptible = "Susceptible", Rpv12 = "*Rpv12*", `Rpv12+1` = "*Rpv12+1*", `Rpv12+1+3` = "*Rpv12+1+3*")) +
   scale_x_continuous(breaks = 0:3) +
   ylim(0, max(dens_geno$density) * 1.6) +
   annotate("label", x = 0, y = max(dens_geno$density) * 1.6, hjust = 0, vjust = 1,
@@ -57,7 +58,7 @@ panelA <- ggplot(dens_geno, aes(x = loci_count, y = density, color = genotype)) 
   labs(x = "Major resistance locus dosage",
        y = expression("Network density (" * r >= 0.8077 * ")")) +
   theme_bw(base_size = 13) +
-  theme(legend.position = "bottom")
+  theme(legend.position = "bottom", legend.text = ggtext::element_markdown())
 
 ## =============================================================================
 ## PANEL B: density by timepoint (= old single-panel SF7), with timing
@@ -71,7 +72,7 @@ sm_time <- summary(fit_time)
 sp_time <- suppressWarnings(cor.test(dens_time$hpi, dens_time$density, method = "spearman"))
 
 stat_label_B <- sprintf(
-  "Linear model: F(%d,%d) = %.2f, p = %.2f\nSpearman: rho = %.2f, p = %.2f (n=3, floor p=0.33)\nNo significant effect of time point",
+  "Linear model: F(%d,%d) = %.2f, p = %.2f\nSpearman: \u03c1 = %.2f, p = %.2f (n=3, floor p=0.33)\nNo significant effect of time point",
   sm_time$fstatistic[["numdf"]], sm_time$fstatistic[["dendf"]], sm_time$fstatistic[["value"]],
   pf(sm_time$fstatistic[["value"]], sm_time$fstatistic[["numdf"]], sm_time$fstatistic[["dendf"]], lower.tail = FALSE),
   sp_time$estimate, sp_time$p.value
@@ -93,8 +94,9 @@ combined <- (panelA | panelB) +
   plot_annotation(tag_levels = "A") &
   theme(plot.tag = element_text(face = "bold", size = 14))
 
-ggsave(file.path(out_dir, "Additional_file_17_FigureS8.png"), combined, width = 28, height = 13, units = "cm", dpi = 300)
-ggsave(file.path(out_dir, "Additional_file_17_FigureS8.pdf"), combined, width = 28, height = 13, units = "cm")
+# 2026-12-11: Cairo devices (Nimbus Sans in PNG and PDF; \u03c1 rendered)
+ggsave(file.path(out_dir, "Additional_file_17_FigureS8.png"), combined, width = 28, height = 13, units = "cm", dpi = 300, device = grDevices::png, type = "cairo")
+ggsave(file.path(out_dir, "Additional_file_17_FigureS8.pdf"), combined, width = 28, height = 13, units = "cm", device = cairo_pdf)
 
 cat("Panel A stats:\n"); print(sm_geno$fstatistic); print(sp_geno)
 cat("\nPanel B stats:\n"); print(sm_time$fstatistic); print(sp_time)

@@ -1,0 +1,7 @@
+gene_set,source,genes,units,genes_per_unit_mean,units_with_2plus_genes,genes_in_shared_units,max_genes_per_unit
+all_expressed,TAIR_GAF,16215,9383,1.728,3109,9941,206
+DEGs,TAIR_GAF,5853,3534,1.656,973,3292,147
+all_expressed,STRING_Athal,17304,10091,1.715,3325,10538,206
+DEGs,STRING_Athal,6315,3828,1.65,1054,3541,147
+all_expressed,STRING_Vitis,20819,17340,1.201,2329,5808,17
+DEGs,STRING_Vitis,7526,6475,1.162,696,1747,13

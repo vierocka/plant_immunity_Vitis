@@ -25,14 +25,14 @@ p.adjust(c(0.000807, 0.0107, 0.00187, 0.0771), method = "fdr")
 
 # Figure S1 (Additional file 2), 2026-10-22: FDR labels computed (the hand-placed labels of "dropped reads" and "both ok"
 # were swapped), batch legend added, PNG/PDF written to the BMC folder.
-vars <- c(Forw_ok_perc = "Forward only survived", Reverse_ok_perc = "Reverse only survived", dropped_perc = "dropped reads", both_ok_Perc = "both ok")
+vars <- c(Forw_ok_perc = "Forward only survived", Reverse_ok_perc = "Reverse only survived", dropped_perc = "Dropped reads", both_ok_Perc = "Both ok")   # 2026-12-11: sentence case as the other titles
 fdr <- p.adjust(sapply(names(vars), function(v) coef(summary(glm(myTab[[v]] ~ NovogeneIsolBatch)))[2, 4]), method = "fdr")
 print(signif(fdr, 3))   # forward 0.003, reverse 0.014, dropped 0.077, both ok 0.004
 figS1 <- function() {
   par(mar = c(3, 2.5, 1, 1), mgp = c(1.5, 0.5, 0), cex.main = 0.9, mfrow = c(2, 2), oma = c(2, 0, 0, 0))
   for (v in names(vars)) {
     r <- range(myTab[[v]])
-    plot(x = 1:36, y = myTab[[v]], col = myExctCol, pch = 15, ylab = "proportion (%)", main = vars[[v]], xlab = "", xaxt = "n",
+    plot(x = 1:36, y = myTab[[v]], col = myExctCol, pch = 15, ylab = "Proportion (%)", main = vars[[v]], xlab = "", xaxt = "n",
          ylim = c(r[1], r[2] + 0.15 * diff(r)))   # headroom for the FDR label
     axis(1, at = 1:36, labels = myTab$ID, las = 2, cex = 0.75)
     legend("topright", legend = sprintf("FDR = %.3f", fdr[[v]]), bty = "n")

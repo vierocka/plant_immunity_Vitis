@@ -1,0 +1,34 @@
+       genotype contrast              model    DE    up  down DE_both jaccard r_lfc
+         <char>   <char>             <char> <int> <int> <int>   <int>   <num> <num>
+ 1:       Rpv12     24v0    batch_condition  2568   777  1791    2215 0.70206 0.658
+ 2:       Rpv12     24v6    batch_condition  2461  1246  1215    2336 0.67632 0.596
+ 3:       Rpv12      6v0    batch_condition  5203  1587  3616    4800 0.77909 0.637
+ 4:     Rpv12+1     24v0    batch_condition  1244   333   911    1184 0.47096 0.619
+ 5:     Rpv12+1     24v6    batch_condition     3     3     0       2 0.00917 0.557
+ 6:     Rpv12+1      6v0    batch_condition  3539   937  2602    3383 0.70056 0.638
+ 7:   Rpv12+1+3     24v0    batch_condition   125   120     5     106 0.19887 0.579
+ 8:   Rpv12+1+3     24v6    batch_condition    83    79     4      72 0.10730 0.512
+ 9:   Rpv12+1+3      6v0    batch_condition     4     4     0       3 0.01840 0.544
+10: Susceptible     24v0    batch_condition   943   645   298     861 0.61064 0.602
+11: Susceptible     24v6    batch_condition  1342   814   528    1199 0.60312 0.564
+12: Susceptible      6v0    batch_condition     3     1     2       3 0.03000 0.557
+13:       Rpv12     24v0 batch_plant_nested  2802   878  1924    2215 0.70206 0.658
+14:       Rpv12     24v6 batch_plant_nested  3329  1773  1556    2336 0.67632 0.596
+15:       Rpv12      6v0 batch_plant_nested  5758  1750  4008    4800 0.77909 0.637
+16:     Rpv12+1     24v0 batch_plant_nested  2454   515  1939    1184 0.47096 0.619
+17:     Rpv12+1     24v6 batch_plant_nested   217   127    90       2 0.00917 0.557
+18:     Rpv12+1      6v0 batch_plant_nested  4673  1272  3401    3383 0.70056 0.638
+19:   Rpv12+1+3     24v0 batch_plant_nested   514   429    85     106 0.19887 0.579
+20:   Rpv12+1+3     24v6 batch_plant_nested   660   527   133      72 0.10730 0.512
+21:   Rpv12+1+3      6v0 batch_plant_nested   162    90    72       3 0.01840 0.544
+22: Susceptible     24v0 batch_plant_nested  1328   787   541     861 0.61064 0.602
+23: Susceptible     24v6 batch_plant_nested  1845   969   876    1199 0.60312 0.564
+24: Susceptible      6v0 batch_plant_nested   100    40    60       3 0.03000 0.557
+       genotype contrast              model    DE    up  down DE_both jaccard r_lfc
+         <char>   <char>             <char> <int> <int> <int>   <int>   <num> <num>
+      genotype genes_changing_any_time
+        <char>                   <int>
+1:       Rpv12                    6726
+2:     Rpv12+1                    3677
+3:   Rpv12+1+3                     182
+4: Susceptible                    1536

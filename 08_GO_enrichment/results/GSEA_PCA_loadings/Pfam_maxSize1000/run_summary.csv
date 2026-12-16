@@ -1,0 +1,5 @@
+PC,collection,sets_tested,FDR05,FDR05_pos,FDR05_neg
+PC1,Pfam_STRING_Vitis,229,53,10,43
+PC2,Pfam_STRING_Vitis,229,15,9,6
+PC3,Pfam_STRING_Vitis,229,21,11,10
+PC4,Pfam_STRING_Vitis,229,44,31,13

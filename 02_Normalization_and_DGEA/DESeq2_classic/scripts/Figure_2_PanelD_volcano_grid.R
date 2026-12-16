@@ -79,14 +79,15 @@ panelD <- ggplot(res, aes(x = log2FC_apeglm, y = neg_log10_padj, color = call)) 
     axis.title = element_text(size = 16),
     axis.text = element_text(size = 14),
     strip.text = element_text(size = 16),
+    strip.text.y = element_text(size = 16, face = "italic"),   # 2026-12-11: genotype names italic as in the text
     legend.text = element_text(size = 14)
   )
 
-ggsave(file.path(output_dir, "Figure_2_PanelD_volcano_grid.png"), panelD, width = 12, height = 11, dpi = 300)
-ggsave(file.path(output_dir, "Figure_2_PanelD_volcano_grid.pdf"), panelD, width = 12, height = 11)
+ggsave(file.path(output_dir, "Figure_2_PanelD_volcano_grid.png"), panelD, width = 12, height = 11, dpi = 300, device = grDevices::png, type = "cairo")   # 2026-12-11: Cairo device, Nimbus Sans in PNG and PDF alike
+ggsave(file.path(output_dir, "Figure_2_PanelD_volcano_grid.pdf"), panelD, width = 12, height = 11, device = cairo_pdf)
 fig_dir <- "../draft/Sections_by_VK/BMC_PlantBiology/Figures_main"   # manuscript Figure 3
-ggsave(file.path(fig_dir, "Figure_3.png"), panelD, width = 12, height = 11, dpi = 300)
-ggsave(file.path(fig_dir, "Figure_3.pdf"), panelD, width = 12, height = 11)
+ggsave(file.path(fig_dir, "Figure_3.png"), panelD, width = 12, height = 11, dpi = 300, device = grDevices::png, type = "cairo")   # 2026-12-11: Cairo device, Nimbus Sans in PNG and PDF alike
+ggsave(file.path(fig_dir, "Figure_3.pdf"), panelD, width = 12, height = 11, device = cairo_pdf)
 
 cat("DE_primary counts per genotype x timing (Up/Down):\n")
 print(as.data.frame(n_labels[, c("genotype", "timing_label", "n_up", "n_down")]))

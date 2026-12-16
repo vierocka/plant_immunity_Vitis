@@ -1,0 +1,57 @@
+# slitherFlow spec, drafted from `snakemake --rulegraph`, edited by hand.
+#   slitherflow render docs/subway/local_analysis_subway.yaml -o docs/subway/local_analysis_subway.svg --png
+title: "Rpv pyramiding · local pipeline"
+subtitle: "count matrix to the figures and Additional files  ·  Snakemake"
+input: {label: "Input", sublabel: "counts + sample metadata", file: "CSV"}
+
+trunk:
+  stations:
+    - {name: "Batch assessment", tool: "7 normalizations · PCA · mean-variance"}
+    - {name: "DESeq2", tool: "~ batch + condition · Wald · BH · apeglm"}
+  lines: [de, distance, network, ontology]
+
+lines:
+  de:
+    name: "Differential expression"
+    row: 0
+    to: "terminus"
+    stations:
+      - {name: "DE selection", tool: "FDR < 0.05 and |log2FC| > 1 (selection rule)"}
+      - {name: "Volcano panels", tool: "9 panels vs the control", outputs: [{file: "PDF", label: "Figure 2"}]}
+      - {name: "Pairs and reference time", tool: "resistant pairs · later references", gap: 30}
+  distance:
+    name: "Expression distance"
+    row: -1
+    to: "terminus"
+    stations:
+      - {name: "Distance", tool: "genome-wide, descriptive"}
+      - {name: "Noise control", tool: "permuted and isogenic references"}
+  dynamics:
+    name: "Temporal structure"
+    from: "DESeq2"
+    row: -2
+    to: {line: distance, station: "Noise control"}
+    stations:
+      - {name: "DEG-count models", tool: "models A-F"}
+      - {name: "Temporal classes", tool: "gene groups I-VI"}
+  network:
+    name: "Co-transcriptional network"
+    row: 1
+    to: "terminus"
+    stations:
+      - {name: "Correlation network", tool: "Pearson r >= 0.8077 (FDR-driven)"}
+      - {name: "Modules and hubs", tool: "top 1% · 6,600 modules"}
+      - {name: "Robustness", tool: "three thresholds · STRING · WGCNA power 8"}
+      - {name: "18 genes", tool: "z-scores + STRING", outputs: [{file: "PDF", label: "Figure 5"}]}
+  ontology:
+    name: "Gene ontologies"
+    row: 2
+    to: "terminus"
+    stations:
+      - {name: "Annotation", tool: "Arabidopsis homologs · STRING"}
+      - {name: "Enrichment", tool: "topGO · fgsea · KEGG · STRING"}
+      - {name: "Robustness", tool: "paralog collapse · few-gene terms · batch check"}
+      - {name: "GSEA figure", tool: "dotplot of GO biological processes", outputs: [{file: "PDF", label: "Figure 4"}]}
+
+terminus: {name: "Manuscript outputs", sublabel: "Figures 2, 4, 5 · Additional files 1-23", row: 0, file: "CSV"}
+footnote: "One genotype per locus combination: locus effects and genetic background cannot be separated, so every comparison between genotypes is descriptive."

@@ -1,0 +1,11 @@
+set,n_genes,r_all36,r_within_genotype,r_without_outlier,n_DE,pct_pairs_identical_9letter,pct_pairs_identical_within_genotype
+turquoise top100,100,0.94,0.913,0.931,93,11.945,69.755
+turquoise top500,500,0.901,0.863,0.887,439,5.424,61.673
+turquoise whole,5499,0.483,0.431,0.466,800,2.61,32.784
+blue top100,100,0.898,0.883,0.886,58,4.295,44.032
+blue top500,500,0.825,0.797,0.807,219,4.361,33.256
+blue whole,3896,0.481,0.433,0.446,800,4.317,24.096
+brown top100,100,0.85,0.845,0.841,97,7.947,43.939
+brown top500,500,0.684,0.692,0.666,396,9.333,37.894
+brown whole,1651,0.395,0.432,0.393,800,7.079,28.244
+hub-anchored (median of 500 modules),70.5,0.807,0.744,0.793,54.5,5.34,46.04

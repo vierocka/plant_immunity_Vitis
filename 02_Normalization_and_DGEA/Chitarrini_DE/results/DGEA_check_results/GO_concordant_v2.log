@@ -1,0 +1,434 @@
+
+groupGOTerms: 	GOBPTerm, GOMFTerm, GOCCTerm environments built.
+TAIR GAF: 251290 rows, 1341 without AGI after recovery; BP pairs 49484 on 16453 AGIs (column-2-only: 39365 on 13163)
+
+Building most specific GOs .....
+	( 3505 GO terms found. )
+
+Build GO DAG topology ..........
+	( 5064 GO terms and 10259 relations. )
+
+Annotating nodes ...............
+	( 15236 genes annotated to the GO terms. )
+
+			 -- Classic Algorithm -- 
+
+		 the algorithm is scoring 1238 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 1238 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 14:	3 nodes to be scored	(0 eliminated genes)
+
+	 Level 13:	7 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	15 nodes to be scored	(120 eliminated genes)
+
+	 Level 11:	43 nodes to be scored	(459 eliminated genes)
+
+	 Level 10:	73 nodes to be scored	(809 eliminated genes)
+
+	 Level 9:	116 nodes to be scored	(2302 eliminated genes)
+
+	 Level 8:	146 nodes to be scored	(5158 eliminated genes)
+
+	 Level 7:	201 nodes to be scored	(7088 eliminated genes)
+
+	 Level 6:	242 nodes to be scored	(9738 eliminated genes)
+
+	 Level 5:	210 nodes to be scored	(11663 eliminated genes)
+
+	 Level 4:	120 nodes to be scored	(13734 eliminated genes)
+
+	 Level 3:	48 nodes to be scored	(14883 eliminated genes)
+
+	 Level 2:	13 nodes to be scored	(15175 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(15225 eliminated genes)
+
+Building most specific GOs .....
+	( 3505 GO terms found. )
+
+Build GO DAG topology ..........
+	( 5064 GO terms and 10259 relations. )
+
+Annotating nodes ...............
+	( 15236 genes annotated to the GO terms. )
+
+			 -- Classic Algorithm -- 
+
+		 the algorithm is scoring 917 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 917 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 14:	2 nodes to be scored	(0 eliminated genes)
+
+	 Level 13:	5 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	7 nodes to be scored	(96 eliminated genes)
+
+	 Level 11:	20 nodes to be scored	(201 eliminated genes)
+
+	 Level 10:	39 nodes to be scored	(386 eliminated genes)
+
+	 Level 9:	66 nodes to be scored	(1330 eliminated genes)
+
+	 Level 8:	107 nodes to be scored	(4270 eliminated genes)
+
+	 Level 7:	147 nodes to be scored	(6215 eliminated genes)
+
+	 Level 6:	190 nodes to be scored	(8957 eliminated genes)
+
+	 Level 5:	175 nodes to be scored	(10974 eliminated genes)
+
+	 Level 4:	100 nodes to be scored	(13297 eliminated genes)
+
+	 Level 3:	45 nodes to be scored	(14778 eliminated genes)
+
+	 Level 2:	13 nodes to be scored	(15142 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(15224 eliminated genes)
+
+Building most specific GOs .....
+	( 3505 GO terms found. )
+
+Build GO DAG topology ..........
+	( 5064 GO terms and 10259 relations. )
+
+Annotating nodes ...............
+	( 15236 genes annotated to the GO terms. )
+
+			 -- Classic Algorithm -- 
+
+		 the algorithm is scoring 584 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+			 -- Weight01 Algorithm -- 
+
+		 the algorithm is scoring 584 nontrivial nodes
+		 parameters: 
+			 test statistic: fisher
+
+	 Level 13:	1 nodes to be scored	(0 eliminated genes)
+
+	 Level 12:	6 nodes to be scored	(0 eliminated genes)
+
+	 Level 11:	15 nodes to be scored	(13 eliminated genes)
+
+	 Level 10:	29 nodes to be scored	(236 eliminated genes)
+
+	 Level 9:	39 nodes to be scored	(1253 eliminated genes)
+
+	 Level 8:	58 nodes to be scored	(3762 eliminated genes)
+
+	 Level 7:	89 nodes to be scored	(4885 eliminated genes)
+
+	 Level 6:	107 nodes to be scored	(7826 eliminated genes)
+
+	 Level 5:	112 nodes to be scored	(10157 eliminated genes)
+
+	 Level 4:	80 nodes to be scored	(12543 eliminated genes)
+
+	 Level 3:	34 nodes to be scored	(14611 eliminated genes)
+
+	 Level 2:	13 nodes to be scored	(15032 eliminated genes)
+
+	 Level 1:	1 nodes to be scored	(15169 eliminated genes)
+           set n_concordant n_up n_annotated      GO.ID
+1        A_6v0          592  155         372 GO:0009768
+2        A_6v0          592  155         372 GO:0009765
+3        A_6v0          592  155         372 GO:0005976
+4        A_6v0          592  155         372 GO:0009409
+5        A_6v0          592  155         372 GO:0000272
+6        A_6v0          592  155         372 GO:0031221
+7        A_6v0          592  155         372 GO:0031222
+8        A_6v0          592  155         372 GO:0001666
+9        A_6v0          592  155         372 GO:0036293
+11       A_6v0          592  155         372 GO:0071456
+14       A_6v0          592  155         372 GO:0045493
+16       A_6v0          592  155         372 GO:0010043
+21       A_6v0          592  155         372 GO:0009834
+22       A_6v0          592  155         372 GO:0015979
+23       A_6v0          592  155         372 GO:0010114
+24       A_6v0          592  155         372 GO:0009615
+28       A_6v0          592  155         372 GO:0046688
+29       A_6v0          592  155         372 GO:2000070
+30       A_6v0          592  155         372 GO:0010023
+32       A_6v0          592  155         372 GO:0042547
+34       A_6v0          592  155         372 GO:0042752
+38       A_6v0          592  155         372 GO:0006508
+40       A_6v0          592  155         372 GO:0046274
+41       A_6v0          592  155         372 GO:0140547
+48       A_6v0          592  155         372 GO:0009611
+50       A_6v0          592  155         372 GO:0071470
+110      A_6v0          592  155         372 GO:0042908
+111     A_24v0          261   48         188 GO:0046271
+25      A_24v0          261   48         188 GO:0046274
+35      A_24v0          261   48         188 GO:0071554
+42      A_24v0          261   48         188 GO:0009768
+51      A_24v0          261   48         188 GO:0009834
+61      A_24v0          261   48         188 GO:0006508
+71      A_24v0          261   48         188 GO:0044550
+81      A_24v0          261   48         188 GO:0009809
+91      A_24v0          261   48         188 GO:0046688
+10      A_24v0          261   48         188 GO:0009699
+112     A_24v0          261   48         188 GO:0019748
+12      A_24v0          261   48         188 GO:0009808
+13      A_24v0          261   48         188 GO:0009765
+141     A_24v0          261   48         188 GO:0009698
+15      A_24v0          261   48         188 GO:0071669
+161     A_24v0          261   48         188 GO:2000070
+17      A_24v0          261   48         188 GO:0045229
+18      A_24v0          261   48         188 GO:0009611
+19      A_24v0          261   48         188 GO:0009832
+20      A_24v0          261   48         188 GO:0042546
+211     A_24v0          261   48         188 GO:2000652
+221     A_24v0          261   48         188 GO:0071555
+26      A_24v0          261   48         188 GO:0010043
+27      A_24v0          261   48         188 GO:0046686
+291     A_24v0          261   48         188 GO:0010218
+301     A_24v0          261   48         188 GO:0006521
+31      A_24v0          261   48         188 GO:0019755
+321     A_24v0          261   48         188 GO:0005975
+33      A_24v0          261   48         188 GO:0009620
+59      A_24v0          261   48         188 GO:0048468
+113 subset_6v0          110   69          69 GO:0042752
+210 subset_6v0          110   69          69 GO:1901700
+36  subset_6v0          110   69          69 GO:0009615
+43  subset_6v0          110   69          69 GO:0042221
+92  subset_6v0          110   69          69 GO:0009637
+114 subset_6v0          110   69          69 GO:0006355
+131 subset_6v0          110   69          69 GO:0009646
+171 subset_6v0          110   69          69 GO:0005983
+181 subset_6v0          110   69          69 GO:0010114
+222 subset_6v0          110   69          69 GO:0060586
+271 subset_6v0          110   69          69 GO:0009737
+89  subset_6v0          110   69          69 GO:0009908
+                                                               Term Annotated
+1                 photosynthesis, light harvesting in photosystem I        19
+2                                  photosynthesis, light harvesting        35
+3                                  polysaccharide metabolic process       442
+4                                                  response to cold       461
+5                                  polysaccharide catabolic process       123
+6                                        arabinan metabolic process        11
+7                                        arabinan catabolic process        11
+8                                               response to hypoxia       254
+9                               response to decreased oxygen levels       256
+11                                     cellular response to hypoxia       217
+14                                          xylan catabolic process        16
+16                                             response to zinc ion        42
+21                        plant-type secondary cell wall biogenesis        99
+22                                                   photosynthesis       212
+23                                            response to red light        84
+24                                                response to virus       148
+28                                           response to copper ion        22
+29                      regulation of response to water deprivation        39
+30                            proanthocyanidin biosynthetic process        12
+32  cell wall modification involved in multidimensional cell growth        13
+34                                   regulation of circadian rhythm        61
+38                                                      proteolysis       341
+40                                         lignin catabolic process        28
+41                                    acquisition of seed longevity        15
+48                                             response to wounding       371
+50                              cellular response to osmotic stress        76
+110                                            xenobiotic transport       103
+111                               phenylpropanoid catabolic process        28
+25                                         lignin catabolic process        28
+35                             cell wall organization or biogenesis       557
+42                photosynthesis, light harvesting in photosystem I        19
+51                        plant-type secondary cell wall biogenesis        99
+61                                                      proteolysis       341
+71                        secondary metabolite biosynthetic process       265
+81                                      lignin biosynthetic process       104
+91                                           response to copper ion        22
+10                             phenylpropanoid biosynthetic process       246
+112                                     secondary metabolic process       391
+12                                         lignin metabolic process       132
+13                                 photosynthesis, light harvesting        35
+141                               phenylpropanoid metabolic process       294
+15                  plant-type cell wall organization or biogenesis       384
+161                     regulation of response to water deprivation        39
+17                    external encapsulating structure organization       368
+18                                             response to wounding       371
+19                                  plant-type cell wall biogenesis       244
+20                                             cell wall biogenesis       287
+211                    regulation of secondary cell wall biogenesis        27
+221                                          cell wall organization       311
+26                                             response to zinc ion        42
+27                                          response to cadmium ion        76
+291                                       response to far red light        59
+301                      regulation of amino acid metabolic process        10
+31                                    one-carbon compound transport        10
+321                                  carbohydrate metabolic process       899
+33                                               response to fungus       552
+59                                                 cell development       289
+113                                  regulation of circadian rhythm        61
+210                          response to oxygen-containing compound      2009
+36                                                response to virus       148
+43                                             response to chemical      3234
+92                                           response to blue light        97
+114                       regulation of DNA-templated transcription      1863
+131                                    response to absence of light        66
+171                                        starch catabolic process        26
+181                                           response to red light        84
+222             multicellular organismal-level iron ion homeostasis        30
+271                                       response to abscisic acid       679
+89                                               flower development       475
+    Significant Expected Rank in weight01   classic   weight01  FDR_classic
+1             8     0.46                1 7.000e-09 7.0000e-09 0.0000164710
+2             8     0.85              533 1.500e-06 1.0000e+00 0.0017647500
+3            27    10.79              534 1.200e-05 1.0000e+00 0.0094120000
+4            27    11.26                2 2.600e-05 1.8000e-05 0.0152945000
+5            12     3.00              535 4.700e-05 1.0000e+00 0.0221182000
+6             4     0.27              536 1.000e-04 1.0000e+00 0.0336142857
+7             4     0.27                3 1.000e-04 1.0000e-04 0.0336142857
+8            17     6.20              148 1.700e-04 2.1940e-01 0.0496744444
+9            17     6.25              537 1.900e-04 1.0000e+00 0.0496744444
+11           15     5.30                4 2.900e-04 2.9000e-04 0.0579200000
+14            4     0.39                6 5.000e-04 5.0000e-04 0.0694135000
+16            6     1.03                7 5.100e-04 5.1000e-04 0.0694135000
+21            9     2.42               11 7.000e-04 1.8100e-03 0.0780768182
+22           14     5.18               20 7.300e-04 8.8100e-03 0.0780768182
+23            8     2.05                8 1.010e-03 1.0100e-03 0.1009829167
+24           11     3.61                5 1.030e-03 3.5000e-04 0.1009829167
+28            4     0.54               10 1.810e-03 1.8100e-03 0.1521046429
+29            5     0.95               13 2.460e-03 2.9300e-03 0.1995993103
+30            3     0.29               12 2.700e-03 2.7000e-03 0.2117700000
+32            3     0.32                9 3.440e-03 1.7500e-03 0.2495606061
+34            6     1.49               16 3.650e-03 5.0700e-03 0.2526014706
+38           17     8.33               19 4.410e-03 8.6500e-03 0.2647125000
+40            4     0.68               15 4.500e-03 4.5000e-03 0.2647125000
+41            3     0.37               17 5.280e-03 5.2800e-03 0.3030204878
+48           17     9.06               21 9.900e-03 9.9000e-03 0.4840457143
+50            6     1.86               14 1.060e-02 4.4700e-03 0.4988360000
+110           6     2.51               18 4.039e-02 8.6000e-03 0.8639788182
+111           7     0.35              334 3.700e-08 1.0000e+00 0.0000435305
+25            7     0.35                1 3.700e-08 3.7000e-08 0.0000435305
+35           23     6.87              335 3.900e-07 1.0000e+00 0.0003058900
+42            5     0.23                2 2.700e-06 2.7000e-06 0.0015686667
+51            9     1.22               13 3.600e-06 1.7800e-03 0.0015686667
+61           16     4.21                5 5.200e-06 7.5000e-05 0.0015686667
+71           14     3.27              336 5.300e-06 1.0000e+00 0.0015686667
+81            9     1.28                3 5.500e-06 5.5000e-06 0.0015686667
+91            5     0.27                4 6.000e-06 6.0000e-06 0.0015686667
+10           13     3.04              291 1.200e-05 7.0248e-01 0.0028236000
+112          16     4.82              337 2.800e-05 1.0000e+00 0.0059894545
+12            9     1.63              338 3.800e-05 1.0000e+00 0.0074511667
+13            5     0.43              339 6.500e-05 1.0000e+00 0.0117650000
+141          13     3.63              340 7.500e-05 1.0000e+00 0.0126053571
+15           15     4.74              341 8.500e-05 1.0000e+00 0.0133336667
+161           5     0.48                6 1.100e-04 1.1000e-04 0.0161768750
+17           14     4.54              342 1.900e-04 1.0000e+00 0.0262982353
+18           14     4.58                7 2.100e-04 2.1000e-04 0.0274516667
+19           11     3.01              343 2.300e-04 1.0000e+00 0.0282360000
+20           12     3.54              155 2.400e-04 2.3946e-01 0.0282360000
+211           4     0.33                9 3.200e-04 3.2000e-04 0.0358552381
+221          12     3.84                8 4.900e-04 2.1000e-04 0.0524077273
+26            4     0.52               12 1.740e-03 1.7400e-03 0.1574700000
+27            5     0.94               14 2.470e-03 2.4700e-03 0.2152559259
+291           4     0.73               15 6.020e-03 6.0200e-03 0.4850216129
+301           2     0.12               16 6.390e-03 6.3900e-03 0.4850216129
+31            2     0.12               17 6.390e-03 6.3900e-03 0.4850216129
+321          20    11.09               18 7.710e-03 7.5600e-03 0.5669259375
+33           14     6.81               10 8.610e-03 5.0000e-04 0.6139190909
+59            8     3.57               11 2.718e-02 7.3000e-04 1.0000000000
+113           5     0.28                2 8.000e-06 6.6000e-05 0.0164710000
+210          23     9.10               81 1.400e-05 1.4475e-01 0.0164710000
+36            6     0.67                1 5.500e-05 5.5000e-05 0.0431383333
+43           29    14.65              162 7.600e-05 1.0000e+00 0.0447070000
+92            4     0.44                3 9.700e-04 9.7000e-04 0.2536011111
+114          17     8.44                9 3.290e-03 7.8800e-03 0.6009200000
+131           3     0.30                5 3.320e-03 3.3200e-03 0.6009200000
+171           2     0.12                6 6.120e-03 6.1200e-03 0.7823725000
+181           3     0.38                7 6.520e-03 6.5200e-03 0.7823725000
+222           2     0.14               10 8.100e-03 8.1000e-03 0.8663318182
+271           8     3.08                8 1.137e-02 7.2200e-03 0.9908744444
+89            5     2.15                4 6.384e-02 3.2900e-03 1.0000000000
+    pct_up
+1        0
+2        0
+3       11
+4       30
+5       17
+6        0
+7        0
+8       35
+9       35
+11      33
+14       0
+16      83
+21       0
+22      14
+23     100
+24      64
+28     100
+29     100
+30       0
+32       0
+34     100
+38       6
+40       0
+41      33
+48      41
+50      17
+110     17
+111      0
+25       0
+35       4
+42       0
+51       0
+61      12
+71       7
+81      11
+91      80
+10       8
+112     12
+12      11
+13       0
+141      8
+15       0
+161     80
+17       7
+18      50
+19       0
+20       0
+211      0
+221      8
+26     100
+27      80
+291    100
+301      0
+31       0
+321     10
+33      43
+59      12
+113    100
+210     78
+36      83
+43      72
+92     100
+114     82
+131    100
+171    100
+181    100
+222    100
+271     88
+89      80
+            
+             both lost_in_v2 new_in_v2
+  A_24v0       27          0         3
+  A_6v0        15          0        12
+  subset_6v0    8          1         4
+wrote ../draft/Sections_by_VK/BMC_PlantBiology/Supplementary_tables/Additional_file_13_TableS8_v2.xlsx 

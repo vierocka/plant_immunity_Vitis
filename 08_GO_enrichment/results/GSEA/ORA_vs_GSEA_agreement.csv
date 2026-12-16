@@ -1,0 +1,4 @@
+collection,GSEA_not_significant,GSEA_opposite_direction,GSEA_same_direction,not_tested_in_GSEA(size<15_or>500)
+GO_STRING_Athal,413,16,942,671
+GO_STRING_Vitis,349,8,602,493
+GO_TAIR,525,28,1113,814
